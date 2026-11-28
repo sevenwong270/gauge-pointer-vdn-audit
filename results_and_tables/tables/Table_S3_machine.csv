@@ -1,0 +1,6 @@
+﻿Check,n,Median (°),P95 (°),Max (°)
+Blind repeat: all,30,0.86,2.06,2.59
+Blind repeat: M025,10,0.91,1.64,1.81
+Blind repeat: M06,10,0.75,1.31,1.39
+Blind repeat: M25,10,0.95,2.37,2.59
+Above/below interface: all,10,0.65,1.52,1.59

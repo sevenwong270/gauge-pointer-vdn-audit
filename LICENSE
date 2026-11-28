@@ -1,0 +1,9 @@
+# Component-specific licenses
+
+This repository is a collection, not a blanket relicensing of upstream work.
+
+1. Original author-owned scripts, packaging utilities, prose and original tables are licensed under MIT (LICENSES/MIT.txt), which may be combined with GPL-3.0 works subject to their GPL requirements. This grant does not replace upstream notices or license any third-party material as MIT.
+2. VDN-derived compatibility changes, including official_eval_compat.patch and any incorporated upstream code, remain under upstream GNU GPL v3.0; see LICENSES/GPL-3.0.txt and https://github.com/DrawZeroPoint/VectorDetectionNetwork . Copyright and attribution to the upstream authors are retained. When using a combined derivative, comply with GPL v3.0 for that derivative.
+3. The newly acquired 180 photographs and their original annotations are licensed by Zishuo Wang under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ ; legal terms: https://creativecommons.org/licenses/by/4.0/legalcode . Attribute "Zishuo Wang, Gauge-pointer VDN audit, fresh180 v1", link this repository and the license, and indicate modifications. The distribution photographs have metadata removed without changing JPEG coding data or decoded pixels.
+4. Pointer-10K images/annotation archives are NOT included. Obtain them from the upstream authors under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ . No MIT/CC BY grant here supersedes rights in upstream data or derived material; retain upstream attribution and applicable non-commercial/share-alike terms for any protected Pointer-10K-derived material. Original aggregate tables remain the project's original reporting.
+5. No model weights or early-development original photographs are licensed or distributed by this repository.

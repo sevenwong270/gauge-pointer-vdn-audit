@@ -1,0 +1,14 @@
+{
+  "images": 180,
+  "orientation_safe": 180,
+  "opencv_equal": 180,
+  "pillow_equal": 180,
+  "exif_empty": 180,
+  "gps_empty": 180,
+  "jpeg_coding_identical": 180,
+  "cross_decoder_equal": 180,
+  "opencv_version": "4.7.0",
+  "numpy_version": "1.24.3",
+  "zip_sha256": "95bcc7cab7ef1eb11074b6fd15d77716001075e820bcb16842d9ef04ca1606ca",
+  "zip_bytes": 547392175
+}

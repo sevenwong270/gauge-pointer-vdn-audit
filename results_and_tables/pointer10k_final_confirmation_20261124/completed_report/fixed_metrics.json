@@ -1,0 +1,1106 @@
+[
+  {
+    "role": "主表：去重",
+    "seed": 20261112,
+    "branch": "raw/default",
+    "matched": 619,
+    "false_positive": 100,
+    "false_negative": 66,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 619,
+    "mae_deg": 3.1124808198011653,
+    "median_deg": 1.8837333904344291,
+    "p90_deg": 7.018641414152457,
+    "p95_deg": 9.188390009224587,
+    "max_deg": 59.349785504659835,
+    "counts_over_deg": {
+      "5": 113,
+      "10": 28,
+      "20": 5,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 506,
+        "precision": 0.7037552155771906,
+        "recall": 0.7386861313868613,
+        "f1": 0.7207977207977208
+      },
+      "10": {
+        "correct": 591,
+        "precision": 0.8219749652294854,
+        "recall": 0.8627737226277372,
+        "f1": 0.8418803418803419
+      },
+      "20": {
+        "correct": 614,
+        "precision": 0.8539638386648123,
+        "recall": 0.8963503649635036,
+        "f1": 0.8746438746438746
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9036496350364963,
+    "n_valid": 619,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 66
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261112,
+    "branch": "raw/threshold063",
+    "matched": 592,
+    "false_positive": 34,
+    "false_negative": 93,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 592,
+    "mae_deg": 2.8507619822154977,
+    "median_deg": 1.8257927543354953,
+    "p90_deg": 6.62539393106229,
+    "p95_deg": 8.069690323057277,
+    "max_deg": 59.349785504659835,
+    "counts_over_deg": {
+      "5": 97,
+      "10": 17,
+      "20": 3,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 495,
+        "precision": 0.7907348242811502,
+        "recall": 0.7226277372262774,
+        "f1": 0.7551487414187643
+      },
+      "10": {
+        "correct": 575,
+        "precision": 0.9185303514376997,
+        "recall": 0.8394160583941606,
+        "f1": 0.8771929824561403
+      },
+      "20": {
+        "correct": 589,
+        "precision": 0.9408945686900958,
+        "recall": 0.8598540145985402,
+        "f1": 0.8985507246376812
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8642335766423358,
+    "n_valid": 592,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 93
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261112,
+    "branch": "post_nms/default",
+    "matched": 619,
+    "false_positive": 100,
+    "false_negative": 66,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 619,
+    "mae_deg": 3.1124808198011653,
+    "median_deg": 1.8837333904344291,
+    "p90_deg": 7.018641414152457,
+    "p95_deg": 9.188390009224587,
+    "max_deg": 59.349785504659835,
+    "counts_over_deg": {
+      "5": 113,
+      "10": 28,
+      "20": 5,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 506,
+        "precision": 0.7037552155771906,
+        "recall": 0.7386861313868613,
+        "f1": 0.7207977207977208
+      },
+      "10": {
+        "correct": 591,
+        "precision": 0.8219749652294854,
+        "recall": 0.8627737226277372,
+        "f1": 0.8418803418803419
+      },
+      "20": {
+        "correct": 614,
+        "precision": 0.8539638386648123,
+        "recall": 0.8963503649635036,
+        "f1": 0.8746438746438746
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9036496350364963,
+    "n_valid": 619,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 66
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261112,
+    "branch": "post_nms/threshold063",
+    "matched": 592,
+    "false_positive": 34,
+    "false_negative": 93,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 592,
+    "mae_deg": 2.8507619822154977,
+    "median_deg": 1.8257927543354953,
+    "p90_deg": 6.62539393106229,
+    "p95_deg": 8.069690323057277,
+    "max_deg": 59.349785504659835,
+    "counts_over_deg": {
+      "5": 97,
+      "10": 17,
+      "20": 3,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 495,
+        "precision": 0.7907348242811502,
+        "recall": 0.7226277372262774,
+        "f1": 0.7551487414187643
+      },
+      "10": {
+        "correct": 575,
+        "precision": 0.9185303514376997,
+        "recall": 0.8394160583941606,
+        "f1": 0.8771929824561403
+      },
+      "20": {
+        "correct": 589,
+        "precision": 0.9408945686900958,
+        "recall": 0.8598540145985402,
+        "f1": 0.8985507246376812
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8642335766423358,
+    "n_valid": 592,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 93
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261113,
+    "branch": "raw/default",
+    "matched": 634,
+    "false_positive": 78,
+    "false_negative": 51,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 634,
+    "mae_deg": 3.1652586264753273,
+    "median_deg": 2.0822321650534974,
+    "p90_deg": 6.5433449109099255,
+    "p95_deg": 9.377017738936727,
+    "max_deg": 40.771613546111354,
+    "counts_over_deg": {
+      "5": 112,
+      "10": 28,
+      "20": 6,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 522,
+        "precision": 0.7331460674157303,
+        "recall": 0.762043795620438,
+        "f1": 0.7473156764495347
+      },
+      "10": {
+        "correct": 606,
+        "precision": 0.851123595505618,
+        "recall": 0.8846715328467153,
+        "f1": 0.8675733715103794
+      },
+      "20": {
+        "correct": 628,
+        "precision": 0.8820224719101124,
+        "recall": 0.9167883211678832,
+        "f1": 0.8990694345025053
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9255474452554745,
+    "n_valid": 634,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 51
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261113,
+    "branch": "raw/threshold063",
+    "matched": 606,
+    "false_positive": 27,
+    "false_negative": 79,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 606,
+    "mae_deg": 2.7666677529445325,
+    "median_deg": 1.9826850359115298,
+    "p90_deg": 5.893283208416207,
+    "p95_deg": 8.219670495843658,
+    "max_deg": 19.37996185421116,
+    "counts_over_deg": {
+      "5": 92,
+      "10": 16,
+      "20": 0,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 514,
+        "precision": 0.8120063191153238,
+        "recall": 0.7503649635036497,
+        "f1": 0.779969650986343
+      },
+      "10": {
+        "correct": 590,
+        "precision": 0.9320695102685624,
+        "recall": 0.8613138686131386,
+        "f1": 0.8952959028831563
+      },
+      "20": {
+        "correct": 606,
+        "precision": 0.957345971563981,
+        "recall": 0.8846715328467153,
+        "f1": 0.9195751138088012
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8846715328467153,
+    "n_valid": 606,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 79
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261113,
+    "branch": "post_nms/default",
+    "matched": 634,
+    "false_positive": 78,
+    "false_negative": 51,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 634,
+    "mae_deg": 3.1652586264753273,
+    "median_deg": 2.0822321650534974,
+    "p90_deg": 6.5433449109099255,
+    "p95_deg": 9.377017738936727,
+    "max_deg": 40.771613546111354,
+    "counts_over_deg": {
+      "5": 112,
+      "10": 28,
+      "20": 6,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 522,
+        "precision": 0.7331460674157303,
+        "recall": 0.762043795620438,
+        "f1": 0.7473156764495347
+      },
+      "10": {
+        "correct": 606,
+        "precision": 0.851123595505618,
+        "recall": 0.8846715328467153,
+        "f1": 0.8675733715103794
+      },
+      "20": {
+        "correct": 628,
+        "precision": 0.8820224719101124,
+        "recall": 0.9167883211678832,
+        "f1": 0.8990694345025053
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9255474452554745,
+    "n_valid": 634,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 51
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261113,
+    "branch": "post_nms/threshold063",
+    "matched": 606,
+    "false_positive": 27,
+    "false_negative": 79,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 606,
+    "mae_deg": 2.7666677529445325,
+    "median_deg": 1.9826850359115298,
+    "p90_deg": 5.893283208416207,
+    "p95_deg": 8.219670495843658,
+    "max_deg": 19.37996185421116,
+    "counts_over_deg": {
+      "5": 92,
+      "10": 16,
+      "20": 0,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 514,
+        "precision": 0.8120063191153238,
+        "recall": 0.7503649635036497,
+        "f1": 0.779969650986343
+      },
+      "10": {
+        "correct": 590,
+        "precision": 0.9320695102685624,
+        "recall": 0.8613138686131386,
+        "f1": 0.8952959028831563
+      },
+      "20": {
+        "correct": 606,
+        "precision": 0.957345971563981,
+        "recall": 0.8846715328467153,
+        "f1": 0.9195751138088012
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8846715328467153,
+    "n_valid": 606,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 79
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261114,
+    "branch": "raw/default",
+    "matched": 631,
+    "false_positive": 85,
+    "false_negative": 54,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 631,
+    "mae_deg": 3.3602334302236456,
+    "median_deg": 1.8777137107658177,
+    "p90_deg": 6.859267510131616,
+    "p95_deg": 9.348345146308944,
+    "max_deg": 138.05844401458955,
+    "counts_over_deg": {
+      "5": 113,
+      "10": 28,
+      "20": 8,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 518,
+        "precision": 0.723463687150838,
+        "recall": 0.7562043795620438,
+        "f1": 0.7394718058529621
+      },
+      "10": {
+        "correct": 603,
+        "precision": 0.8421787709497207,
+        "recall": 0.8802919708029197,
+        "f1": 0.860813704496788
+      },
+      "20": {
+        "correct": 623,
+        "precision": 0.8701117318435754,
+        "recall": 0.9094890510948905,
+        "f1": 0.8893647394718058
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9211678832116789,
+    "n_valid": 631,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 54
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261114,
+    "branch": "raw/threshold063",
+    "matched": 608,
+    "false_positive": 28,
+    "false_negative": 77,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 608,
+    "mae_deg": 2.8922475773681207,
+    "median_deg": 1.833292502330238,
+    "p90_deg": 6.37605475585714,
+    "p95_deg": 8.582482218669409,
+    "max_deg": 40.495570364600695,
+    "counts_over_deg": {
+      "5": 98,
+      "10": 20,
+      "20": 4,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 510,
+        "precision": 0.8018867924528302,
+        "recall": 0.7445255474452555,
+        "f1": 0.7721423164269493
+      },
+      "10": {
+        "correct": 588,
+        "precision": 0.9245283018867925,
+        "recall": 0.8583941605839416,
+        "f1": 0.8902346707040121
+      },
+      "20": {
+        "correct": 604,
+        "precision": 0.949685534591195,
+        "recall": 0.8817518248175182,
+        "f1": 0.9144587433762301
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8875912408759125,
+    "n_valid": 608,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 77
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261114,
+    "branch": "post_nms/default",
+    "matched": 631,
+    "false_positive": 85,
+    "false_negative": 54,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 631,
+    "mae_deg": 3.3602334302236456,
+    "median_deg": 1.8777137107658177,
+    "p90_deg": 6.859267510131616,
+    "p95_deg": 9.348345146308944,
+    "max_deg": 138.05844401458955,
+    "counts_over_deg": {
+      "5": 113,
+      "10": 28,
+      "20": 8,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 518,
+        "precision": 0.723463687150838,
+        "recall": 0.7562043795620438,
+        "f1": 0.7394718058529621
+      },
+      "10": {
+        "correct": 603,
+        "precision": 0.8421787709497207,
+        "recall": 0.8802919708029197,
+        "f1": 0.860813704496788
+      },
+      "20": {
+        "correct": 623,
+        "precision": 0.8701117318435754,
+        "recall": 0.9094890510948905,
+        "f1": 0.8893647394718058
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9211678832116789,
+    "n_valid": 631,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 54
+  },
+  {
+    "role": "主表：去重",
+    "seed": 20261114,
+    "branch": "post_nms/threshold063",
+    "matched": 608,
+    "false_positive": 28,
+    "false_negative": 77,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 608,
+    "mae_deg": 2.8922475773681207,
+    "median_deg": 1.833292502330238,
+    "p90_deg": 6.37605475585714,
+    "p95_deg": 8.582482218669409,
+    "max_deg": 40.495570364600695,
+    "counts_over_deg": {
+      "5": 98,
+      "10": 20,
+      "20": 4,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 510,
+        "precision": 0.8018867924528302,
+        "recall": 0.7445255474452555,
+        "f1": 0.7721423164269493
+      },
+      "10": {
+        "correct": 588,
+        "precision": 0.9245283018867925,
+        "recall": 0.8583941605839416,
+        "f1": 0.8902346707040121
+      },
+      "20": {
+        "correct": 604,
+        "precision": 0.949685534591195,
+        "recall": 0.8817518248175182,
+        "f1": 0.9144587433762301
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8875912408759125,
+    "n_valid": 608,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 77
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261112,
+    "branch": "raw/default",
+    "matched": 623,
+    "false_positive": 95,
+    "false_negative": 62,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 623,
+    "mae_deg": 2.8154455821188535,
+    "median_deg": 1.7683520126365977,
+    "p90_deg": 6.288665566718323,
+    "p95_deg": 8.787669511850801,
+    "max_deg": 28.865408539585758,
+    "counts_over_deg": {
+      "5": 97,
+      "10": 20,
+      "20": 4,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 526,
+        "precision": 0.7325905292479109,
+        "recall": 0.7678832116788321,
+        "f1": 0.7498218104062723
+      },
+      "10": {
+        "correct": 603,
+        "precision": 0.8398328690807799,
+        "recall": 0.8802919708029197,
+        "f1": 0.8595866001425517
+      },
+      "20": {
+        "correct": 619,
+        "precision": 0.862116991643454,
+        "recall": 0.9036496350364963,
+        "f1": 0.8823948681397007
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9094890510948905,
+    "n_valid": 623,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 62
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261112,
+    "branch": "raw/threshold063",
+    "matched": 598,
+    "false_positive": 30,
+    "false_negative": 87,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 598,
+    "mae_deg": 2.608658039337621,
+    "median_deg": 1.7019771102995662,
+    "p90_deg": 5.801467528527766,
+    "p95_deg": 7.690004413423906,
+    "max_deg": 28.865408539585758,
+    "counts_over_deg": {
+      "5": 85,
+      "10": 14,
+      "20": 2,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 513,
+        "precision": 0.8168789808917197,
+        "recall": 0.7489051094890511,
+        "f1": 0.7814166031987814
+      },
+      "10": {
+        "correct": 584,
+        "precision": 0.9299363057324841,
+        "recall": 0.8525547445255475,
+        "f1": 0.8895658796648895
+      },
+      "20": {
+        "correct": 596,
+        "precision": 0.9490445859872612,
+        "recall": 0.8700729927007299,
+        "f1": 0.9078446306169079
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.872992700729927,
+    "n_valid": 598,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 87
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261112,
+    "branch": "post_nms/default",
+    "matched": 623,
+    "false_positive": 93,
+    "false_negative": 62,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 623,
+    "mae_deg": 2.8154455821188535,
+    "median_deg": 1.7683520126365977,
+    "p90_deg": 6.288665566718323,
+    "p95_deg": 8.787669511850801,
+    "max_deg": 28.865408539585758,
+    "counts_over_deg": {
+      "5": 97,
+      "10": 20,
+      "20": 4,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 526,
+        "precision": 0.7346368715083799,
+        "recall": 0.7678832116788321,
+        "f1": 0.7508922198429693
+      },
+      "10": {
+        "correct": 603,
+        "precision": 0.8421787709497207,
+        "recall": 0.8802919708029197,
+        "f1": 0.860813704496788
+      },
+      "20": {
+        "correct": 619,
+        "precision": 0.8645251396648045,
+        "recall": 0.9036496350364963,
+        "f1": 0.8836545324768023
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9094890510948905,
+    "n_valid": 623,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 62
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261112,
+    "branch": "post_nms/threshold063",
+    "matched": 598,
+    "false_positive": 30,
+    "false_negative": 87,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 598,
+    "mae_deg": 2.608658039337621,
+    "median_deg": 1.7019771102995662,
+    "p90_deg": 5.801467528527766,
+    "p95_deg": 7.690004413423906,
+    "max_deg": 28.865408539585758,
+    "counts_over_deg": {
+      "5": 85,
+      "10": 14,
+      "20": 2,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 513,
+        "precision": 0.8168789808917197,
+        "recall": 0.7489051094890511,
+        "f1": 0.7814166031987814
+      },
+      "10": {
+        "correct": 584,
+        "precision": 0.9299363057324841,
+        "recall": 0.8525547445255475,
+        "f1": 0.8895658796648895
+      },
+      "20": {
+        "correct": 596,
+        "precision": 0.9490445859872612,
+        "recall": 0.8700729927007299,
+        "f1": 0.9078446306169079
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.872992700729927,
+    "n_valid": 598,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 87
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261113,
+    "branch": "raw/default",
+    "matched": 625,
+    "false_positive": 74,
+    "false_negative": 60,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 625,
+    "mae_deg": 3.083293833849558,
+    "median_deg": 1.6988996655160236,
+    "p90_deg": 6.657817211544649,
+    "p95_deg": 8.995015835277698,
+    "max_deg": 118.79706405018669,
+    "counts_over_deg": {
+      "5": 96,
+      "10": 24,
+      "20": 5,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 529,
+        "precision": 0.7567954220314735,
+        "recall": 0.7722627737226277,
+        "f1": 0.7644508670520231
+      },
+      "10": {
+        "correct": 601,
+        "precision": 0.8597997138769671,
+        "recall": 0.8773722627737226,
+        "f1": 0.8684971098265896
+      },
+      "20": {
+        "correct": 620,
+        "precision": 0.8869814020028612,
+        "recall": 0.9051094890510949,
+        "f1": 0.8959537572254336
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9124087591240876,
+    "n_valid": 625,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 60
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261113,
+    "branch": "raw/threshold063",
+    "matched": 599,
+    "false_positive": 28,
+    "false_negative": 86,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 599,
+    "mae_deg": 2.581528693091986,
+    "median_deg": 1.653200212807036,
+    "p90_deg": 6.157826359913783,
+    "p95_deg": 7.942844902648359,
+    "max_deg": 17.498940961095457,
+    "counts_over_deg": {
+      "5": 83,
+      "10": 17,
+      "20": 0,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 516,
+        "precision": 0.8229665071770335,
+        "recall": 0.7532846715328467,
+        "f1": 0.7865853658536586
+      },
+      "10": {
+        "correct": 582,
+        "precision": 0.9282296650717703,
+        "recall": 0.8496350364963504,
+        "f1": 0.8871951219512195
+      },
+      "20": {
+        "correct": 599,
+        "precision": 0.9553429027113237,
+        "recall": 0.8744525547445255,
+        "f1": 0.913109756097561
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8744525547445255,
+    "n_valid": 599,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 86
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261113,
+    "branch": "post_nms/default",
+    "matched": 625,
+    "false_positive": 74,
+    "false_negative": 60,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 625,
+    "mae_deg": 3.083293833849558,
+    "median_deg": 1.6988996655160236,
+    "p90_deg": 6.657817211544649,
+    "p95_deg": 8.995015835277698,
+    "max_deg": 118.79706405018669,
+    "counts_over_deg": {
+      "5": 96,
+      "10": 24,
+      "20": 5,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 529,
+        "precision": 0.7567954220314735,
+        "recall": 0.7722627737226277,
+        "f1": 0.7644508670520231
+      },
+      "10": {
+        "correct": 601,
+        "precision": 0.8597997138769671,
+        "recall": 0.8773722627737226,
+        "f1": 0.8684971098265896
+      },
+      "20": {
+        "correct": 620,
+        "precision": 0.8869814020028612,
+        "recall": 0.9051094890510949,
+        "f1": 0.8959537572254336
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9124087591240876,
+    "n_valid": 625,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 60
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261113,
+    "branch": "post_nms/threshold063",
+    "matched": 599,
+    "false_positive": 28,
+    "false_negative": 86,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 599,
+    "mae_deg": 2.581528693091986,
+    "median_deg": 1.653200212807036,
+    "p90_deg": 6.157826359913783,
+    "p95_deg": 7.942844902648359,
+    "max_deg": 17.498940961095457,
+    "counts_over_deg": {
+      "5": 83,
+      "10": 17,
+      "20": 0,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 516,
+        "precision": 0.8229665071770335,
+        "recall": 0.7532846715328467,
+        "f1": 0.7865853658536586
+      },
+      "10": {
+        "correct": 582,
+        "precision": 0.9282296650717703,
+        "recall": 0.8496350364963504,
+        "f1": 0.8871951219512195
+      },
+      "20": {
+        "correct": 599,
+        "precision": 0.9553429027113237,
+        "recall": 0.8744525547445255,
+        "f1": 0.913109756097561
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8744525547445255,
+    "n_valid": 599,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 86
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261114,
+    "branch": "raw/default",
+    "matched": 629,
+    "false_positive": 79,
+    "false_negative": 56,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 629,
+    "mae_deg": 3.5758923647987095,
+    "median_deg": 1.7838429832517875,
+    "p90_deg": 6.3424931355948475,
+    "p95_deg": 8.923806827504446,
+    "max_deg": 168.42078067882102,
+    "counts_over_deg": {
+      "5": 86,
+      "10": 25,
+      "20": 8,
+      "150": 1
+    },
+    "joint": {
+      "5": {
+        "correct": 543,
+        "precision": 0.7669491525423728,
+        "recall": 0.7927007299270074,
+        "f1": 0.7796123474515434
+      },
+      "10": {
+        "correct": 604,
+        "precision": 0.8531073446327684,
+        "recall": 0.8817518248175182,
+        "f1": 0.8671931083991385
+      },
+      "20": {
+        "correct": 621,
+        "precision": 0.8771186440677966,
+        "recall": 0.9065693430656935,
+        "f1": 0.8916008614501076
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9182481751824818,
+    "n_valid": 629,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 56
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261114,
+    "branch": "raw/threshold063",
+    "matched": 602,
+    "false_positive": 30,
+    "false_negative": 83,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 602,
+    "mae_deg": 2.562416651307573,
+    "median_deg": 1.7269511505849948,
+    "p90_deg": 5.74089056969301,
+    "p95_deg": 7.939238217727592,
+    "max_deg": 35.846589854655235,
+    "counts_over_deg": {
+      "5": 71,
+      "10": 15,
+      "20": 1,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 531,
+        "precision": 0.8401898734177216,
+        "recall": 0.7751824817518248,
+        "f1": 0.806378132118451
+      },
+      "10": {
+        "correct": 587,
+        "precision": 0.9287974683544303,
+        "recall": 0.8569343065693431,
+        "f1": 0.8914198936977981
+      },
+      "20": {
+        "correct": 601,
+        "precision": 0.9509493670886076,
+        "recall": 0.8773722627737226,
+        "f1": 0.9126803340926348
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8788321167883212,
+    "n_valid": 602,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 83
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261114,
+    "branch": "post_nms/default",
+    "matched": 629,
+    "false_positive": 79,
+    "false_negative": 56,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 629,
+    "mae_deg": 3.5758923647987095,
+    "median_deg": 1.7838429832517875,
+    "p90_deg": 6.3424931355948475,
+    "p95_deg": 8.923806827504446,
+    "max_deg": 168.42078067882102,
+    "counts_over_deg": {
+      "5": 86,
+      "10": 25,
+      "20": 8,
+      "150": 1
+    },
+    "joint": {
+      "5": {
+        "correct": 543,
+        "precision": 0.7669491525423728,
+        "recall": 0.7927007299270074,
+        "f1": 0.7796123474515434
+      },
+      "10": {
+        "correct": 604,
+        "precision": 0.8531073446327684,
+        "recall": 0.8817518248175182,
+        "f1": 0.8671931083991385
+      },
+      "20": {
+        "correct": 621,
+        "precision": 0.8771186440677966,
+        "recall": 0.9065693430656935,
+        "f1": 0.8916008614501076
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.9182481751824818,
+    "n_valid": 629,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 56
+  },
+  {
+    "role": "补充：完整划分",
+    "seed": 20261114,
+    "branch": "post_nms/threshold063",
+    "matched": 602,
+    "false_positive": 30,
+    "false_negative": 83,
+    "matched_invalid_direction": 0,
+    "angle_outputs": 602,
+    "mae_deg": 2.562416651307573,
+    "median_deg": 1.7269511505849948,
+    "p90_deg": 5.74089056969301,
+    "p95_deg": 7.939238217727592,
+    "max_deg": 35.846589854655235,
+    "counts_over_deg": {
+      "5": 71,
+      "10": 15,
+      "20": 1,
+      "150": 0
+    },
+    "joint": {
+      "5": {
+        "correct": 531,
+        "precision": 0.8401898734177216,
+        "recall": 0.7751824817518248,
+        "f1": 0.806378132118451
+      },
+      "10": {
+        "correct": 587,
+        "precision": 0.9287974683544303,
+        "recall": 0.8569343065693431,
+        "f1": 0.8914198936977981
+      },
+      "20": {
+        "correct": 601,
+        "precision": 0.9509493670886076,
+        "recall": 0.8773722627737226,
+        "f1": 0.9126803340926348
+      }
+    },
+    "n_truth": 685,
+    "coverage": 0.8788321167883212,
+    "n_valid": 602,
+    "n_invalid_direction": 0,
+    "n_unmatched_truth": 83
+  }
+]

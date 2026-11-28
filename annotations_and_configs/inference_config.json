@@ -1,0 +1,170 @@
+{
+  "state": "authorized_by_user_after_synthetic_tests_and_updated_freeze",
+  "seeds": [
+    20261112,
+    20261113,
+    20261114
+  ],
+  "checkpoints": {
+    "20261112": {
+      "path": "${MODEL_ROOT}/baseline_v1_20261112/epoch_200.pth",
+      "sha256": "b07fbd018746d316ad7925266831c2a5029319a7de7003f6f2825086aa8baa08"
+    },
+    "20261113": {
+      "path": "${MODEL_ROOT}/baseline_v1_20261113/epoch_200.pth",
+      "sha256": "028ef028974492ba9e29f2b2cfa1c8c0e52186cf0f2a34865d9735b0ddb2a249"
+    },
+    "20261114": {
+      "path": "${MODEL_ROOT}/baseline_v1_20261114/epoch_200.pth",
+      "sha256": "6e869b3e5872fc43ad8216581145c4e8ed59012ac58e3f71c54e43faeadfed54"
+    }
+  },
+  "model": "VDN ResNet18, 1 joint, 3 deconvolution layers [256,256,256], kernels [4,4,4]; checkpoint state_dict",
+  "image_count": 180,
+  "crop_factors": [
+    1.0
+  ],
+  "preprocessing": {
+    "geometry_source": "crossdataset_vdn_v1/run_cross_inference.py:geometry (import unchanged)",
+    "read": "cv2.IMREAD_COLOR | cv2.IMREAD_IGNORE_ORIENTATION",
+    "channels": "preserve legacy BGR array passed to PIL without RGB conversion",
+    "affine": "ROI clipped to image; square max side; scale=max_side/200*1.25; rotation=0",
+    "input": [
+      384,
+      384
+    ],
+    "heatmap": [
+      96,
+      96
+    ],
+    "interpolation": "cv2.INTER_LINEAR",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "peak_selection": "author local maxima min_distance=3 threshold_rel=0.1; first 3 in author order; highest score, ties retain author order; never GT-assisted reselection",
+  "vector_norm_epsilon": 1e-06,
+  "modes": {
+    "default": null,
+    "threshold063": 0.63
+  },
+  "evaluation": {
+    "truth": "original-image B-to-C atan2; directed 0-360 degrees",
+    "error": "abs((prediction-truth+180)%360-180)",
+    "coverage": "valid retained predictions / all group images with valid truth",
+    "error_statistics_denominator": "valid retained predictions only; no-output counts separately, never assigned zero error",
+    "percentiles": "linear interpolation numpy.quantile",
+    "counts": "strictly >5, >10, >20 degrees among valid outputs",
+    "groups": [
+      "seed",
+      "seed x meter",
+      "seed x meter x setting",
+      "independent position/attribute/drift/zoom slices within each base group"
+    ],
+    "frozen_attributes": [
+      "liquid_interface_visible",
+      "needle_crosses_interface",
+      "bc_cross_interface",
+      "segment_side",
+      "counterweight_prominent",
+      "drift_flag"
+    ],
+    "no_aggregate_AP": true,
+    "meter_settings": {
+      "M025": [
+        "0.025",
+        "0.075",
+        "0.125",
+        "0.175"
+      ],
+      "M06": [
+        "0.06",
+        "0.18",
+        "0.30",
+        "0.42"
+      ],
+      "M25": [
+        "0.25",
+        "0.75",
+        "1.25",
+        "1.75"
+      ]
+    },
+    "slice_values": {
+      "position": [
+        "front",
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "liquid_interface_visible": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "needle_crosses_interface": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "counterweight_prominent": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "drift_flag": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "zoom_comparison": [
+        "include_all",
+        "exclude_10628",
+        "only_10628"
+      ]
+    },
+    "small_cells": "n_valid>=10: MAE,median,P90,P95,max plus counts/coverage; n_valid<10: counts,coverage,max only; other error stats null. n_valid0 max null. Empty declared strata retained with denominator0.",
+    "zoom_definition": "Frozen EXIF digital_zoom exactly string1.0628;17/180 eval images; no image exclusion from primary analysis. Separate descriptive include_all180/exclude163/only17 slices.",
+    "raw_hash_order": "Immediately after each predictions_seed.json save, write predictions_seed.sha256. Verify before scoring. No metrics before all raw saves/hashes.",
+    "technical_failures": "NaN/nonfinite outputs logged and retained invalid under pre-existing policy; exceptions retain full traceback/logs and halt. No automatic retries. Any subsequent change requires new version."
+  },
+  "scope": "3 dedup models only, 540 image-model forward passes; 2 scoring policies from same predictions; canonical factor1 only, no additional crop or association experiments",
+  "prohibitions": [
+    "no training",
+    "no new-data tuning",
+    "no Pointer-10K test access",
+    "no GT-based peak selection",
+    "no exclusions based on error or drift"
+  ],
+  "legacy_source_hashes": {
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\config.py": "504766a3e433cd2c0922cc479bd83faa06aa94caea2dbb1b25feb155afce8a36",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\evaluate.py": "f20d2b0e7d11ad1c10a64f1d2fcc6bf67711c429490070c0560f7ba1560c4f62",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\inference.py": "9e43dcc0b7804ecfcec342d90810b3b59b0b830f5661640799416261672ba551",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\loss.py": "1451b10b26e366807cb266cf929f9f43a61e2d3b5a86304915630bf49a31638c",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\core\\trainval.py": "079ee4130bceed64db87aa7a63af4065fae0e9c766451f768982952855e48828",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\models\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\models\\vdn_model.py": "d855911a2eef8f4a67109c4168c8de45059c33acd10144d80085dc94f4b5ceec",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\models\\vdn_res2net.py": "07dcec36e8e97a57bce7420a37bc5397c4226509037eb1510956d2edc62fcc83",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\utils\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\utils\\transforms.py": "5fb46b066d0bef44062ec0d9b845e1a0e14af09d0d41ee2c9a7002b08319215f",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\utils\\utils.py": "8781eba1f74769962b96bb6b602953fc6b1cebf04e659d451fb31877fd400c4f",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\utils\\vis.py": "d8ddbd6b8abc8a3b256eb7c5a78f6e2db450390afb91cfea81f256be41e2b6fa",
+    "${RESEARCH_ROOT}\\vdn_smoke\\eval_compat\\libs\\utils\\zipreader.py": "37391619691e06b3853bb522c061c0e82fb0a7df879a9ccf4854cc77427a54df",
+    "${RESEARCH_ROOT}\\crossdataset_vdn_v1\\check_cross_inputs.py": "66fd072ced0363fc38caa189dbfe6bb3ea71de99f9583ee445ab73c649771ca4",
+    "${RESEARCH_ROOT}\\crossdataset_vdn_v1\\cross_core.py": "c1eb84b62caa0ce4a6712b0b7cb32fa50060958db0d440908f6d7bc867d1658e",
+    "${RESEARCH_ROOT}\\crossdataset_vdn_v1\\evaluate_cross.py": "300263ba9d41ef3546f7000c5631256e669ab0dea1dbe0d3643fbf72124126f8",
+    "${RESEARCH_ROOT}\\crossdataset_vdn_v1\\run_cross_inference.py": "a2cb0284a8126d0a48e4b3476076efcc291768efe5e8bf89b7f9a7900562e7c7"
+  },
+  "output_spec_version": "v2_before_first_inference",
+  "crop_comparability": "User-confirmed scope: new acquisition evaluates only canonical factor1.0 to keep this analysis fixed; crop robustness not evaluated. Old240 evaluated five factors. Compare only canonical operating-point descriptions; protocols/entities/annotation definitions differ, so datasets are not fully comparable. No claim of crop robustness on fresh180.",
+  "auxiliary_ground_truth_association": "Not run on fresh180; no auxiliary association scores and no GT-based reselection."
+}

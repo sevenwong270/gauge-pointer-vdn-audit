@@ -1,0 +1,4142 @@
+[
+  {
+    "id": "N001",
+    "B": [
+      1316.0954446854664,
+      2443.248169243287
+    ],
+    "C": [
+      922.9327548806941,
+      2579.892595606184
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N002",
+    "B": [
+      1191.6502325581396,
+      2451.0125523012553
+    ],
+    "C": [
+      1198,
+      2370.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N003",
+    "B": [
+      1360.253023255814,
+      2736.647140864714
+    ],
+    "C": [
+      1377.399069767442,
+      2428.1617852161785
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N004",
+    "B": [
+      1359.7786818551667,
+      2290.7936507936506
+    ],
+    "C": [
+      1358,
+      2198.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N005",
+    "B": [
+      1274.792514239219,
+      2928.4493284493283
+    ],
+    "C": [
+      1039.8307567127747,
+      2735.90231990232
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N006",
+    "B": [
+      1297.2888527257933,
+      2778.4126984126983
+    ],
+    "C": [
+      1184,
+      2690.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N007",
+    "B": [
+      1187.306753458096,
+      2655.8827838827838
+    ],
+    "C": [
+      849.8616761594792,
+      2753.4065934065934
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N008",
+    "B": [
+      1234.7990235964198,
+      2500.844932844933
+    ],
+    "C": [
+      872.3580146460537,
+      2625.875457875458
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N009",
+    "B": [
+      1314.786004882018,
+      2170.7643467643466
+    ],
+    "C": [
+      1184,
+      2054.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N010",
+    "B": [
+      1276.1127982646422,
+      2559.8958502847845
+    ],
+    "C": [
+      1274,
+      2434.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N011",
+    "B": [
+      1309.4316702819956,
+      2353.2628152969896
+    ],
+    "C": [
+      1142,
+      2232.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N012",
+    "B": [
+      1296.1041214750542,
+      2103.3034987794954
+    ],
+    "C": [
+      846.2993492407809,
+      2249.946297803092
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N013",
+    "B": [
+      1296.1041214750542,
+      2169.959316517494
+    ],
+    "C": [
+      886.2819956616052,
+      2303.2709519934906
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N014",
+    "B": [
+      1396.060737527115,
+      2193.2888527257933
+    ],
+    "C": [
+      1238,
+      2078.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N015",
+    "B": [
+      1252.7895878524946,
+      2696.540276647681
+    ],
+    "C": [
+      766.3340563991324,
+      2796.5240032546785
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N016",
+    "B": [
+      1329.4229934924078,
+      2819.853539462978
+    ],
+    "C": [
+      1550,
+      2692.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N017",
+    "B": [
+      1352.7462039045554,
+      2133.298616761595
+    ],
+    "C": [
+      1530,
+      2002.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N018",
+    "B": [
+      1262.7852494577007,
+      2589.8909682668836
+    ],
+    "C": [
+      673.0412147505423,
+      2723.2026037428805
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N019",
+    "B": [
+      1449.3709327548806,
+      2429.9170056956877
+    ],
+    "C": [
+      1062.8720173535792,
+      2559.8958502847845
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N020",
+    "B": [
+      1386.0650759219088,
+      2189.956061838893
+    ],
+    "C": [
+      1016.2255965292842,
+      2326.60048820179
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N021",
+    "B": [
+      1329.4229934924078,
+      2746.53213995118
+    ],
+    "C": [
+      1597.44,
+      2565.2663877266386
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N022",
+    "B": [
+      1348.8223255813953,
+      2428.1617852161785
+    ],
+    "C": [
+      805.8641860465116,
+      2091.1129707112973
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N023",
+    "B": [
+      1277.380465116279,
+      2436.730822873082
+    ],
+    "C": [
+      865.8753488372093,
+      2550.984658298466
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N024",
+    "B": [
+      1457.413953488372,
+      2553.8410041841003
+    ],
+    "C": [
+      1656,
+      2430.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N025",
+    "B": [
+      1203.080930232558,
+      2682.3765690376567
+    ],
+    "C": [
+      1070,
+      2584.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N026",
+    "B": [
+      1257.3767441860466,
+      2093.9693165969315
+    ],
+    "C": [
+      1256,
+      1986.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N027",
+    "B": [
+      1297.3841860465116,
+      2416.73640167364
+    ],
+    "C": [
+      1292,
+      2310.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N028",
+    "B": [
+      1417.4065116279069,
+      2508.139470013947
+    ],
+    "C": [
+      1700.1844818231145,
+      2316.4458909682667
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N029",
+    "B": [
+      1370,
+      2628.1875
+    ],
+    "C": [
+      840,
+      2754.1875
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N030",
+    "B": [
+      1422,
+      2400.1875
+    ],
+    "C": [
+      1108,
+      2168.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N031",
+    "B": [
+      1508,
+      2054.1875
+    ],
+    "C": [
+      1852,
+      1808.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N032",
+    "B": [
+      1266,
+      2194.1875
+    ],
+    "C": [
+      1268,
+      2076.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N033",
+    "B": [
+      1364,
+      2076.1875
+    ],
+    "C": [
+      1366,
+      1968.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N034",
+    "B": [
+      1202,
+      2574.1875
+    ],
+    "C": [
+      872,
+      2676.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N035",
+    "B": [
+      1562,
+      2334.1875
+    ],
+    "C": [
+      1706,
+      2226.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N036",
+    "B": [
+      1250,
+      2610.1875
+    ],
+    "C": [
+      1406,
+      2508.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N037",
+    "B": [
+      1290,
+      2110.1875
+    ],
+    "C": [
+      1132,
+      1990.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N038",
+    "B": [
+      1276,
+      2310.1875
+    ],
+    "C": [
+      952,
+      2046.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N039",
+    "B": [
+      1306,
+      2342.1875
+    ],
+    "C": [
+      972,
+      2078.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N040",
+    "B": [
+      1428,
+      2174.1875
+    ],
+    "C": [
+      1018,
+      2318.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N041",
+    "B": [
+      1234,
+      1976.1875
+    ],
+    "C": [
+      892,
+      2094.1875
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N042",
+    "B": [
+      1178,
+      2338.1875
+    ],
+    "C": [
+      1326,
+      2222.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N043",
+    "B": [
+      1546,
+      2010.1875
+    ],
+    "C": [
+      1544,
+      1900.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N044",
+    "B": [
+      1464,
+      2114.1875
+    ],
+    "C": [
+      1318,
+      2004.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N045",
+    "B": [
+      1386,
+      2592.1875
+    ],
+    "C": [
+      1392,
+      2038.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N046",
+    "B": [
+      1184,
+      2190.1875
+    ],
+    "C": [
+      1066,
+      2088.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N047",
+    "B": [
+      1370,
+      2410.1875
+    ],
+    "C": [
+      1602,
+      2272.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N048",
+    "B": [
+      1346,
+      2054.1875
+    ],
+    "C": [
+      1492,
+      1948.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N049",
+    "B": [
+      1262,
+      2018.1875
+    ],
+    "C": [
+      924,
+      2100.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N050",
+    "B": [
+      1320,
+      2050.1875
+    ],
+    "C": [
+      1324,
+      1950.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N051",
+    "B": [
+      1212,
+      2772.1875
+    ],
+    "C": [
+      1216,
+      2702.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N052",
+    "B": [
+      1384,
+      2058.1875
+    ],
+    "C": [
+      1544,
+      1936.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N053",
+    "B": [
+      1288,
+      2246.1875
+    ],
+    "C": [
+      1004,
+      1966.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N054",
+    "B": [
+      1202,
+      2266.1875
+    ],
+    "C": [
+      856,
+      1978.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N055",
+    "B": [
+      1224,
+      2436.1875
+    ],
+    "C": [
+      908,
+      2520.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N056",
+    "B": [
+      1360,
+      2446.1875
+    ],
+    "C": [
+      1502,
+      2336.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N057",
+    "B": [
+      1510,
+      2174.1875
+    ],
+    "C": [
+      1658,
+      2062.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N058",
+    "B": [
+      1446,
+      2128.1875
+    ],
+    "C": [
+      1302,
+      2012.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N059",
+    "B": [
+      1248,
+      2474.1875
+    ],
+    "C": [
+      1048,
+      2346.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N060",
+    "B": [
+      1368,
+      2082.1875
+    ],
+    "C": [
+      1520,
+      1974.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N061",
+    "B": [
+      1284,
+      2452.1875
+    ],
+    "C": [
+      1282,
+      2348.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N062",
+    "B": [
+      1446,
+      2140.1875
+    ],
+    "C": [
+      1822,
+      1894.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N063",
+    "B": [
+      1286,
+      2572.1875
+    ],
+    "C": [
+      1572,
+      2394.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N064",
+    "B": [
+      1274,
+      2112.1875
+    ],
+    "C": [
+      1424,
+      1988.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N065",
+    "B": [
+      1172,
+      2590.1875
+    ],
+    "C": [
+      588,
+      2734.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N066",
+    "B": [
+      1170,
+      2490.1875
+    ],
+    "C": [
+      1176,
+      2406.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N067",
+    "B": [
+      1566,
+      2050.1875
+    ],
+    "C": [
+      1126,
+      2208.1875
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N068",
+    "B": [
+      1298,
+      2244.1875
+    ],
+    "C": [
+      1620,
+      2014.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N069",
+    "B": [
+      1380,
+      2324.1875
+    ],
+    "C": [
+      1242,
+      2216.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N070",
+    "B": [
+      1166,
+      2598.1875
+    ],
+    "C": [
+      1172,
+      2520.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N071",
+    "B": [
+      1374,
+      2266.1875
+    ],
+    "C": [
+      982,
+      2388.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N072",
+    "B": [
+      1304,
+      2210.1875
+    ],
+    "C": [
+      1468,
+      2094.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N073",
+    "B": [
+      1174,
+      1962.1875
+    ],
+    "C": [
+      1038,
+      1844.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N074",
+    "B": [
+      1310,
+      2818.1875
+    ],
+    "C": [
+      1314,
+      2746.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N075",
+    "B": [
+      1438.1939218523878,
+      2473.8100922409117
+    ],
+    "C": [
+      1438,
+      2368.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N076",
+    "B": [
+      1315.9363241678727,
+      2502.7021161150296
+    ],
+    "C": [
+      1304.821997105644,
+      1953.7536625067823
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N077",
+    "B": [
+      1009.1808972503618,
+      2869.408572978839
+    ],
+    "C": [
+      818,
+      2758.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N078",
+    "B": [
+      1231.4674384949349,
+      2089.323928377645
+    ],
+    "C": [
+      1074,
+      1972.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N079",
+    "B": [
+      1135.8842257597685,
+      2329.34997287032
+    ],
+    "C": [
+      1306,
+      2202.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N080",
+    "B": [
+      1273.7018813314037,
+      2556.041237113402
+    ],
+    "C": [
+      1410,
+      2468.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N081",
+    "B": [
+      1160.3357452966716,
+      2202.669560499186
+    ],
+    "C": [
+      820.2373371924747,
+      2293.790558871405
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N082",
+    "B": [
+      1249.2503617945008,
+      2198.2246337493216
+    ],
+    "C": [
+      1252,
+      2092.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N083",
+    "B": [
+      1287.0390738060782,
+      2391.5789473684213
+    ],
+    "C": [
+      1130,
+      2266.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N084",
+    "B": [
+      1180.341534008683,
+      2480.477482365708
+    ],
+    "C": [
+      926,
+      2334.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N085",
+    "B": [
+      1411.5195369030391,
+      2471.5876288659792
+    ],
+    "C": [
+      1412,
+      2386.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N086",
+    "B": [
+      1233.6903039073807,
+      2756.0629408572977
+    ],
+    "C": [
+      1120,
+      2666.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N087",
+    "B": [
+      1238.136034732272,
+      2162.665219750407
+    ],
+    "C": [
+      1253.6960926193922,
+      1691.5029842647857
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N088",
+    "B": [
+      1195.9015918958032,
+      2358.2419967444384
+    ],
+    "C": [
+      1070,
+      2240.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N089",
+    "B": [
+      1449.3082489146166,
+      2122.6608790016276
+    ],
+    "C": [
+      1829.4182344428364,
+      1873.7449810092241
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N090",
+    "B": [
+      1189.232995658466,
+      2416.026044492675
+    ],
+    "C": [
+      1058,
+      2314.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N091",
+    "B": [
+      1218.1302460202605,
+      2291.5680954964732
+    ],
+    "C": [
+      1220,
+      2188.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N092",
+    "B": [
+      1102.5412445730824,
+      2849.4064026044493
+    ],
+    "C": [
+      517.9276410998552,
+      2991.6440586001086
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N093",
+    "B": [
+      1349.2793053545586,
+      2204.8920238741184
+    ],
+    "C": [
+      1660.4804630969609,
+      1987.090613130765
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N094",
+    "B": [
+      1278.1476121562953,
+      2371.5767769940317
+    ],
+    "C": [
+      1144,
+      2264.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N095",
+    "B": [
+      1529.3314037626628,
+      2213.781877373847
+    ],
+    "C": [
+      1547.1143270622288,
+      1811.5160065111231
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N096",
+    "B": [
+      1353.7250361794502,
+      2264.8985349972872
+    ],
+    "C": [
+      1356,
+      2172.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "no",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N097",
+    "B": [
+      1331.4963820549929,
+      2647.1622354856213
+    ],
+    "C": [
+      991.397973950796,
+      2764.9527943570265
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N098",
+    "B": [
+      1267.0332850940665,
+      2131.5507325013564
+    ],
+    "C": [
+      1275.9247467438495,
+      1684.835594139989
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N099",
+    "B": [
+      1284.8162083936325,
+      2107.1036353771024
+    ],
+    "C": [
+      931.3806078147612,
+      2218.226804123711
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N100",
+    "B": [
+      1084.7583212735167,
+      2133.773195876289
+    ],
+    "C": [
+      910,
+      2002.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N101",
+    "B": [
+      1204.7930535455862,
+      2200.447097124254
+    ],
+    "C": [
+      611.287988422576,
+      1824.8507867607161
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N102",
+    "B": [
+      1387.068017366136,
+      2402.691264243082
+    ],
+    "C": [
+      1630,
+      2260.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N103",
+    "B": [
+      1495.9884225759768,
+      2011.537710255019
+    ],
+    "C": [
+      1498,
+      1910.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N104",
+    "B": [
+      1240.3589001447178,
+      2178.222463374932
+    ],
+    "C": [
+      893.5918958031838,
+      2280.4557786218124
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N105",
+    "B": [
+      1309.2677279305356,
+      2489.367335865437
+    ],
+    "C": [
+      1323.1032558139534,
+      2176
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N106",
+    "B": [
+      1292.2896663954434,
+      2648.3809523809523
+    ],
+    "C": [
+      1852.1985353946297,
+      2373.3137973137973
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N107",
+    "B": [
+      1147.313262815297,
+      2385.8168498168498
+    ],
+    "C": [
+      792.3710333604556,
+      2488.3418803418804
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N108",
+    "B": [
+      1304.787632221318,
+      2050.735042735043
+    ],
+    "C": [
+      852.3612693246542,
+      2180.766788766789
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N109",
+    "B": [
+      1454.7632221318145,
+      2370.813186813187
+    ],
+    "C": [
+      1604,
+      2260.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N110",
+    "B": [
+      1162.3108218063467,
+      2055.736263736264
+    ],
+    "C": [
+      1026,
+      1926.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N111",
+    "B": [
+      1307.287225386493,
+      2065.738705738706
+    ],
+    "C": [
+      1148,
+      1940.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N112",
+    "B": [
+      1197.3051261187957,
+      2383.3162393162393
+    ],
+    "C": [
+      632.3970707892596,
+      2508.3467643467643
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N113",
+    "B": [
+      1062.327095199349,
+      2710.896214896215
+    ],
+    "C": [
+      492.41985353946296,
+      2835.92673992674
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N114",
+    "B": [
+      1387.2742066720912,
+      2213.2747252747254
+    ],
+    "C": [
+      1386,
+      2120.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N115",
+    "B": [
+      1194.8055329536207,
+      2595.868131868132
+    ],
+    "C": [
+      587.4043938161107,
+      2250.7838827838827
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N116",
+    "B": [
+      1549.7477624084622,
+      2088.2442002442003
+    ],
+    "C": [
+      1696,
+      1978.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N117",
+    "B": [
+      1202.3043124491458,
+      2050.735042735043
+    ],
+    "C": [
+      862.359641985354,
+      2148.258852258852
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N118",
+    "B": [
+      1379.7754271765664,
+      2293.294261294261
+    ],
+    "C": [
+      1692.2245728234336,
+      2058.2368742368744
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N119",
+    "B": [
+      1149.812855980472,
+      2358.3101343101343
+    ],
+    "C": [
+      918,
+      2218.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N120",
+    "B": [
+      1257.2953620829944,
+      2278.290598290598
+    ],
+    "C": [
+      849.8616761594792,
+      2443.3308913308915
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N121",
+    "B": [
+      1154.8120423108219,
+      2540.8547008547007
+    ],
+    "C": [
+      822.3661513425549,
+      2635.8778998779
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N122",
+    "B": [
+      1334.7827502034174,
+      2353.3089133089134
+    ],
+    "C": [
+      1089.8226200162735,
+      2123.252747252747
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N123",
+    "B": [
+      1199.8047192839706,
+      2173.264957264957
+    ],
+    "C": [
+      1202,
+      2074.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N124",
+    "B": [
+      1469.760781122864,
+      2590.866910866911
+    ],
+    "C": [
+      1590,
+      2504.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N125",
+    "B": [
+      1149.812855980472,
+      2090.744810744811
+    ],
+    "C": [
+      689.8877135882832,
+      2235.78021978022
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N126",
+    "B": [
+      1242.2978030919446,
+      2505.846153846154
+    ],
+    "C": [
+      1134,
+      2418.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N127",
+    "B": [
+      1244.7973962571195,
+      2533.352869352869
+    ],
+    "C": [
+      689.8877135882832,
+      2648.3809523809523
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N128",
+    "B": [
+      1209.8030919446705,
+      1998.2222222222222
+    ],
+    "C": [
+      862.359641985354,
+      2095.746031746032
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N129",
+    "B": [
+      1342.2815296989422,
+      2240.781440781441
+    ],
+    "C": [
+      1186,
+      2128.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N130",
+    "B": [
+      1272.292921074044,
+      2445.831501831502
+    ],
+    "C": [
+      1500,
+      2310.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N131",
+    "B": [
+      1359.7786818551667,
+      2608.3711843711844
+    ],
+    "C": [
+      1492,
+      2516.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N132",
+    "B": [
+      1324.7843775427177,
+      2543.355311355311
+    ],
+    "C": [
+      1434,
+      2456.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N133",
+    "B": [
+      1307.287225386493,
+      2595.868131868132
+    ],
+    "C": [
+      987.3393002441009,
+      2703.3943833943836
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N134",
+    "B": [
+      1394.772986167616,
+      2215.775335775336
+    ],
+    "C": [
+      1411.8198589256647,
+      1794.8641171684296
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N135",
+    "B": [
+      1462,
+      2292.1875
+    ],
+    "C": [
+      1462,
+      2204.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N136",
+    "B": [
+      1252,
+      2014.1875
+    ],
+    "C": [
+      1256,
+      1920.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N137",
+    "B": [
+      1316,
+      2374.1875
+    ],
+    "C": [
+      1312,
+      2270.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "1",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N138",
+    "B": [
+      1220,
+      2252.1875
+    ],
+    "C": [
+      1236,
+      1862.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N139",
+    "B": [
+      1282,
+      2674.1875
+    ],
+    "C": [
+      1160,
+      2576.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N140",
+    "B": [
+      1342,
+      2378.1875
+    ],
+    "C": [
+      1864,
+      2096.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N141",
+    "B": [
+      1218,
+      2500.1875
+    ],
+    "C": [
+      1026,
+      2380.1875
+    ],
+    "meter": "M025",
+    "setting": "0.075",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N142",
+    "B": [
+      1360,
+      2016.1875
+    ],
+    "C": [
+      1364,
+      1902.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N143",
+    "B": [
+      1384,
+      2246.1875
+    ],
+    "C": [
+      1540,
+      2132.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N144",
+    "B": [
+      1286,
+      2194.1875
+    ],
+    "C": [
+      1296,
+      1748.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N145",
+    "B": [
+      1290,
+      2490.1875
+    ],
+    "C": [
+      686,
+      2640.1875
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "unknown"
+  },
+  {
+    "id": "N146",
+    "B": [
+      1268,
+      2142.1875
+    ],
+    "C": [
+      866,
+      2266.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N147",
+    "B": [
+      1110,
+      2200.1875
+    ],
+    "C": [
+      784,
+      2308.1875
+    ],
+    "meter": "M025",
+    "setting": "0.025",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N148",
+    "B": [
+      1374,
+      2342.1875
+    ],
+    "C": [
+      1384,
+      1782.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "3",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "no",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N149",
+    "B": [
+      1384,
+      2166.1875
+    ],
+    "C": [
+      1406,
+      1758.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N150",
+    "B": [
+      1454,
+      2456.1875
+    ],
+    "C": [
+      2030,
+      2168.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N151",
+    "B": [
+      1264,
+      2388.1875
+    ],
+    "C": [
+      860,
+      2510.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N152",
+    "B": [
+      1408,
+      2136.1875
+    ],
+    "C": [
+      1018,
+      2270.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N153",
+    "B": [
+      1288,
+      2750.1875
+    ],
+    "C": [
+      960,
+      2856.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "2",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N154",
+    "B": [
+      1286,
+      2564.1875
+    ],
+    "C": [
+      1046,
+      2376.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N155",
+    "B": [
+      1268,
+      2280.1875
+    ],
+    "C": [
+      992,
+      2034.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N156",
+    "B": [
+      1356,
+      2270.1875
+    ],
+    "C": [
+      1024,
+      2012.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N157",
+    "B": [
+      930,
+      2138.1875
+    ],
+    "C": [
+      930,
+      2040.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "1",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N158",
+    "B": [
+      1576,
+      2234.1875
+    ],
+    "C": [
+      1888,
+      2012.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N159",
+    "B": [
+      1266,
+      2720.1875
+    ],
+    "C": [
+      938,
+      2802.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N160",
+    "B": [
+      1454,
+      2528.1875
+    ],
+    "C": [
+      1664,
+      2402.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N161",
+    "B": [
+      1216,
+      2316.1875
+    ],
+    "C": [
+      816,
+      2428.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "3",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N162",
+    "B": [
+      1266,
+      2312.1875
+    ],
+    "C": [
+      1408,
+      2200.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "3",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N163",
+    "B": [
+      1092,
+      2278.1875
+    ],
+    "C": [
+      664,
+      2406.1875
+    ],
+    "meter": "M25",
+    "setting": "0.25",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N164",
+    "B": [
+      1320,
+      2398.1875
+    ],
+    "C": [
+      938,
+      2528.1875
+    ],
+    "meter": "M06",
+    "setting": "0.06",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N165",
+    "B": [
+      1458,
+      2124.1875
+    ],
+    "C": [
+      1482,
+      1712.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N166",
+    "B": [
+      1466,
+      2138.1875
+    ],
+    "C": [
+      1610,
+      2018.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N167",
+    "B": [
+      1354,
+      2246.1875
+    ],
+    "C": [
+      1544,
+      2112.1875
+    ],
+    "meter": "M25",
+    "setting": "1.75",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N168",
+    "B": [
+      1552,
+      2090.1875
+    ],
+    "C": [
+      1692,
+      1976.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "2",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N169",
+    "B": [
+      1250,
+      2462.1875
+    ],
+    "C": [
+      1282,
+      2128.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N170",
+    "B": [
+      1514,
+      2278.1875
+    ],
+    "C": [
+      1532,
+      1876.1875
+    ],
+    "meter": "M06",
+    "setting": "0.30",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N171",
+    "B": [
+      1262,
+      2066.1875
+    ],
+    "C": [
+      1134,
+      1950.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N172",
+    "B": [
+      1188,
+      2254.1875
+    ],
+    "C": [
+      920,
+      2040.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "1",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N173",
+    "B": [
+      1240,
+      2386.1875
+    ],
+    "C": [
+      1008,
+      2254.1875
+    ],
+    "meter": "M25",
+    "setting": "0.75",
+    "round": "2",
+    "position": "up",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N174",
+    "B": [
+      1276,
+      2250.1875
+    ],
+    "C": [
+      1646,
+      2004.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "1",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N175",
+    "B": [
+      1576,
+      2328.1875
+    ],
+    "C": [
+      1580,
+      2224.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "1",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N176",
+    "B": [
+      1362,
+      2022.1875
+    ],
+    "C": [
+      1552,
+      1886.1875
+    ],
+    "meter": "M025",
+    "setting": "0.175",
+    "round": "2",
+    "position": "front",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N177",
+    "B": [
+      1478,
+      2206.1875
+    ],
+    "C": [
+      1796,
+      1980.1875
+    ],
+    "meter": "M06",
+    "setting": "0.42",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N178",
+    "B": [
+      1240,
+      2650.1875
+    ],
+    "C": [
+      1246,
+      2578.1875
+    ],
+    "meter": "M025",
+    "setting": "0.125",
+    "round": "3",
+    "position": "down",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N179",
+    "B": [
+      1440,
+      2394.1875
+    ],
+    "C": [
+      1148,
+      2158.1875
+    ],
+    "meter": "M06",
+    "setting": "0.18",
+    "round": "3",
+    "position": "left",
+    "attributes": {
+      "liquid_interface_visible": "no",
+      "needle_crosses_interface": "no",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "no_interface"
+    },
+    "drift_flag": "no"
+  },
+  {
+    "id": "N180",
+    "B": [
+      1278,
+      2062.1875
+    ],
+    "C": [
+      1282,
+      1956.1875
+    ],
+    "meter": "M25",
+    "setting": "1.25",
+    "round": "2",
+    "position": "right",
+    "attributes": {
+      "liquid_interface_visible": "yes",
+      "needle_crosses_interface": "yes",
+      "bc_cross_interface": "no",
+      "counterweight_prominent": "yes",
+      "segment_side": "below"
+    },
+    "drift_flag": "no"
+  }
+]

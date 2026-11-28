@@ -1,0 +1,12 @@
+{
+  "commit": "68afe1efbdb35d3196d9a6243bfac8e5c9de5ceb",
+  "changed": [
+    "compiled/pycocotools/pycocotools/cocoeval.py",
+    "libs/dataset/PointerDataset.py",
+    "compiled/keypoints/nms/nms.py",
+    "compiled/pycocotools/pycocotools/_mask.pyx",
+    "compiled/pycocotools/pycocotools/coco.py"
+  ],
+  "patch_sha256": "98819474b9468db8231e3935a642862eecf1b6664ed3b72486ff7f0c70220494",
+  "scope": "np.float builtin alias replacement; defer unused CPU/GPU bbox NMS imports; OKS NMS/evaluation formulas unchanged"
+}

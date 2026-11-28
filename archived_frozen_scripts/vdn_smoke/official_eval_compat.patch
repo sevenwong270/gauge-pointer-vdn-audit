@@ -1,0 +1,73 @@
+--- a/compiled/pycocotools/pycocotools/cocoeval.py
++++ b/compiled/pycocotools/pycocotools/cocoeval.py
+@@ -388,8 +388,8 @@
+                     tps = np.logical_and(dtm, np.logical_not(dtIg))
+                     fps = np.logical_and(np.logical_not(dtm), np.logical_not(dtIg))
+ 
+-                    tp_sum = np.cumsum(tps, axis=1).astype(dtype=np.float)
+-                    fp_sum = np.cumsum(fps, axis=1).astype(dtype=np.float)
++                    tp_sum = np.cumsum(tps, axis=1).astype(dtype=float)
++                    fp_sum = np.cumsum(fps, axis=1).astype(dtype=float)
+                     for t, (tp, fp) in enumerate(zip(tp_sum, fp_sum)):
+                         tp = np.array(tp)
+                         fp = np.array(fp)
+--- a/libs/dataset/PointerDataset.py
++++ b/libs/dataset/PointerDataset.py
+@@ -310,7 +310,7 @@
+                 continue
+ 
+             _key_points = np.array([img_kpts[k]['keypoints'] for k in range(len(img_kpts))])
+-            key_points = np.zeros((_key_points.shape[0], self.max_joint_num * 3), dtype=np.float)
++            key_points = np.zeros((_key_points.shape[0], self.max_joint_num * 3), dtype=float)
+ 
+             for ipt in range(self.max_joint_num):
+                 key_points[:, ipt * 3 + 0] = _key_points[:, ipt, 0]
+--- a/compiled/keypoints/nms/nms.py
++++ b/compiled/keypoints/nms/nms.py
+@@ -10,8 +10,12 @@
+ 
+ import numpy as np
+ 
+-from .cpu_nms import cpu_nms
+-from .gpu_nms import gpu_nms
++def cpu_nms(*args, **kwargs):
++    from .cpu_nms import cpu_nms as implementation
++    return implementation(*args, **kwargs)
++def gpu_nms(*args, **kwargs):
++    from .gpu_nms import gpu_nms as implementation
++    return implementation(*args, **kwargs)
+ 
+ 
+ def py_nms_wrapper(thresh):
+--- a/compiled/pycocotools/pycocotools/_mask.pyx
++++ b/compiled/pycocotools/pycocotools/_mask.pyx
+@@ -1,5 +1,5 @@
+ # distutils: language = c
+-# distutils: sources = ../common/maskApi.c
++# maskApi.c supplied explicitly by build_author_mask.py
+ 
+ #**************************************************************************
+ # Microsoft COCO Toolbox.      version 2.0
+--- a/compiled/pycocotools/pycocotools/coco.py
++++ b/compiled/pycocotools/pycocotools/coco.py
+@@ -40,9 +40,6 @@
+ 
+ import json
+ import time
+-import matplotlib.pyplot as plt
+-from matplotlib.collections import PatchCollection
+-from matplotlib.patches import Polygon
+ import numpy as np
+ import copy
+ import itertools
+@@ -231,6 +228,10 @@
+             return [self.imgs[ids]]
+ 
+     def showAnns(self, anns):
++        import matplotlib.pyplot as plt
++        from matplotlib.collections import PatchCollection
++        from matplotlib.patches import Polygon
++
+         """
+         Display the specified annotations.
+         :param anns: (array of object) annotations to display

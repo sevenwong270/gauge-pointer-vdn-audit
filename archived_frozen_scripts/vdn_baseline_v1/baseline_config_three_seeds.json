@@ -1,0 +1,63 @@
+{
+  "version": "vdn-resnet18-development-v1",
+  "status": "development baseline v1 locked for first full run; not claim of completed paper audit",
+  "source_commit": "68afe1efbdb35d3196d9a6243bfac8e5c9de5ceb",
+  "architecture": "author ResNet18 VDN",
+  "image_size": [
+    384,
+    384
+  ],
+  "heatmap_size": [
+    96,
+    96
+  ],
+  "batch_size": 8,
+  "precision": "FP32",
+  "epochs": 200,
+  "seeds": [
+    20261112,
+    20261113,
+    20261114
+  ],
+  "initialization": "resnet18-5c106cde.pth",
+  "initialization_sha256": "5c106cde386e87d4033832f2996f5493238eda96ccf559d1d62760c4de0613f8",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001
+  },
+  "schedule": {
+    "lr_steps": [
+      140,
+      190
+    ],
+    "lr_factor": 0.1,
+    "vector_loss_weight": "epoch/200; zero-based epoch"
+  },
+  "checkpoint_policy": "save every10 epochs and last; report last epoch for both seeds, do not choose best seed",
+  "data": "split_manifest.json",
+  "evaluation": {
+    "official": "patched author OKS/VDS methods, first3 peaks in author order, original metric formulas",
+    "angle": "primary work gate0.02 original-image diagonal; one-to-one max-cardinality/min-tip-distance; 0.01/0.05 sensitivity; chosen during validation-stage diagnostic, not blind preregistration",
+    "length_bins_ratio": [
+      0,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      "inf"
+    ],
+    "test": "not enabled"
+  },
+  "deviations": [
+    "development train exact-hash dedup vs official split",
+    "exclude tail_at_origin annotation5673",
+    "modern Python3.8/PyTorch2.0/OpenCV4.7 compatibility environment",
+    "no claim of full author training/eval script equivalence until loader/training entry compared"
+  ],
+  "unresolved": [
+    "scene grouping/remaining visual review retained as disclosed limitations, no automatic exclusions",
+    "paper test evaluation remains disabled"
+  ],
+  "runtime": "train_baseline.py; author data loader/network/targets, custom loop; validation loss each epoch and official AP on final checkpoint separately; num_workers0; last epoch reporting",
+  "note": "Third seed added2026-11-13 after first-seed aggregate results; same configuration, report all three final checkpoints."
+}

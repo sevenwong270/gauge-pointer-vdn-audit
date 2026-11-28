@@ -1,0 +1,257 @@
+{
+  "angle_definition": "atan2(yC-yB,xC-xB) in original image pixels; absolute circular difference in [0,180] degrees; percentile linear interpolation (n-1)*q",
+  "repeat_summary": {
+    "valid_n": 30,
+    "median_deg": 0.8592952601208594,
+    "p95_deg": 2.0572180485095397,
+    "max_deg": 2.590504097657231
+  },
+  "repeat_by_meter": {
+    "M025": {
+      "valid_n": 10,
+      "median_deg": 0.9104777646323612,
+      "p95_deg": 1.6417712748938496,
+      "max_deg": 1.809428641864855
+    },
+    "M06": {
+      "valid_n": 10,
+      "median_deg": 0.7504460450700918,
+      "p95_deg": 1.3055785956257195,
+      "max_deg": 1.388849563800079
+    },
+    "M25": {
+      "valid_n": 10,
+      "median_deg": 0.9503896169463388,
+      "p95_deg": 2.3680744804251344,
+      "max_deg": 2.590504097657231
+    }
+  },
+  "liquid_summary": {
+    "valid_n": 10,
+    "median_deg": 0.6532169006493831,
+    "p95_deg": 1.5154953271692604,
+    "max_deg": 1.5943607629775443
+  },
+  "repeat_rows": [
+    {
+      "repeat_id": "R001",
+      "meter": "M25",
+      "circular_difference_deg": 1.1116801623527408
+    },
+    {
+      "repeat_id": "R002",
+      "meter": "M06",
+      "circular_difference_deg": 0.10505392880065756
+    },
+    {
+      "repeat_id": "R003",
+      "meter": "M25",
+      "circular_difference_deg": 1.13704515804028
+    },
+    {
+      "repeat_id": "R004",
+      "meter": "M25",
+      "circular_difference_deg": 0.74521209746041
+    },
+    {
+      "repeat_id": "R005",
+      "meter": "M06",
+      "circular_difference_deg": 1.1546953957824826
+    },
+    {
+      "repeat_id": "R006",
+      "meter": "M25",
+      "circular_difference_deg": 2.0095538130211423
+    },
+    {
+      "repeat_id": "R007",
+      "meter": "M025",
+      "circular_difference_deg": 0.9573571749191387
+    },
+    {
+      "repeat_id": "R008",
+      "meter": "M25",
+      "circular_difference_deg": 2.590504097657231
+    },
+    {
+      "repeat_id": "R009",
+      "meter": "M06",
+      "circular_difference_deg": 0.8549921658961352
+    },
+    {
+      "repeat_id": "R010",
+      "meter": "M25",
+      "circular_difference_deg": 0.392518620259267
+    },
+    {
+      "repeat_id": "R011",
+      "meter": "M025",
+      "circular_difference_deg": 0.5576697065884559
+    },
+    {
+      "repeat_id": "R012",
+      "meter": "M025",
+      "circular_difference_deg": 0.054660697392876045
+    },
+    {
+      "repeat_id": "R013",
+      "meter": "M25",
+      "circular_difference_deg": 0.6486262322815719
+    },
+    {
+      "repeat_id": "R014",
+      "meter": "M025",
+      "circular_difference_deg": 1.1003419687407359
+    },
+    {
+      "repeat_id": "R015",
+      "meter": "M06",
+      "circular_difference_deg": 1.388849563800079
+    },
+    {
+      "repeat_id": "R016",
+      "meter": "M025",
+      "circular_difference_deg": 1.809428641864855
+    },
+    {
+      "repeat_id": "R017",
+      "meter": "M06",
+      "circular_difference_deg": 0.5366888191676367
+    },
+    {
+      "repeat_id": "R018",
+      "meter": "M025",
+      "circular_difference_deg": 1.4368567152626213
+    },
+    {
+      "repeat_id": "R019",
+      "meter": "M25",
+      "circular_difference_deg": 0.09453476534204697
+    },
+    {
+      "repeat_id": "R020",
+      "meter": "M06",
+      "circular_difference_deg": 0.6458999242440484
+    },
+    {
+      "repeat_id": "R021",
+      "meter": "M06",
+      "circular_difference_deg": 1.203802967857058
+    },
+    {
+      "repeat_id": "R022",
+      "meter": "M025",
+      "circular_difference_deg": 0.04747611335022839
+    },
+    {
+      "repeat_id": "R023",
+      "meter": "M025",
+      "circular_difference_deg": 1.3371624874978068
+    },
+    {
+      "repeat_id": "R024",
+      "meter": "M25",
+      "circular_difference_deg": 0.7890990715399369
+    },
+    {
+      "repeat_id": "R025",
+      "meter": "M25",
+      "circular_difference_deg": 2.096216059363684
+    },
+    {
+      "repeat_id": "R026",
+      "meter": "M025",
+      "circular_difference_deg": 0.8280821337969826
+    },
+    {
+      "repeat_id": "R027",
+      "meter": "M06",
+      "circular_difference_deg": 1.1093626071993015
+    },
+    {
+      "repeat_id": "R028",
+      "meter": "M025",
+      "circular_difference_deg": 0.8635983543455836
+    },
+    {
+      "repeat_id": "R029",
+      "meter": "M06",
+      "circular_difference_deg": 0.16224011590560394
+    },
+    {
+      "repeat_id": "R030",
+      "meter": "M06",
+      "circular_difference_deg": 0.39260294952663344
+    }
+  ],
+  "liquid_rows": [
+    {
+      "liquid_id": "L001",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.0
+    },
+    {
+      "liquid_id": "L002",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.8930696903901776
+    },
+    {
+      "liquid_id": "L003",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.7963144392656432
+    },
+    {
+      "liquid_id": "L004",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 1.5943607629775443
+    },
+    {
+      "liquid_id": "L005",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 1.419104238959136
+    },
+    {
+      "liquid_id": "L006",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.20929093998174153
+    },
+    {
+      "liquid_id": "L007",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.36802943438925695
+    },
+    {
+      "liquid_id": "L008",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.06674620750951021
+    },
+    {
+      "liquid_id": "L009",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.9422333398500768
+    },
+    {
+      "liquid_id": "L010",
+      "status": "confirmed",
+      "note": "",
+      "circular_difference_deg": 0.510119362033123
+    }
+  ],
+  "interpretation": "Same-annotator repeatability and upper/lower image segment direction difference only; neither is calibration accuracy or causal liquid effect. No model outputs used.",
+  "sources_sha256": {
+    "fresh180_2026-11-20T06-20-37-663Z.json": "2e5430d6cb97d695b81b53dd712d4215bb632afd1d7e0aba3931e1743eced031",
+    "blind_repeat30_2026-11-22T13-16-33-691Z.json": "426a42f88242312edcff63bdbf6c0f38ed42c227da23a93fb1a6e91b7ec8b2ec",
+    "liquid_check10_2026-11-22T13-20-32-023Z.json": "9dd3836c3aa456f98504ad39aa85b237a985f23851a428303efc4f52f0b25165"
+  },
+  "inference_started": false,
+  "remaining_gate": "monitoring-photo drift review remains incomplete"
+}

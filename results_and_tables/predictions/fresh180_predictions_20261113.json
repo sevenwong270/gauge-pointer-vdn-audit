@@ -1,0 +1,4704 @@
+{
+  "seed": 20261113,
+  "checkpoint_sha256": "028ef028974492ba9e29f2b2cfa1c8c0e52186cf0f2a34865d9735b0ddb2a249",
+  "rows": [
+    {
+      "id": "N001",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            58
+          ],
+          "tip_xy": [
+            944.6420542399089,
+            2585.2115427653
+          ],
+          "raw_vector_xy": [
+            -0.9429066181182861,
+            0.34184107184410095
+          ],
+          "vector_norm": 1.0029597282409668,
+          "angle_deg": 160.0724094815942,
+          "score": 0.9581981897354126
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N002",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            52,
+            22
+          ],
+          "tip_xy": [
+            1217.4166666666665,
+            2136.9791666666665
+          ],
+          "raw_vector_xy": [
+            0.0778365433216095,
+            -0.9921821355819702
+          ],
+          "vector_norm": 0.9952305555343628,
+          "angle_deg": 274.485658422691,
+          "score": 0.969114363193512
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N003",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            21
+          ],
+          "tip_xy": [
+            1377.3990478515625,
+            2444.4213256835938
+          ],
+          "raw_vector_xy": [
+            0.07177907228469849,
+            -0.9845584034919739
+          ],
+          "vector_norm": 0.9871714115142822,
+          "angle_deg": 274.1697624556111,
+          "score": 0.970387876033783
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N004",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            21
+          ],
+          "tip_xy": [
+            1362.79248046875,
+            1885.7420654296875
+          ],
+          "raw_vector_xy": [
+            0.045756466686725616,
+            -0.9883724451065063
+          ],
+          "vector_norm": 0.9894310235977173,
+          "angle_deg": 272.65060193803833,
+          "score": 0.9677194952964783
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N005",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            31
+          ],
+          "tip_xy": [
+            1050.6884155273438,
+            2746.918258666992
+          ],
+          "raw_vector_xy": [
+            -0.7515764832496643,
+            -0.6329184770584106
+          ],
+          "vector_norm": 0.9825747013092041,
+          "angle_deg": 220.1014412192636,
+          "score": 0.9485561847686768
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N006",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            32
+          ],
+          "tip_xy": [
+            1075.5020955403647,
+            2624.5028483072915
+          ],
+          "raw_vector_xy": [
+            -0.8384038209915161,
+            -0.5493757724761963
+          ],
+          "vector_norm": 1.0023646354675293,
+          "angle_deg": 213.2353791264719,
+          "score": 0.8913876414299011
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N007",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            55
+          ],
+          "tip_xy": [
+            863.5899505615234,
+            2765.5515899658203
+          ],
+          "raw_vector_xy": [
+            -0.9603530764579773,
+            0.2728970944881439
+          ],
+          "vector_norm": 0.9983741044998169,
+          "angle_deg": 164.13679613372554,
+          "score": 0.9580305814743042
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N008",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            56
+          ],
+          "tip_xy": [
+            895.0887298583984,
+            2631.0370686848955
+          ],
+          "raw_vector_xy": [
+            -0.9468051195144653,
+            0.3093448877334595
+          ],
+          "vector_norm": 0.9960592985153198,
+          "angle_deg": 161.90649151261763,
+          "score": 0.946367084980011
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N009",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            29,
+            30
+          ],
+          "tip_xy": [
+            1055.3199412027996,
+            1945.6313171386719
+          ],
+          "raw_vector_xy": [
+            -0.8206462860107422,
+            -0.5719447135925293
+          ],
+          "vector_norm": 1.0002905130386353,
+          "angle_deg": 214.8743471725523,
+          "score": 0.9331018328666687
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N010",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            23
+          ],
+          "tip_xy": [
+            1270.854721069336,
+            1961.7503128051758
+          ],
+          "raw_vector_xy": [
+            0.022911885753273964,
+            -0.9925463199615479
+          ],
+          "vector_norm": 0.9928107261657715,
+          "angle_deg": 271.3223778349655,
+          "score": 0.9651694297790527
+        },
+        {
+          "author_order": 1,
+          "peak_xy": [
+            16,
+            40
+          ],
+          "tip_xy": [
+            425.648681640625,
+            2384.3533325195312
+          ],
+          "raw_vector_xy": [
+            -0.4582788646221161,
+            0.028709769248962402
+          ],
+          "vector_norm": 0.45917728543281555,
+          "angle_deg": 176.41527932997346,
+          "score": 0.16779561340808868
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N011",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            30
+          ],
+          "tip_xy": [
+            971.6008707682292,
+            2116.5625
+          ],
+          "raw_vector_xy": [
+            -0.8337562084197998,
+            -0.5466949939727783
+          ],
+          "vector_norm": 0.9970079660415649,
+          "angle_deg": 213.25290618797771,
+          "score": 0.9287509322166443
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N012",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            56
+          ],
+          "tip_xy": [
+            859.3145141601562,
+            2245.7384440104165
+          ],
+          "raw_vector_xy": [
+            -0.966765284538269,
+            0.23736830055713654
+          ],
+          "vector_norm": 0.9954792261123657,
+          "angle_deg": 166.2051439132691,
+          "score": 0.9625661969184875
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N013",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            23,
+            57
+          ],
+          "tip_xy": [
+            908.4845453898112,
+            2298.1677169799805
+          ],
+          "raw_vector_xy": [
+            -0.9630787372589111,
+            0.21629521250724792
+          ],
+          "vector_norm": 0.9870685338973999,
+          "angle_deg": 167.34212737901439,
+          "score": 0.959089457988739
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N014",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            1074.8113199869792,
+            1963.538777669271
+          ],
+          "raw_vector_xy": [
+            -0.8406882286071777,
+            -0.5315025448799133
+          ],
+          "vector_norm": 0.9946113228797913,
+          "angle_deg": 212.30202113585835,
+          "score": 0.9207035303115845
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N015",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            52
+          ],
+          "tip_xy": [
+            786.3253784179688,
+            2780.947540283203
+          ],
+          "raw_vector_xy": [
+            -0.9774271845817566,
+            0.17006202042102814
+          ],
+          "vector_norm": 0.9921113848686218,
+          "angle_deg": 170.12994373929976,
+          "score": 0.9140693545341492
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N016",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            36
+          ],
+          "tip_xy": [
+            1818.906702677409,
+            2516.1256713867188
+          ],
+          "raw_vector_xy": [
+            0.848010241985321,
+            -0.5123025178909302
+          ],
+          "vector_norm": 0.9907447695732117,
+          "angle_deg": 328.86285917006205,
+          "score": 0.9557344317436218
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N017",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            32
+          ],
+          "tip_xy": [
+            1696.9718017578125,
+            1882.721923828125
+          ],
+          "raw_vector_xy": [
+            0.7637288570404053,
+            -0.6201509237289429
+          ],
+          "vector_norm": 0.9838032722473145,
+          "angle_deg": 320.9232616930429,
+          "score": 0.9624300003051758
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N018",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            55
+          ],
+          "tip_xy": [
+            681.4317245483398,
+            2718.786781311035
+          ],
+          "raw_vector_xy": [
+            -0.9558717608451843,
+            0.2686467468738556
+          ],
+          "vector_norm": 0.9929057955741882,
+          "angle_deg": 164.30203808023273,
+          "score": 0.9378467798233032
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N019",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            19,
+            58
+          ],
+          "tip_xy": [
+            1071.730672200521,
+            2559.8438313802085
+          ],
+          "raw_vector_xy": [
+            -0.9465847015380859,
+            0.2923228442668915
+          ],
+          "vector_norm": 0.9906943440437317,
+          "angle_deg": 162.83834556390684,
+          "score": 0.9560613036155701
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N020",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            57
+          ],
+          "tip_xy": [
+            1021.5878499348959,
+            2335.024169921875
+          ],
+          "raw_vector_xy": [
+            -0.94742351770401,
+            0.2827509939670563
+          ],
+          "vector_norm": 0.9887160658836365,
+          "angle_deg": 163.38268565187983,
+          "score": 0.9685035943984985
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N021",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            68,
+            33
+          ],
+          "tip_xy": [
+            1573.3449096679688,
+            2587.758255004883
+          ],
+          "raw_vector_xy": [
+            0.8332083225250244,
+            -0.5641035437583923
+          ],
+          "vector_norm": 1.0062052011489868,
+          "angle_deg": 325.9009855025715,
+          "score": 0.9208017587661743
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N022",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            35
+          ],
+          "tip_xy": [
+            845.291130065918,
+            2112.6376673380532
+          ],
+          "raw_vector_xy": [
+            -0.8666133284568787,
+            -0.5099628567695618
+          ],
+          "vector_norm": 1.0055251121520996,
+          "angle_deg": 210.47489180337683,
+          "score": 0.9385193586349487
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N023",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            56
+          ],
+          "tip_xy": [
+            889.0492553710938,
+            2549.08447265625
+          ],
+          "raw_vector_xy": [
+            -0.9657247066497803,
+            0.26195821166038513
+          ],
+          "vector_norm": 1.0006229877471924,
+          "angle_deg": 164.82339490722546,
+          "score": 0.9588386416435242
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N024",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            74,
+            35
+          ],
+          "tip_xy": [
+            1951.1217651367188,
+            2229.125457763672
+          ],
+          "raw_vector_xy": [
+            0.8551808595657349,
+            -0.49324849247932434
+          ],
+          "vector_norm": 0.9872326850891113,
+          "angle_deg": 330.0246484951126,
+          "score": 0.9502982497215271
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N025",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            33
+          ],
+          "tip_xy": [
+            950.5785903930664,
+            2498.5352096557617
+          ],
+          "raw_vector_xy": [
+            -0.8123301267623901,
+            -0.5755957365036011
+          ],
+          "vector_norm": 0.9955856204032898,
+          "angle_deg": 215.3203818464313,
+          "score": 0.9454537034034729
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N026",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            20
+          ],
+          "tip_xy": [
+            1275.1168111165366,
+            1652.6937459309897
+          ],
+          "raw_vector_xy": [
+            0.021465975791215897,
+            -0.992958128452301
+          ],
+          "vector_norm": 0.9931901097297668,
+          "angle_deg": 271.2384392012546,
+          "score": 0.9698231816291809
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N027",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            25
+          ],
+          "tip_xy": [
+            1267.378662109375,
+            1799.3894602457683
+          ],
+          "raw_vector_xy": [
+            -0.03527143597602844,
+            -0.989015519618988
+          ],
+          "vector_norm": 0.9896442294120789,
+          "angle_deg": 267.95751607403525,
+          "score": 0.9583162665367126
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N028",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            32
+          ],
+          "tip_xy": [
+            1669.8790690104165,
+            2344.6294759114585
+          ],
+          "raw_vector_xy": [
+            0.8124302625656128,
+            -0.5783677101135254
+          ],
+          "vector_norm": 0.9972723722457886,
+          "angle_deg": 324.5530014611628,
+          "score": 0.9342040419578552
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N029",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            56
+          ],
+          "tip_xy": [
+            875.5,
+            2744.3541666666665
+          ],
+          "raw_vector_xy": [
+            -0.9688057899475098,
+            0.2376488596200943
+          ],
+          "vector_norm": 0.9975277781486511,
+          "angle_deg": 166.2174404443207,
+          "score": 0.9503857493400574
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N030",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            1105.2604166666667,
+            2174.6614583333335
+          ],
+          "raw_vector_xy": [
+            -0.7885011434555054,
+            -0.6149330139160156
+          ],
+          "vector_norm": 0.9999383687973022,
+          "angle_deg": 217.94980868532974,
+          "score": 0.9498347043991089
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N031",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            69,
+            35
+          ],
+          "tip_xy": [
+            1815.375,
+            1830.8125
+          ],
+          "raw_vector_xy": [
+            0.8187934756278992,
+            -0.6008468866348267
+          ],
+          "vector_norm": 1.0155982971191406,
+          "angle_deg": 323.72804028930295,
+          "score": 0.9150228500366211
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N032",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            20
+          ],
+          "tip_xy": [
+            1279.2083333333335,
+            1733.2708333333335
+          ],
+          "raw_vector_xy": [
+            0.05412313714623451,
+            -0.9938850402832031
+          ],
+          "vector_norm": 0.9953576326370239,
+          "angle_deg": 273.11702794026814,
+          "score": 0.9814945459365845
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N033",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            19
+          ],
+          "tip_xy": [
+            1370.25,
+            1652.9375
+          ],
+          "raw_vector_xy": [
+            0.05794384703040123,
+            -0.9907471537590027
+          ],
+          "vector_norm": 0.9924401044845581,
+          "angle_deg": 273.34713084302393,
+          "score": 0.9786285161972046
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N034",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            57
+          ],
+          "tip_xy": [
+            879.984375,
+            2682.859375
+          ],
+          "raw_vector_xy": [
+            -0.9677428603172302,
+            0.2402091920375824
+          ],
+          "vector_norm": 0.9971091747283936,
+          "angle_deg": 166.06000371681074,
+          "score": 0.958336353302002
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N035",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            31
+          ],
+          "tip_xy": [
+            1842.875,
+            2125.0260416666665
+          ],
+          "raw_vector_xy": [
+            0.7462153434753418,
+            -0.618653416633606
+          ],
+          "vector_norm": 0.9693138599395752,
+          "angle_deg": 320.3394073769788,
+          "score": 0.975184440612793
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N036",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            31
+          ],
+          "tip_xy": [
+            1527.0104166666665,
+            2430.2604166666665
+          ],
+          "raw_vector_xy": [
+            0.8346518278121948,
+            -0.5326545238494873
+          ],
+          "vector_norm": 0.9901335835456848,
+          "angle_deg": 327.454969922041,
+          "score": 0.944678544998169
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N037",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            954.9166666666666,
+            1862.3958333333333
+          ],
+          "raw_vector_xy": [
+            -0.8242371082305908,
+            -0.5712788105010986
+          ],
+          "vector_norm": 1.002859115600586,
+          "angle_deg": 214.7258330969382,
+          "score": 0.9290801286697388
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N038",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            29
+          ],
+          "tip_xy": [
+            973.390625,
+            2056.921875
+          ],
+          "raw_vector_xy": [
+            -0.7490071058273315,
+            -0.6423096656799316
+          ],
+          "vector_norm": 0.9866982102394104,
+          "angle_deg": 220.61467885791268,
+          "score": 0.9465629458427429
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N039",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            31
+          ],
+          "tip_xy": [
+            994.0833333333333,
+            2103.458333333333
+          ],
+          "raw_vector_xy": [
+            -0.8053491115570068,
+            -0.5972579717636108
+          ],
+          "vector_norm": 1.0026485919952393,
+          "angle_deg": 216.56113970720702,
+          "score": 0.946131706237793
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N040",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            59
+          ],
+          "tip_xy": [
+            1024.46875,
+            2314.796875
+          ],
+          "raw_vector_xy": [
+            -0.9609890580177307,
+            0.24563899636268616
+          ],
+          "vector_norm": 0.99188631772995,
+          "angle_deg": 165.66160377737046,
+          "score": 0.9697047472000122
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N041",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            55
+          ],
+          "tip_xy": [
+            906.1875,
+            2095.21875
+          ],
+          "raw_vector_xy": [
+            -0.9291304349899292,
+            0.3312687873840332
+          ],
+          "vector_norm": 0.9864189624786377,
+          "angle_deg": 160.37700039669917,
+          "score": 0.9484438300132751
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N042",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            29
+          ],
+          "tip_xy": [
+            1495.625,
+            2103.7760416666665
+          ],
+          "raw_vector_xy": [
+            0.7805622816085815,
+            -0.6114555597305298
+          ],
+          "vector_norm": 0.9915419220924377,
+          "angle_deg": 321.92653096904075,
+          "score": 0.9620155096054077
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N043",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            20
+          ],
+          "tip_xy": [
+            1545.7604166666665,
+            1582.5416666666665
+          ],
+          "raw_vector_xy": [
+            0.044206950813531876,
+            -0.9928976893424988
+          ],
+          "vector_norm": 0.9938812851905823,
+          "angle_deg": 272.5493060100508,
+          "score": 0.9745669960975647
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N044",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            1153.84375,
+            1880.203125
+          ],
+          "raw_vector_xy": [
+            -0.8363682627677917,
+            -0.5395000576972961
+          ],
+          "vector_norm": 0.9952749609947205,
+          "angle_deg": 212.82407348806518,
+          "score": 0.9063729047775269
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N045",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            24
+          ],
+          "tip_xy": [
+            1399.0625,
+            2020.4375
+          ],
+          "raw_vector_xy": [
+            -0.018855350092053413,
+            -0.9934414625167847
+          ],
+          "vector_norm": 0.9936203956604004,
+          "angle_deg": 268.91266639634074,
+          "score": 0.9530028104782104
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N046",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            30,
+            31
+          ],
+          "tip_xy": [
+            909.125,
+            1951.0833333333333
+          ],
+          "raw_vector_xy": [
+            -0.7971174716949463,
+            -0.5842580795288086
+          ],
+          "vector_norm": 0.9883084893226624,
+          "angle_deg": 216.24005891405966,
+          "score": 0.9330599904060364
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N047",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            36
+          ],
+          "tip_xy": [
+            1889.953125,
+            2091.25
+          ],
+          "raw_vector_xy": [
+            0.8497960567474365,
+            -0.5171163082122803
+          ],
+          "vector_norm": 0.9947676062583923,
+          "angle_deg": 328.6787291948375,
+          "score": 0.9437602162361145
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N048",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            30
+          ],
+          "tip_xy": [
+            1671.5625,
+            1813.3125
+          ],
+          "raw_vector_xy": [
+            0.7888543009757996,
+            -0.5882858037948608
+          ],
+          "vector_norm": 0.9840585589408875,
+          "angle_deg": 323.2863719984159,
+          "score": 0.9503101706504822
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N049",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            53
+          ],
+          "tip_xy": [
+            948.34375,
+            2097.34375
+          ],
+          "raw_vector_xy": [
+            -0.9680728912353516,
+            0.23355425894260406
+          ],
+          "vector_norm": 0.995847761631012,
+          "angle_deg": 166.43619357693944,
+          "score": 0.9416995644569397
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N050",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            19
+          ],
+          "tip_xy": [
+            1334.4895833333335,
+            1608.5885416666667
+          ],
+          "raw_vector_xy": [
+            0.06643460690975189,
+            -0.9925209879875183
+          ],
+          "vector_norm": 0.9947419166564941,
+          "angle_deg": 273.82939323251,
+          "score": 0.9725881814956665
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N051",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            51,
+            21
+          ],
+          "tip_xy": [
+            1234.9375,
+            2494.75
+          ],
+          "raw_vector_xy": [
+            0.12544816732406616,
+            -0.9881719350814819
+          ],
+          "vector_norm": 0.9961029291152954,
+          "angle_deg": 277.2349828882582,
+          "score": 0.9659335613250732
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N052",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            30
+          ],
+          "tip_xy": [
+            1737.1197916666665,
+            1797.09375
+          ],
+          "raw_vector_xy": [
+            0.7773898243904114,
+            -0.6034964323043823
+          ],
+          "vector_norm": 0.9841457605361938,
+          "angle_deg": 322.17740970254096,
+          "score": 0.9593106508255005
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N053",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            28
+          ],
+          "tip_xy": [
+            1029.0,
+            1997.1875
+          ],
+          "raw_vector_xy": [
+            -0.7033860683441162,
+            -0.6874303817749023
+          ],
+          "vector_norm": 0.9835204482078552,
+          "angle_deg": 224.3427217539443,
+          "score": 0.9320220947265625
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N054",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            30
+          ],
+          "tip_xy": [
+            867.375,
+            1996.9375
+          ],
+          "raw_vector_xy": [
+            -0.7724995613098145,
+            -0.6256396770477295
+          ],
+          "vector_norm": 0.9940727353096008,
+          "angle_deg": 219.00366702679844,
+          "score": 0.948486328125
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N055",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            52
+          ],
+          "tip_xy": [
+            927.21875,
+            2518.1458333333335
+          ],
+          "raw_vector_xy": [
+            -0.9714871644973755,
+            0.2396831065416336
+          ],
+          "vector_norm": 1.000617504119873,
+          "angle_deg": 166.14089069929793,
+          "score": 0.9316064715385437
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N056",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            32
+          ],
+          "tip_xy": [
+            1630.5208333333335,
+            2254.3541666666665
+          ],
+          "raw_vector_xy": [
+            0.7856686115264893,
+            -0.6086924076080322
+          ],
+          "vector_norm": 0.9938720464706421,
+          "angle_deg": 322.2334639485158,
+          "score": 0.9552904367446899
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N057",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            31
+          ],
+          "tip_xy": [
+            1808.1666666666667,
+            1949.0208333333335
+          ],
+          "raw_vector_xy": [
+            0.778634250164032,
+            -0.5926079750061035
+          ],
+          "vector_norm": 0.9784965515136719,
+          "angle_deg": 322.72572873568765,
+          "score": 0.9355049729347229
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N058",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            30
+          ],
+          "tip_xy": [
+            1125.0,
+            1890.4375
+          ],
+          "raw_vector_xy": [
+            -0.8024408221244812,
+            -0.5683388710021973
+          ],
+          "vector_norm": 0.9833210706710815,
+          "angle_deg": 215.30851694009894,
+          "score": 0.9027894139289856
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N059",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            33
+          ],
+          "tip_xy": [
+            780.75,
+            2170.40625
+          ],
+          "raw_vector_xy": [
+            -0.8416125774383545,
+            -0.5264798998832703
+          ],
+          "vector_norm": 0.9927198886871338,
+          "angle_deg": 212.02848622860114,
+          "score": 0.9522924423217773
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N060",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            30
+          ],
+          "tip_xy": [
+            1724.125,
+            1836.09375
+          ],
+          "raw_vector_xy": [
+            0.7888302803039551,
+            -0.5628620386123657
+          ],
+          "vector_norm": 0.969054639339447,
+          "angle_deg": 324.49062004481266,
+          "score": 0.960477888584137
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N061",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            47,
+            22
+          ],
+          "tip_xy": [
+            1254.4583333333335,
+            1879.1041666666667
+          ],
+          "raw_vector_xy": [
+            -0.014490914531052113,
+            -0.9918136596679688
+          ],
+          "vector_norm": 0.9919195175170898,
+          "angle_deg": 269.1629383554006,
+          "score": 0.948938250541687
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N062",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            33
+          ],
+          "tip_xy": [
+            1788.2916666666667,
+            1916.125
+          ],
+          "raw_vector_xy": [
+            0.8381598591804504,
+            -0.5598925352096558
+          ],
+          "vector_norm": 1.0079641342163086,
+          "angle_deg": 326.25699392043936,
+          "score": 0.9077904224395752
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N063",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            33
+          ],
+          "tip_xy": [
+            1553.25,
+            2411.9375
+          ],
+          "raw_vector_xy": [
+            0.8372046947479248,
+            -0.5522568821907043
+          ],
+          "vector_norm": 1.0029454231262207,
+          "angle_deg": 326.5894075237482,
+          "score": 0.9210363030433655
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N064",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            30
+          ],
+          "tip_xy": [
+            1591.9479166666667,
+            1864.59375
+          ],
+          "raw_vector_xy": [
+            0.765609622001648,
+            -0.6332838535308838
+          ],
+          "vector_norm": 0.9935827255249023,
+          "angle_deg": 320.4037104660687,
+          "score": 0.964890718460083
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N065",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            23,
+            58
+          ],
+          "tip_xy": [
+            613.0677083333334,
+            2741.760416666667
+          ],
+          "raw_vector_xy": [
+            -0.954745352268219,
+            0.2734696865081787
+          ],
+          "vector_norm": 0.9931386113166809,
+          "angle_deg": 164.01658921113165,
+          "score": 0.9264049530029297
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N066",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            20
+          ],
+          "tip_xy": [
+            1191.8229166666667,
+            2179.6666666666665
+          ],
+          "raw_vector_xy": [
+            0.08398152142763138,
+            -0.9926315546035767
+          ],
+          "vector_norm": 0.9961778521537781,
+          "angle_deg": 274.835988596947,
+          "score": 0.9732462167739868
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N067",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            18,
+            59
+          ],
+          "tip_xy": [
+            1139.46875,
+            2203.6822916666665
+          ],
+          "raw_vector_xy": [
+            -0.921780526638031,
+            0.343149334192276
+          ],
+          "vector_norm": 0.9835805892944336,
+          "angle_deg": 159.58131470085019,
+          "score": 0.9465931057929993
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N068",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            32
+          ],
+          "tip_xy": [
+            1620.53125,
+            2036.4375
+          ],
+          "raw_vector_xy": [
+            0.8239225149154663,
+            -0.5817846059799194
+          ],
+          "vector_norm": 1.0086236000061035,
+          "angle_deg": 324.77348532606925,
+          "score": 0.9103010296821594
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N069",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            1063.09375,
+            2085.578125
+          ],
+          "raw_vector_xy": [
+            -0.8198832869529724,
+            -0.5713027715682983
+          ],
+          "vector_norm": 0.9992974996566772,
+          "angle_deg": 214.8691646921431,
+          "score": 0.9343685507774353
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N070",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            51,
+            21
+          ],
+          "tip_xy": [
+            1185.203125,
+            2322.359375
+          ],
+          "raw_vector_xy": [
+            0.07998979091644287,
+            -0.9902517199516296
+          ],
+          "vector_norm": 0.9934771656990051,
+          "angle_deg": 274.6181673224223,
+          "score": 0.9697174429893494
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N071",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            56
+          ],
+          "tip_xy": [
+            997.234375,
+            2385.5625
+          ],
+          "raw_vector_xy": [
+            -0.9588227868080139,
+            0.30198827385902405
+          ],
+          "vector_norm": 1.0052552223205566,
+          "angle_deg": 162.51779633800606,
+          "score": 0.9472577571868896
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N072",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            32
+          ],
+          "tip_xy": [
+            1643.25,
+            1977.3541666666665
+          ],
+          "raw_vector_xy": [
+            0.7575586438179016,
+            -0.6253200769424438
+          ],
+          "vector_norm": 0.9823035597801208,
+          "angle_deg": 320.46233237680434,
+          "score": 0.9721529483795166
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N073",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            31
+          ],
+          "tip_xy": [
+            893.3333333333333,
+            1713.7708333333333
+          ],
+          "raw_vector_xy": [
+            -0.7907406687736511,
+            -0.6014978885650635
+          ],
+          "vector_norm": 0.9935142397880554,
+          "angle_deg": 217.25939734845065,
+          "score": 0.9525509476661682
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N074",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            21
+          ],
+          "tip_xy": [
+            1328.0625,
+            2537.34375
+          ],
+          "raw_vector_xy": [
+            0.08489561825990677,
+            -0.9878658056259155
+          ],
+          "vector_norm": 0.9915069937705994,
+          "angle_deg": 274.9118400233298,
+          "score": 0.9813309907913208
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N075",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            23
+          ],
+          "tip_xy": [
+            1434.2691701253254,
+            1917.2927195231118
+          ],
+          "raw_vector_xy": [
+            0.01054542325437069,
+            -0.9929210543632507
+          ],
+          "vector_norm": 0.9929770827293396,
+          "angle_deg": 270.60849301851,
+          "score": 0.9602607488632202
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N076",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            47,
+            23
+          ],
+          "tip_xy": [
+            1300.1099599202475,
+            1925.8726552327475
+          ],
+          "raw_vector_xy": [
+            -0.030006539076566696,
+            -0.9934065937995911
+          ],
+          "vector_norm": 0.9938596487045288,
+          "angle_deg": 268.2698670694399,
+          "score": 0.9744710326194763
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N077",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            32
+          ],
+          "tip_xy": [
+            515.1489868164062,
+            2549.6795654296875
+          ],
+          "raw_vector_xy": [
+            -0.859650194644928,
+            -0.49849170446395874
+          ],
+          "vector_norm": 0.9937265515327454,
+          "angle_deg": 210.10847584982417,
+          "score": 0.9329012036323547
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N078",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            31
+          ],
+          "tip_xy": [
+            904.3105036417644,
+            1833.8333155314128
+          ],
+          "raw_vector_xy": [
+            -0.8136431574821472,
+            -0.5573275089263916
+          ],
+          "vector_norm": 0.9862196445465088,
+          "angle_deg": 214.41027806332903,
+          "score": 0.928472638130188
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N079",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            30
+          ],
+          "tip_xy": [
+            1500.9772440592449,
+            2071.2316284179688
+          ],
+          "raw_vector_xy": [
+            0.795272946357727,
+            -0.5807167291641235
+          ],
+          "vector_norm": 0.9847288727760315,
+          "angle_deg": 323.8626852602695,
+          "score": 0.9598893523216248
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N080",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            31
+          ],
+          "tip_xy": [
+            1554.1881256103516,
+            2384.3741302490234
+          ],
+          "raw_vector_xy": [
+            0.8569127917289734,
+            -0.5111743807792664
+          ],
+          "vector_norm": 0.9977969527244568,
+          "angle_deg": 329.1826462619409,
+          "score": 0.9560083746910095
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N081",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            53
+          ],
+          "tip_xy": [
+            838.0758260091146,
+            2297.025868733724
+          ],
+          "raw_vector_xy": [
+            -0.9615689516067505,
+            0.2505819797515869
+          ],
+          "vector_norm": 0.9936831593513489,
+          "angle_deg": 165.3937490076759,
+          "score": 0.9481728672981262
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N082",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            17
+          ],
+          "tip_xy": [
+            1258.6917572021484,
+            1738.813217163086
+          ],
+          "raw_vector_xy": [
+            -0.009842600673437119,
+            -0.9914706349372864
+          ],
+          "vector_norm": 0.9915195107460022,
+          "angle_deg": 269.4312277805433,
+          "score": 0.9663042426109314
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N083",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            30
+          ],
+          "tip_xy": [
+            958.8886108398438,
+            2144.903518676758
+          ],
+          "raw_vector_xy": [
+            -0.808003842830658,
+            -0.5622459650039673
+          ],
+          "vector_norm": 0.9843733310699463,
+          "angle_deg": 214.83195901978482,
+          "score": 0.9009474515914917
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N084",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            35
+          ],
+          "tip_xy": [
+            574.6107177734375,
+            2112.2708028157554
+          ],
+          "raw_vector_xy": [
+            -0.866334080696106,
+            -0.4715319573879242
+          ],
+          "vector_norm": 0.9863452911376953,
+          "angle_deg": 208.55875452370714,
+          "score": 0.9339548945426941
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N085",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            22
+          ],
+          "tip_xy": [
+            1418.1881103515625,
+            1925.9812113444011
+          ],
+          "raw_vector_xy": [
+            0.08489054441452026,
+            -0.9877986907958984
+          ],
+          "vector_norm": 0.991439700126648,
+          "angle_deg": 274.91187997668,
+          "score": 0.9160393476486206
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N086",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            31
+          ],
+          "tip_xy": [
+            1016.4515787760417,
+            2595.0603841145835
+          ],
+          "raw_vector_xy": [
+            -0.8354443311691284,
+            -0.5790431499481201
+          ],
+          "vector_norm": 1.0164930820465088,
+          "angle_deg": 214.72567615471937,
+          "score": 0.8924967050552368
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N087",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            17
+          ],
+          "tip_xy": [
+            1261.9095560709634,
+            1684.6850229899087
+          ],
+          "raw_vector_xy": [
+            0.015137932263314724,
+            -0.9905766844749451
+          ],
+          "vector_norm": 0.9906923770904541,
+          "angle_deg": 270.8755224441219,
+          "score": 0.9438760280609131
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N088",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            29,
+            28
+          ],
+          "tip_xy": [
+            948.3294576009114,
+            2116.757364908854
+          ],
+          "raw_vector_xy": [
+            -0.7696863412857056,
+            -0.6181082725524902
+          ],
+          "vector_norm": 0.9871549606323242,
+          "angle_deg": 218.76673351129614,
+          "score": 0.9481872320175171
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N089",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            33
+          ],
+          "tip_xy": [
+            1777.8407185872395,
+            1902.7469177246094
+          ],
+          "raw_vector_xy": [
+            0.8285160064697266,
+            -0.5804268717765808
+          ],
+          "vector_norm": 1.0115997791290283,
+          "angle_deg": 324.98637270187555,
+          "score": 0.9120972156524658
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N090",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            31
+          ],
+          "tip_xy": [
+            941.4355850219727,
+            2227.010342915853
+          ],
+          "raw_vector_xy": [
+            -0.8372281789779663,
+            -0.5421344041824341
+          ],
+          "vector_norm": 0.9974270462989807,
+          "angle_deg": 212.92446288859648,
+          "score": 0.9344348311424255
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N091",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            18
+          ],
+          "tip_xy": [
+            1215.9073486328125,
+            1860.0406188964844
+          ],
+          "raw_vector_xy": [
+            0.0010267614852637053,
+            -0.9931079745292664
+          ],
+          "vector_norm": 0.9931085109710693,
+          "angle_deg": 270.0592373439946,
+          "score": 0.9573671817779541
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N092",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            55
+          ],
+          "tip_xy": [
+            566.5354919433594,
+            2986.693634033203
+          ],
+          "raw_vector_xy": [
+            -0.9655793309211731,
+            0.2573065161705017
+          ],
+          "vector_norm": 0.9992747902870178,
+          "angle_deg": 165.07862738851566,
+          "score": 0.9302799105644226
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N093",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            32
+          ],
+          "tip_xy": [
+            1668.3452555338542,
+            1990.5169270833335
+          ],
+          "raw_vector_xy": [
+            0.816988468170166,
+            -0.5764760971069336
+          ],
+          "vector_norm": 0.9998974204063416,
+          "angle_deg": 324.7927830411911,
+          "score": 0.9212901592254639
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N094",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            32
+          ],
+          "tip_xy": [
+            962.500732421875,
+            2144.8412272135415
+          ],
+          "raw_vector_xy": [
+            -0.8139920830726624,
+            -0.5625361204147339
+          ],
+          "vector_norm": 0.9894594550132751,
+          "angle_deg": 214.6476930348451,
+          "score": 0.9231567978858948
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N095",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            19
+          ],
+          "tip_xy": [
+            1544.8914794921875,
+            1818.1196085611978
+          ],
+          "raw_vector_xy": [
+            0.01887599378824234,
+            -0.9895458221435547
+          ],
+          "vector_norm": 0.9897258877754211,
+          "angle_deg": 271.0928080390106,
+          "score": 0.9640505313873291
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N096",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            17
+          ],
+          "tip_xy": [
+            1374.3507080078125,
+            1871.8349609375
+          ],
+          "raw_vector_xy": [
+            0.022595031186938286,
+            -0.990524411201477
+          ],
+          "vector_norm": 0.9907820820808411,
+          "angle_deg": 271.30675774577753,
+          "score": 0.9486101269721985
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N097",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            18,
+            56
+          ],
+          "tip_xy": [
+            997.3025207519531,
+            2763.3976643880205
+          ],
+          "raw_vector_xy": [
+            -0.9451954364776611,
+            0.29531794786453247
+          ],
+          "vector_norm": 0.9902560710906982,
+          "angle_deg": 162.6490473554567,
+          "score": 0.9388142824172974
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N098",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1287.904177347819,
+            1683.2382049560547
+          ],
+          "raw_vector_xy": [
+            0.051052384078502655,
+            -0.9939013123512268
+          ],
+          "vector_norm": 0.9952116012573242,
+          "angle_deg": 272.9404505513454,
+          "score": 0.9569277763366699
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N099",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            55
+          ],
+          "tip_xy": [
+            957.71142578125,
+            2215.199839274089
+          ],
+          "raw_vector_xy": [
+            -0.950602114200592,
+            0.2983795404434204
+          ],
+          "vector_norm": 0.9963306188583374,
+          "angle_deg": 162.5737204674741,
+          "score": 0.9649338126182556
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N100",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            31
+          ],
+          "tip_xy": [
+            707.1664428710938,
+            1850.4738159179688
+          ],
+          "raw_vector_xy": [
+            -0.8201354742050171,
+            -0.5606974959373474
+          ],
+          "vector_norm": 0.9934806823730469,
+          "angle_deg": 214.3590294642594,
+          "score": 0.9116321206092834
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N101",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            35
+          ],
+          "tip_xy": [
+            654.2171020507812,
+            1861.142707824707
+          ],
+          "raw_vector_xy": [
+            -0.8419018983840942,
+            -0.5316361784934998
+          ],
+          "vector_norm": 0.9957087635993958,
+          "angle_deg": 212.27120064726677,
+          "score": 0.9108003973960876
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N102",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            35
+          ],
+          "tip_xy": [
+            1947.085299173991,
+            2064.89190419515
+          ],
+          "raw_vector_xy": [
+            0.8536475896835327,
+            -0.4966376721858978
+          ],
+          "vector_norm": 0.9876047968864441,
+          "angle_deg": 329.8098822114198,
+          "score": 0.9633060097694397
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N103",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1503.6035639444985,
+            1603.021255493164
+          ],
+          "raw_vector_xy": [
+            0.023026013746857643,
+            -0.9942104816436768
+          ],
+          "vector_norm": 0.9944770932197571,
+          "angle_deg": 271.3267387757315,
+          "score": 0.9575368762016296
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N104",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            53
+          ],
+          "tip_xy": [
+            913.4536844889324,
+            2274.801259358724
+          ],
+          "raw_vector_xy": [
+            -0.9469977617263794,
+            0.2813432216644287
+          ],
+          "vector_norm": 0.987906277179718,
+          "angle_deg": 163.45386106291426,
+          "score": 0.9576539993286133
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N105",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            50,
+            21
+          ],
+          "tip_xy": [
+            1330.2691650390625,
+            2183.6069946289062
+          ],
+          "raw_vector_xy": [
+            0.05061134696006775,
+            -0.98770672082901
+          ],
+          "vector_norm": 0.989002525806427,
+          "angle_deg": 272.93334298640394,
+          "score": 0.9704874157905579
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N106",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            36
+          ],
+          "tip_xy": [
+            1822.8414204915364,
+            2370.7806396484375
+          ],
+          "raw_vector_xy": [
+            0.8880645036697388,
+            -0.4744296967983246
+          ],
+          "vector_norm": 1.006847620010376,
+          "angle_deg": 331.8875802948453,
+          "score": 0.9374993443489075
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N107",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            19,
+            56
+          ],
+          "tip_xy": [
+            790.2749379475912,
+            2489.6521402994795
+          ],
+          "raw_vector_xy": [
+            -0.9599509835243225,
+            0.24983209371566772
+          ],
+          "vector_norm": 0.9919283986091614,
+          "angle_deg": 165.41209653153373,
+          "score": 0.9476016163825989
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N108",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            20,
+            57
+          ],
+          "tip_xy": [
+            867.8795471191406,
+            2184.999397277832
+          ],
+          "raw_vector_xy": [
+            -0.9678764939308167,
+            0.2412063032388687
+          ],
+          "vector_norm": 0.9974795579910278,
+          "angle_deg": 166.00626509529422,
+          "score": 0.9683860540390015
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N109",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            30
+          ],
+          "tip_xy": [
+            1750.248415629069,
+            2151.5409393310547
+          ],
+          "raw_vector_xy": [
+            0.788406252861023,
+            -0.5854175090789795
+          ],
+          "vector_norm": 0.9819868206977844,
+          "angle_deg": 323.4049018868518,
+          "score": 0.9687312245368958
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N110",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            30,
+            30
+          ],
+          "tip_xy": [
+            893.0866851806641,
+            1780.278335571289
+          ],
+          "raw_vector_xy": [
+            -0.780875563621521,
+            -0.6178213357925415
+          ],
+          "vector_norm": 0.9957258105278015,
+          "angle_deg": 218.35071065228854,
+          "score": 0.9178746938705444
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N111",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            32
+          ],
+          "tip_xy": [
+            964.3351974487305,
+            1799.7469482421875
+          ],
+          "raw_vector_xy": [
+            -0.7951375246047974,
+            -0.5828853845596313
+          ],
+          "vector_norm": 0.9859001040458679,
+          "angle_deg": 216.24374001754694,
+          "score": 0.9290604591369629
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N112",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            55
+          ],
+          "tip_xy": [
+            642.056884765625,
+            2503.3690185546875
+          ],
+          "raw_vector_xy": [
+            -0.9686335325241089,
+            0.22410759329795837
+          ],
+          "vector_norm": 0.9942208528518677,
+          "angle_deg": 166.972995374841,
+          "score": 0.940972626209259
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N113",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            54
+          ],
+          "tip_xy": [
+            521.009033203125,
+            2829.0284118652344
+          ],
+          "raw_vector_xy": [
+            -0.9769517779350281,
+            0.2402237504720688
+          ],
+          "vector_norm": 1.0060527324676514,
+          "angle_deg": 166.18554391398874,
+          "score": 0.9525101184844971
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N114",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            18
+          ],
+          "tip_xy": [
+            1384.774658203125,
+            1818.1393432617188
+          ],
+          "raw_vector_xy": [
+            0.0011981688439846039,
+            -0.992716908454895
+          ],
+          "vector_norm": 0.9927176237106323,
+          "angle_deg": 270.06915363683686,
+          "score": 0.9680152535438538
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N115",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            35
+          ],
+          "tip_xy": [
+            610.0570068359375,
+            2288.2542114257812
+          ],
+          "raw_vector_xy": [
+            -0.8604701161384583,
+            -0.474056214094162
+          ],
+          "vector_norm": 0.9824144244194031,
+          "angle_deg": 208.8515553744093,
+          "score": 0.9105616807937622
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N116",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            32
+          ],
+          "tip_xy": [
+            1839.479871114095,
+            1877.3593343098958
+          ],
+          "raw_vector_xy": [
+            0.7829107046127319,
+            -0.599948525428772
+          ],
+          "vector_norm": 0.9863505363464355,
+          "angle_deg": 322.5368672863701,
+          "score": 0.9620523452758789
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N117",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            55
+          ],
+          "tip_xy": [
+            883.2932739257812,
+            2141.844530741374
+          ],
+          "raw_vector_xy": [
+            -0.9561957716941833,
+            0.2712479531764984
+          ],
+          "vector_norm": 0.9939244389533997,
+          "angle_deg": 164.16273529172065,
+          "score": 0.9490194916725159
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N118",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            69,
+            33
+          ],
+          "tip_xy": [
+            1654.592529296875,
+            2090.9400634765625
+          ],
+          "raw_vector_xy": [
+            0.8074741959571838,
+            -0.5953128337860107
+          ],
+          "vector_norm": 1.003200888633728,
+          "angle_deg": 323.6003901344334,
+          "score": 0.938378095626831
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N119",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            33
+          ],
+          "tip_xy": [
+            565.2205200195312,
+            1977.3225936889648
+          ],
+          "raw_vector_xy": [
+            -0.8513159155845642,
+            -0.4972381889820099
+          ],
+          "vector_norm": 0.9858928322792053,
+          "angle_deg": 210.28842592107213,
+          "score": 0.9325079917907715
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N120",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            19,
+            59
+          ],
+          "tip_xy": [
+            854.6903127034506,
+            2444.489954630534
+          ],
+          "raw_vector_xy": [
+            -0.9064339399337769,
+            0.35609760880470276
+          ],
+          "vector_norm": 0.973872721195221,
+          "angle_deg": 158.5523424723037,
+          "score": 0.9434340596199036
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N121",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            56
+          ],
+          "tip_xy": [
+            835.2547149658203,
+            2648.1289469401045
+          ],
+          "raw_vector_xy": [
+            -0.9657502174377441,
+            0.2583128809928894
+          ],
+          "vector_norm": 0.9996994733810425,
+          "angle_deg": 165.02541637346255,
+          "score": 0.9652459025382996
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N122",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            29,
+            29
+          ],
+          "tip_xy": [
+            1105.8053080240886,
+            2141.857676188151
+          ],
+          "raw_vector_xy": [
+            -0.7246821522712708,
+            -0.666964590549469
+          ],
+          "vector_norm": 0.9848887920379639,
+          "angle_deg": 222.62505927915694,
+          "score": 0.9749701619148254
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N123",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            16
+          ],
+          "tip_xy": [
+            1219.801513671875,
+            1751.287109375
+          ],
+          "raw_vector_xy": [
+            0.017777366563677788,
+            -0.9939347505569458
+          ],
+          "vector_norm": 0.9940937161445618,
+          "angle_deg": 271.02467438702814,
+          "score": 0.9469752311706543
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N124",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            32
+          ],
+          "tip_xy": [
+            1725.207524617513,
+            2439.9759114583335
+          ],
+          "raw_vector_xy": [
+            0.8477933406829834,
+            -0.5358269214630127
+          ],
+          "vector_norm": 1.0029277801513672,
+          "angle_deg": 327.7060737597273,
+          "score": 0.9265328049659729
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N125",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            19,
+            56
+          ],
+          "tip_xy": [
+            704.9113159179688,
+            2230.9267578125
+          ],
+          "raw_vector_xy": [
+            -0.9506118297576904,
+            0.29022738337516785
+          ],
+          "vector_norm": 0.9939289689064026,
+          "angle_deg": 163.02226129943722,
+          "score": 0.9479213356971741
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N126",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            29
+          ],
+          "tip_xy": [
+            996.9471537272136,
+            2317.2685190836587
+          ],
+          "raw_vector_xy": [
+            -0.8201203346252441,
+            -0.6019467115402222
+          ],
+          "vector_norm": 1.017318606376648,
+          "angle_deg": 216.27768771705897,
+          "score": 0.9502490758895874
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N127",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            54
+          ],
+          "tip_xy": [
+            718.1643676757812,
+            2649.063034057617
+          ],
+          "raw_vector_xy": [
+            -0.9759731292724609,
+            0.22081656754016876
+          ],
+          "vector_norm": 1.0006415843963623,
+          "angle_deg": 167.25131826864,
+          "score": 0.9323694705963135
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N128",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            54
+          ],
+          "tip_xy": [
+            873.7581787109375,
+            2095.355255126953
+          ],
+          "raw_vector_xy": [
+            -0.9502353668212891,
+            0.28026312589645386
+          ],
+          "vector_norm": 0.9907041192054749,
+          "angle_deg": 163.56706414740427,
+          "score": 0.9301495552062988
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N129",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            31
+          ],
+          "tip_xy": [
+            1007.3751729329427,
+            2016.8693898518882
+          ],
+          "raw_vector_xy": [
+            -0.8441083431243896,
+            -0.5372452735900879
+          ],
+          "vector_norm": 1.0005755424499512,
+          "angle_deg": 212.47531891416207,
+          "score": 0.8999075889587402
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N130",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            34
+          ],
+          "tip_xy": [
+            1784.5402806599934,
+            2135.1366322835283
+          ],
+          "raw_vector_xy": [
+            0.8307355642318726,
+            -0.5445296764373779
+          ],
+          "vector_norm": 0.9932945966720581,
+          "angle_deg": 326.75600219024574,
+          "score": 0.946160078048706
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N131",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            73,
+            30
+          ],
+          "tip_xy": [
+            1610.4084777832031,
+            2444.7868041992188
+          ],
+          "raw_vector_xy": [
+            0.8730852007865906,
+            -0.4984416961669922
+          ],
+          "vector_norm": 1.005346655845642,
+          "angle_deg": 330.2780849738223,
+          "score": 0.9573573470115662
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N132",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            31
+          ],
+          "tip_xy": [
+            1579.4043986002603,
+            2366.6170756022134
+          ],
+          "raw_vector_xy": [
+            0.7863121032714844,
+            -0.5864365100860596
+          ],
+          "vector_norm": 0.9809151291847229,
+          "angle_deg": 323.2841926835928,
+          "score": 0.9396698474884033
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N133",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            20,
+            56
+          ],
+          "tip_xy": [
+            993.2237141927083,
+            2708.458089192708
+          ],
+          "raw_vector_xy": [
+            -0.9447997808456421,
+            0.2903422713279724
+          ],
+          "vector_norm": 0.9884054064750671,
+          "angle_deg": 162.91751326038698,
+          "score": 0.9532918930053711
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N134",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1416.6314519246419,
+            1797.5195770263672
+          ],
+          "raw_vector_xy": [
+            0.0325842946767807,
+            -0.9938378930091858
+          ],
+          "vector_norm": 0.9943718910217285,
+          "angle_deg": 271.87784552711094,
+          "score": 0.9422449469566345
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N135",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            18
+          ],
+          "tip_xy": [
+            1460.0,
+            1929.25
+          ],
+          "raw_vector_xy": [
+            -0.0036805502604693174,
+            -0.9927811026573181
+          ],
+          "vector_norm": 0.9927878975868225,
+          "angle_deg": 269.78758758649747,
+          "score": 0.963232159614563
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N136",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1274.78125,
+            1596.75
+          ],
+          "raw_vector_xy": [
+            0.05894535034894943,
+            -0.9940064549446106
+          ],
+          "vector_norm": 0.9957526922225952,
+          "angle_deg": 273.3937096069125,
+          "score": 0.964185893535614
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N137",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            20
+          ],
+          "tip_xy": [
+            1301.0,
+            1778.375
+          ],
+          "raw_vector_xy": [
+            0.008822331205010414,
+            -0.9920365810394287
+          ],
+          "vector_norm": 0.9920758008956909,
+          "angle_deg": 270.509526591984,
+          "score": 0.9642696976661682
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N138",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            17
+          ],
+          "tip_xy": [
+            1236.0,
+            1852.0052083333333
+          ],
+          "raw_vector_xy": [
+            0.024329472333192825,
+            -0.9880804419517517
+          ],
+          "vector_norm": 0.988379955291748,
+          "angle_deg": 271.41050708786213,
+          "score": 0.9330810308456421
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N139",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            32
+          ],
+          "tip_xy": [
+            1044.03125,
+            2504.0208333333335
+          ],
+          "raw_vector_xy": [
+            -0.8206629753112793,
+            -0.5713635087013245
+          ],
+          "vector_norm": 0.9999719858169556,
+          "angle_deg": 214.84647957415328,
+          "score": 0.9359377026557922
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N140",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            35
+          ],
+          "tip_xy": [
+            1829.375,
+            2110.9010416666665
+          ],
+          "raw_vector_xy": [
+            0.8631254434585571,
+            -0.4962119460105896
+          ],
+          "vector_norm": 0.9955962300300598,
+          "angle_deg": 330.10534797098876,
+          "score": 0.931582510471344
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N141",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            33
+          ],
+          "tip_xy": [
+            758.4895833333333,
+            2207.59375
+          ],
+          "raw_vector_xy": [
+            -0.8590112924575806,
+            -0.5034443140029907
+          ],
+          "vector_norm": 0.995668888092041,
+          "angle_deg": 210.37346511738482,
+          "score": 0.919755756855011
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N142",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            20
+          ],
+          "tip_xy": [
+            1370.0,
+            1556.5208333333335
+          ],
+          "raw_vector_xy": [
+            0.07706484943628311,
+            -0.9906763434410095
+          ],
+          "vector_norm": 0.9936692714691162,
+          "angle_deg": 274.4480887777257,
+          "score": 0.9807527661323547
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N143",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            31
+          ],
+          "tip_xy": [
+            1709.1979166666665,
+            2015.8072916666665
+          ],
+          "raw_vector_xy": [
+            0.797519862651825,
+            -0.5905771255493164
+          ],
+          "vector_norm": 0.9923806190490723,
+          "angle_deg": 323.47941798204386,
+          "score": 0.9513717889785767
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N144",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1291.1875,
+            1748.5625
+          ],
+          "raw_vector_xy": [
+            0.006967578083276749,
+            -0.9935845136642456
+          ],
+          "vector_norm": 0.9936089515686035,
+          "angle_deg": 270.40178391308757,
+          "score": 0.9389840364456177
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N145",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            22,
+            54
+          ],
+          "tip_xy": [
+            715.6770833333333,
+            2625.03125
+          ],
+          "raw_vector_xy": [
+            -0.9720788598060608,
+            0.25787845253944397
+          ],
+          "vector_norm": 1.005703091621399,
+          "angle_deg": 165.1424879963934,
+          "score": 0.9559262990951538
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N146",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            20,
+            56
+          ],
+          "tip_xy": [
+            883.0,
+            2257.1875
+          ],
+          "raw_vector_xy": [
+            -0.9625272154808044,
+            0.27733734250068665
+          ],
+          "vector_norm": 1.0016859769821167,
+          "angle_deg": 163.92648122296305,
+          "score": 0.9495070576667786
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N147",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            53
+          ],
+          "tip_xy": [
+            804.9270833333334,
+            2310.5677083333335
+          ],
+          "raw_vector_xy": [
+            -0.9319024085998535,
+            0.3055756986141205
+          ],
+          "vector_norm": 0.98072350025177,
+          "angle_deg": 161.8454107751967,
+          "score": 0.9377760887145996
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N148",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            22
+          ],
+          "tip_xy": [
+            1386.21875,
+            1759.5
+          ],
+          "raw_vector_xy": [
+            -0.002054154407233,
+            -0.993131160736084
+          ],
+          "vector_norm": 0.9931333065032959,
+          "angle_deg": 269.88149177589094,
+          "score": 0.9527757167816162
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N149",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            18
+          ],
+          "tip_xy": [
+            1408.4322916666667,
+            1762.21875
+          ],
+          "raw_vector_xy": [
+            0.052225511521101,
+            -0.9932859539985657
+          ],
+          "vector_norm": 0.9946579933166504,
+          "angle_deg": 273.0097561921559,
+          "score": 0.9510438442230225
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N150",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            37
+          ],
+          "tip_xy": [
+            1999.875,
+            2175.453125
+          ],
+          "raw_vector_xy": [
+            0.8715031743049622,
+            -0.4839296340942383
+          ],
+          "vector_norm": 0.9968478679656982,
+          "angle_deg": 330.9573939466333,
+          "score": 0.9521694183349609
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N151",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            55
+          ],
+          "tip_xy": [
+            877.109375,
+            2507.307291666667
+          ],
+          "raw_vector_xy": [
+            -0.9611853957176208,
+            0.2915106415748596
+          ],
+          "vector_norm": 1.004418134689331,
+          "angle_deg": 163.12837135186524,
+          "score": 0.966856837272644
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N152",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            58
+          ],
+          "tip_xy": [
+            1029.15625,
+            2265.8333333333335
+          ],
+          "raw_vector_xy": [
+            -0.9603571891784668,
+            0.2617899179458618
+          ],
+          "vector_norm": 0.9953993558883667,
+          "angle_deg": 164.75186055659216,
+          "score": 0.9641935229301453
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N153",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            19,
+            57
+          ],
+          "tip_xy": [
+            963.9479166666666,
+            2858.03125
+          ],
+          "raw_vector_xy": [
+            -0.951970636844635,
+            0.2694227695465088
+          ],
+          "vector_norm": 0.9893617630004883,
+          "angle_deg": 164.19764666192447,
+          "score": 0.9556593894958496
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N154",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            27,
+            30
+          ],
+          "tip_xy": [
+            1054.296875,
+            2385.15625
+          ],
+          "raw_vector_xy": [
+            -0.759913444519043,
+            -0.641076922416687
+          ],
+          "vector_norm": 0.9942072629928589,
+          "angle_deg": 220.15159299909453,
+          "score": 0.9524887800216675
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N155",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            28,
+            30
+          ],
+          "tip_xy": [
+            1007.375,
+            2046.125
+          ],
+          "raw_vector_xy": [
+            -0.7585157752037048,
+            -0.6424932479858398
+          ],
+          "vector_norm": 0.9940541982650757,
+          "angle_deg": 220.26593572650197,
+          "score": 0.9506615996360779
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N156",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            25,
+            30
+          ],
+          "tip_xy": [
+            1036.2395833333335,
+            2034.375
+          ],
+          "raw_vector_xy": [
+            -0.770290195941925,
+            -0.6289055347442627
+          ],
+          "vector_norm": 0.9944190382957458,
+          "angle_deg": 219.23001302873425,
+          "score": 0.9286037087440491
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N157",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            17
+          ],
+          "tip_xy": [
+            930.0,
+            1691.640625
+          ],
+          "raw_vector_xy": [
+            -0.03150518611073494,
+            -0.9897377490997314
+          ],
+          "vector_norm": 0.9902390837669373,
+          "angle_deg": 268.1767848286005,
+          "score": 0.9654058218002319
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N158",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            68,
+            33
+          ],
+          "tip_xy": [
+            1854.4166666666667,
+            2046.375
+          ],
+          "raw_vector_xy": [
+            0.8282766938209534,
+            -0.5720901489257812
+          ],
+          "vector_norm": 1.0066426992416382,
+          "angle_deg": 325.3671887738218,
+          "score": 0.9103853106498718
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N159",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            54
+          ],
+          "tip_xy": [
+            950.296875,
+            2811.34375
+          ],
+          "raw_vector_xy": [
+            -0.968586802482605,
+            0.2465275228023529
+          ],
+          "vector_norm": 0.9994679689407349,
+          "angle_deg": 165.72011786290042,
+          "score": 0.9377440810203552
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N160",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            74,
+            32
+          ],
+          "tip_xy": [
+            1984.65625,
+            2195.9375
+          ],
+          "raw_vector_xy": [
+            0.813908576965332,
+            -0.5496214628219604
+          ],
+          "vector_norm": 0.9821053743362427,
+          "angle_deg": 325.9693749529593,
+          "score": 0.9482311606407166
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N161",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            21,
+            55
+          ],
+          "tip_xy": [
+            848.359375,
+            2431.390625
+          ],
+          "raw_vector_xy": [
+            -0.9644156694412231,
+            0.2645425498485565
+          ],
+          "vector_norm": 1.0000401735305786,
+          "angle_deg": 164.66085853521474,
+          "score": 0.9639062285423279
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N162",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            29
+          ],
+          "tip_xy": [
+            1557.125,
+            2083.5885416666665
+          ],
+          "raw_vector_xy": [
+            0.7806434035301208,
+            -0.6098706722259521
+          ],
+          "vector_norm": 0.990629255771637,
+          "angle_deg": 322.00158599800824,
+          "score": 0.9573339819908142
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N163",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            20,
+            56
+          ],
+          "tip_xy": [
+            674.2083333333334,
+            2399.2708333333335
+          ],
+          "raw_vector_xy": [
+            -0.9635745882987976,
+            0.24673719704151154
+          ],
+          "vector_norm": 0.9946633577346802,
+          "angle_deg": 165.637197914408,
+          "score": 0.9547958374023438
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N164",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            20,
+            57
+          ],
+          "tip_xy": [
+            953.5208333333333,
+            2525.234375
+          ],
+          "raw_vector_xy": [
+            -0.9326789379119873,
+            0.3018447458744049
+          ],
+          "vector_norm": 0.9803062081336975,
+          "angle_deg": 162.06675970430513,
+          "score": 0.8724980354309082
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N165",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            17
+          ],
+          "tip_xy": [
+            1474.1458333333333,
+            1697.6666666666665
+          ],
+          "raw_vector_xy": [
+            0.025618882849812508,
+            -0.9913047552108765
+          ],
+          "vector_norm": 0.9916357398033142,
+          "angle_deg": 271.4803996422026,
+          "score": 0.9476827383041382
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N166",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            70,
+            30
+          ],
+          "tip_xy": [
+            1747.0104166666665,
+            1893.90625
+          ],
+          "raw_vector_xy": [
+            0.7549617290496826,
+            -0.6293176412582397
+          ],
+          "vector_norm": 0.9828570485115051,
+          "angle_deg": 320.1862394699913,
+          "score": 0.9602553248405457
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N167",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            32
+          ],
+          "tip_xy": [
+            1711.625,
+            2002.4375
+          ],
+          "raw_vector_xy": [
+            0.7723203897476196,
+            -0.6007680296897888
+          ],
+          "vector_norm": 0.9784687161445618,
+          "angle_deg": 322.1215777629953,
+          "score": 0.9667819738388062
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N168",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            30
+          ],
+          "tip_xy": [
+            1856.96875,
+            1854.125
+          ],
+          "raw_vector_xy": [
+            0.7707432508468628,
+            -0.6049894094467163
+          ],
+          "vector_norm": 0.9798251986503601,
+          "angle_deg": 321.87011211607967,
+          "score": 0.9649066925048828
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N169",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            52,
+            21
+          ],
+          "tip_xy": [
+            1291.4583333333335,
+            2129.09375
+          ],
+          "raw_vector_xy": [
+            0.08986333757638931,
+            -0.9900085926055908
+          ],
+          "vector_norm": 0.9940786957740784,
+          "angle_deg": 275.18653959689937,
+          "score": 0.9577392339706421
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N170",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            48,
+            17
+          ],
+          "tip_xy": [
+            1519.0,
+            1855.7395833333333
+          ],
+          "raw_vector_xy": [
+            0.00016756061813794076,
+            -0.9907151460647583
+          ],
+          "vector_norm": 0.9907151460647583,
+          "angle_deg": 270.0096904909332,
+          "score": 0.9487871527671814
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N171",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            29,
+            31
+          ],
+          "tip_xy": [
+            990.765625,
+            1823.609375
+          ],
+          "raw_vector_xy": [
+            -0.7790727615356445,
+            -0.5766137838363647
+          ],
+          "vector_norm": 0.9692460298538208,
+          "angle_deg": 216.50619009569135,
+          "score": 0.9487681984901428
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N172",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            30,
+            31
+          ],
+          "tip_xy": [
+            923.21875,
+            2051.171875
+          ],
+          "raw_vector_xy": [
+            -0.7704770565032959,
+            -0.6349685192108154
+          ],
+          "vector_norm": 0.9984086751937866,
+          "angle_deg": 219.49274880904028,
+          "score": 0.9459502696990967
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N173",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            24,
+            34
+          ],
+          "tip_xy": [
+            682.125,
+            2049.177083333333
+          ],
+          "raw_vector_xy": [
+            -0.8514074087142944,
+            -0.4985774755477905
+          ],
+          "vector_norm": 0.98664790391922,
+          "angle_deg": 210.35290382551824,
+          "score": 0.9301667809486389
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N174",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            71,
+            32
+          ],
+          "tip_xy": [
+            1627.4895833333335,
+            2026.0208333333335
+          ],
+          "raw_vector_xy": [
+            0.8311832547187805,
+            -0.5544100999832153
+          ],
+          "vector_norm": 0.9991176724433899,
+          "angle_deg": 326.29619386575115,
+          "score": 0.897420346736908
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N175",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            17
+          ],
+          "tip_xy": [
+            1585.8958333333335,
+            1928.4166666666667
+          ],
+          "raw_vector_xy": [
+            0.02431328594684601,
+            -0.9923468828201294
+          ],
+          "vector_norm": 0.992644727230072,
+          "angle_deg": 271.40351126349094,
+          "score": 0.9621338844299316
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N176",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            72,
+            31
+          ],
+          "tip_xy": [
+            1746.0,
+            1737.4375
+          ],
+          "raw_vector_xy": [
+            0.7547047138214111,
+            -0.6134319305419922
+          ],
+          "vector_norm": 0.9725625514984131,
+          "angle_deg": 320.89542600450574,
+          "score": 0.9571145176887512
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N177",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            69,
+            33
+          ],
+          "tip_xy": [
+            1783.0625,
+            2002.0
+          ],
+          "raw_vector_xy": [
+            0.8302854895591736,
+            -0.5733418464660645
+          ],
+          "vector_norm": 1.0090068578720093,
+          "angle_deg": 325.37353261972,
+          "score": 0.9074940085411072
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N178",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            51,
+            20
+          ],
+          "tip_xy": [
+            1261.328125,
+            2368.125
+          ],
+          "raw_vector_xy": [
+            0.12181084603071213,
+            -0.9931244254112244
+          ],
+          "vector_norm": 1.000566840171814,
+          "angle_deg": 276.9926396483195,
+          "score": 0.9512313604354858
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N179",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            26,
+            29
+          ],
+          "tip_xy": [
+            1167.7291666666667,
+            2174.1354166666665
+          ],
+          "raw_vector_xy": [
+            -0.7631328701972961,
+            -0.6477218270301819
+          ],
+          "vector_norm": 1.0009572505950928,
+          "angle_deg": 220.3234907332817,
+          "score": 0.9297484755516052
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "id": "N180",
+      "factor": 1.0,
+      "coordinate_frame": "original_image_xy",
+      "predictions": [
+        {
+          "author_order": 0,
+          "peak_xy": [
+            49,
+            19
+          ],
+          "tip_xy": [
+            1291.640625,
+            1634.609375
+          ],
+          "raw_vector_xy": [
+            0.032468535006046295,
+            -0.9918140769004822
+          ],
+          "vector_norm": 0.99234539270401,
+          "angle_deg": 271.87499445832424,
+          "score": 0.9814134240150452
+        }
+      ],
+      "failure_reason": null
+    }
+  ]
+}

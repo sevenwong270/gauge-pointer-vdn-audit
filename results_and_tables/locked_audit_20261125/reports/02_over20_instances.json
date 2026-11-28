@@ -1,0 +1,265 @@
+{
+  "summary": {
+    "notice": "基于已锁定测试结果的描述性展示，不用于调整任何设置",
+    "per_seed": [
+      {
+        "seed": 20261112,
+        "matched": 619,
+        "count_over20": 5,
+        "count_over90": 0
+      },
+      {
+        "seed": 20261113,
+        "matched": 634,
+        "count_over20": 6,
+        "count_over90": 0
+      },
+      {
+        "seed": 20261114,
+        "matched": 631,
+        "count_over20": 8,
+        "count_over90": 1
+      }
+    ],
+    "unique_images": 15,
+    "unique_instances": 15,
+    "intersection_instances": [
+      [
+        7832,
+        404
+      ]
+    ],
+    "intersection_count": 1,
+    "over90_total": 1
+  },
+  "instances": [
+    {
+      "seed": 20261112,
+      "image_id": 7815,
+      "instance_id": 177,
+      "truth_angle_deg": 221.5699715599382,
+      "prediction_angle_deg": 192.20163933571712,
+      "absolute_circular_error_deg": 29.368332224221092,
+      "raw_peak_score": 0.9429925680160522,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261112\\predictions.json"
+    },
+    {
+      "seed": 20261112,
+      "image_id": 7757,
+      "instance_id": 356,
+      "truth_angle_deg": 240.02850506792728,
+      "prediction_angle_deg": 205.986322614908,
+      "absolute_circular_error_deg": 34.04218245301928,
+      "raw_peak_score": 0.45885196328163147,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261112\\predictions.json"
+    },
+    {
+      "seed": 20261112,
+      "image_id": 7832,
+      "instance_id": 404,
+      "truth_angle_deg": 153.24585452757825,
+      "prediction_angle_deg": 93.89606902291841,
+      "absolute_circular_error_deg": 59.349785504659835,
+      "raw_peak_score": 0.863583505153656,
+      "filtered_in_063": false,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261112\\predictions.json"
+    },
+    {
+      "seed": 20261112,
+      "image_id": 7753,
+      "instance_id": 414,
+      "truth_angle_deg": 237.16220351968184,
+      "prediction_angle_deg": 207.66445687504248,
+      "absolute_circular_error_deg": 29.497746644639363,
+      "raw_peak_score": 0.7675387263298035,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261112\\predictions.json"
+    },
+    {
+      "seed": 20261112,
+      "image_id": 6107,
+      "instance_id": 918,
+      "truth_angle_deg": 300.6926428795897,
+      "prediction_angle_deg": 326.2424613558015,
+      "absolute_circular_error_deg": 25.549818476211783,
+      "raw_peak_score": 0.24239633977413177,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261112\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7861,
+      "instance_id": 36,
+      "truth_angle_deg": 242.7838884426925,
+      "prediction_angle_deg": 277.3468517480052,
+      "absolute_circular_error_deg": 34.56296330531268,
+      "raw_peak_score": 0.1453697830438614,
+      "filtered_in_063": true,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7846,
+      "instance_id": 62,
+      "truth_angle_deg": 86.58341180822866,
+      "prediction_angle_deg": 127.35502535434001,
+      "absolute_circular_error_deg": 40.771613546111354,
+      "raw_peak_score": 0.2264021635055542,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7797,
+      "instance_id": 78,
+      "truth_angle_deg": 242.69449532031882,
+      "prediction_angle_deg": 217.39672644807752,
+      "absolute_circular_error_deg": 25.297768872241306,
+      "raw_peak_score": 0.563597559928894,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7832,
+      "instance_id": 404,
+      "truth_angle_deg": 153.24585452757825,
+      "prediction_angle_deg": 130.75938887266756,
+      "absolute_circular_error_deg": 22.48646565491069,
+      "raw_peak_score": 0.5337233543395996,
+      "filtered_in_063": true,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7778,
+      "instance_id": 406,
+      "truth_angle_deg": 221.7947840689865,
+      "prediction_angle_deg": 248.48386595702095,
+      "absolute_circular_error_deg": 26.68908188803445,
+      "raw_peak_score": 0.07360399514436722,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261113,
+      "image_id": 7872,
+      "instance_id": 430,
+      "truth_angle_deg": 246.0375110254218,
+      "prediction_angle_deg": 220.37632449662337,
+      "absolute_circular_error_deg": 25.661186528798424,
+      "raw_peak_score": 0.4633021056652069,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261113\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7846,
+      "instance_id": 62,
+      "truth_angle_deg": 86.58341180822866,
+      "prediction_angle_deg": 128.34730691509117,
+      "absolute_circular_error_deg": 41.76389510686249,
+      "raw_peak_score": 0.2651374340057373,
+      "filtered_in_063": true,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7761,
+      "instance_id": 144,
+      "truth_angle_deg": 205.1278241807561,
+      "prediction_angle_deg": 168.39992331780223,
+      "absolute_circular_error_deg": 36.727900862953874,
+      "raw_peak_score": 0.3340541124343872,
+      "filtered_in_063": true,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7840,
+      "instance_id": 348,
+      "truth_angle_deg": 331.01117747880846,
+      "prediction_angle_deg": 109.06962149339799,
+      "absolute_circular_error_deg": 138.05844401458955,
+      "raw_peak_score": 0.151266410946846,
+      "filtered_in_063": true,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7772,
+      "instance_id": 378,
+      "truth_angle_deg": 228.91824886406738,
+      "prediction_angle_deg": 204.28098696100955,
+      "absolute_circular_error_deg": 24.637261903057833,
+      "raw_peak_score": 0.8594734072685242,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7832,
+      "instance_id": 404,
+      "truth_angle_deg": 153.24585452757825,
+      "prediction_angle_deg": 116.6070037024852,
+      "absolute_circular_error_deg": 36.638850825093044,
+      "raw_peak_score": 0.7317914366722107,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 7753,
+      "instance_id": 414,
+      "truth_angle_deg": 237.16220351968184,
+      "prediction_angle_deg": 196.66663315508114,
+      "absolute_circular_error_deg": 40.495570364600695,
+      "raw_peak_score": 0.8993667364120483,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 1742,
+      "instance_id": 610,
+      "truth_angle_deg": 260.76819153063764,
+      "prediction_angle_deg": 237.26390115360232,
+      "absolute_circular_error_deg": 23.504290377035318,
+      "raw_peak_score": 0.012688337825238705,
+      "filtered_in_063": true,
+      "author_order": 1,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    },
+    {
+      "seed": 20261114,
+      "image_id": 2675,
+      "instance_id": 844,
+      "truth_angle_deg": 222.69262700303779,
+      "prediction_angle_deg": 245.27811096315605,
+      "absolute_circular_error_deg": 22.585483960118268,
+      "raw_peak_score": 0.9539814591407776,
+      "filtered_in_063": false,
+      "author_order": 0,
+      "source": "${RESEARCH_ROOT}\\pointer10k_final_confirmation_20261124\\test_results\\dedup_primary_20261114\\predictions.json"
+    }
+  ]
+}

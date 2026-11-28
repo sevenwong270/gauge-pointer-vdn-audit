@@ -1,0 +1,6718 @@
+[
+  {
+    "id": "N001",
+    "frozen_sha256": "28604620eba026533727d3f765a55b731f4fd4506092a99e509bb0427fb99d2f",
+    "published_sha256": "cc85e6048732c49227c02f36e6c09d4ff622bd38876eead20f9ba666d5e292bd",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "cc85e6048732c49227c02f36e6c09d4ff622bd38876eead20f9ba666d5e292bd",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11790
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57748
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3773221
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N002",
+    "frozen_sha256": "e5f5f0401327b07af31c50830dc1c11ce8e84ac86f0525b20658b11392e51f1c",
+    "published_sha256": "e920908b33f52a0eb91e32e1688ddb987f748d58c97713bf2f5780eef025431d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e920908b33f52a0eb91e32e1688ddb987f748d58c97713bf2f5780eef025431d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10269
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56571
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3781145
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N003",
+    "frozen_sha256": "63ebde482b3b78fb750e67a9aea3d0c7d0f4c41bfd2192db54dfe083b75a5999",
+    "published_sha256": "2aaa747c9576eec7da9096be5c0d5b8edd66f9d13e11698e0ffcf56d465002d0",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "2aaa747c9576eec7da9096be5c0d5b8edd66f9d13e11698e0ffcf56d465002d0",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9410
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56954
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 207273
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N004",
+    "frozen_sha256": "d39c863cb351f22eb23b9d05aba51901b44264d6297041210e674eb9f67c269f",
+    "published_sha256": "b47a1a5ac0a15c3a366f3d4fe7d0c5a855c12210b205a7e44370d5ccb21a4f30",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b47a1a5ac0a15c3a366f3d4fe7d0c5a855c12210b205a7e44370d5ccb21a4f30",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13032
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58272
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 282951
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N005",
+    "frozen_sha256": "7aa16902058aaff54fb0748790b96ccc28469d97c98742d2efe1cbc19a4fb6f5",
+    "published_sha256": "523ac2697bce7749c39466efa41acc798a6920bbd226efdb50b12c9b9cddb454",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "523ac2697bce7749c39466efa41acc798a6920bbd226efdb50b12c9b9cddb454",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9549
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57033
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 201736
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N006",
+    "frozen_sha256": "03a0ac29b91872e79afac55ded6a671a44154c8fc5a28cd18d1de070d1c4f7a7",
+    "published_sha256": "1d7c501bbcadfca2d7894735ed6dc1b4c299d0f0f9f40139f0640f9ef3304033",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1d7c501bbcadfca2d7894735ed6dc1b4c299d0f0f9f40139f0640f9ef3304033",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9647
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57021
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N007",
+    "frozen_sha256": "27152303af726ffa1b229698f89dd9a7334db41684b3eb16c0597ded4299f103",
+    "published_sha256": "d35d2d943a91b8b01df434aca6928f48b5cb6bf1d1216b28f7a9eb755c2110cb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "d35d2d943a91b8b01df434aca6928f48b5cb6bf1d1216b28f7a9eb755c2110cb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10180
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56834
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 218016
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N008",
+    "frozen_sha256": "b53946b9dfa8b49ecbde1fb7574af7e2d597f2395b2fda5526c6e4bee78f966a",
+    "published_sha256": "568bdc5e2ffceae5debed35346f3b969061ba9eb105e30f525f0cbb24e7031bf",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "568bdc5e2ffceae5debed35346f3b969061ba9eb105e30f525f0cbb24e7031bf",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10222
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N009",
+    "frozen_sha256": "74010aec8809249d730a57e7f3a8a5216886e24da2e18f746064fe6dfde5f7e6",
+    "published_sha256": "839933c0082551bbc71c603e2945d11802152a757206af4e6332b8ac0dafc85b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "839933c0082551bbc71c603e2945d11802152a757206af4e6332b8ac0dafc85b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12992
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57832
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N010",
+    "frozen_sha256": "3591fa0f10140fc0aaea27b34fd12d1591d4784968a469572e694dbb8900e9fa",
+    "published_sha256": "0602bc23820cb36220f9b563b65bb23dd98b966377e2675395d733dc3981a386",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0602bc23820cb36220f9b563b65bb23dd98b966377e2675395d733dc3981a386",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12572
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57172
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 488847
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N011",
+    "frozen_sha256": "cfbde89fa0c27cf532964239303d2b23880b5a3d59dff87d0fa96c3677289c72",
+    "published_sha256": "918917ee50e29d1bf95ce9e70e5ac74b61a6cfc6d201781a84a95aaf515354fc",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "918917ee50e29d1bf95ce9e70e5ac74b61a6cfc6d201781a84a95aaf515354fc",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12631
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N012",
+    "frozen_sha256": "3043fc8ef811b085868ddb3224460206bb9dc6caafe2a9a9bda2f18c4fbc12b3",
+    "published_sha256": "7057527bf5aace52e214c4485eab4ed9b4f7e49230fcc14135e4bcee3ba4c358",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7057527bf5aace52e214c4485eab4ed9b4f7e49230fcc14135e4bcee3ba4c358",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13999
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N013",
+    "frozen_sha256": "598435dacf595c216e0f45b14ed126fd923e4036dd23e86a95a359402bf58135",
+    "published_sha256": "e74699819e267458ade00eef2a4e1103d82d3b77e99cf5be6457b24bb45488a4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e74699819e267458ade00eef2a4e1103d82d3b77e99cf5be6457b24bb45488a4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13038
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58235
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N014",
+    "frozen_sha256": "5e17eedbbe22f40b2f20b6ab82e0205afa92afa4a833e235e2895b3378aa7faf",
+    "published_sha256": "9b742832c4aa39264f7c4776bac1453d34a8eb81ebef13a9d8ee7837d7acdcad",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9b742832c4aa39264f7c4776bac1453d34a8eb81ebef13a9d8ee7837d7acdcad",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13155
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58089
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 290419
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N015",
+    "frozen_sha256": "c5192a6e55a3b6acd3ae6fe64648228eb4c33b937ee1c3b30bd42f4da0e87870",
+    "published_sha256": "8c868023bc8ae9afeaa0ae0a5c5a84ecf978c64f6e427eeb0c4fd78ff70538aa",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "8c868023bc8ae9afeaa0ae0a5c5a84ecf978c64f6e427eeb0c4fd78ff70538aa",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11637
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57142
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N016",
+    "frozen_sha256": "6b9914bd98727007bec74d9e986be15d3a5746bdb005512a580acbea3de77849",
+    "published_sha256": "ebfd1211871009af60ea4a02388a3d3e728cc2d092f3118453d477c96bac013c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ebfd1211871009af60ea4a02388a3d3e728cc2d092f3118453d477c96bac013c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12384
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57021
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 498800
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N017",
+    "frozen_sha256": "7019cac8d71d75c4bd93bc9a4c40fda6bb2f7abe8829ed42bd3fe77843d8df92",
+    "published_sha256": "c6dc7e7471b869c2a639c00c6648b99979b50b3db37c405888267422ce34b758",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c6dc7e7471b869c2a639c00c6648b99979b50b3db37c405888267422ce34b758",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13482
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58408
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 286363
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N018",
+    "frozen_sha256": "131edc122611d191fb79c447b4e1ced999ace54a4044b9de32c8c7f0b54a4d3a",
+    "published_sha256": "0a03a0e9af9cf28cff49d87bfedfc39d81187d44b8f1d824eeb3c6c6d93cccea",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0a03a0e9af9cf28cff49d87bfedfc39d81187d44b8f1d824eeb3c6c6d93cccea",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14306
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58042
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 277254
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N019",
+    "frozen_sha256": "736b96fd1d5a5257b22425f886c9f3de1b1dda204b327e64e624c7d56fa9b82d",
+    "published_sha256": "f955d17776875c61b2f776e301df89d3827f9327407d62c42410c9f6b767a0ac",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f955d17776875c61b2f776e301df89d3827f9327407d62c42410c9f6b767a0ac",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12202
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57702
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3938404
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N020",
+    "frozen_sha256": "7b9462d42474da28721b3730068bd6d289109e021db180e1699592e4b5e8f7ff",
+    "published_sha256": "38c736e03bdbe31c42aa430694efc5d31221ddaec04d6f7b30026f44be711ea1",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "38c736e03bdbe31c42aa430694efc5d31221ddaec04d6f7b30026f44be711ea1",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13534
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58250
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N021",
+    "frozen_sha256": "0b0f23655dba42e8da9d3f444bc0b36764bba30983d19652efd33007a6c4ad40",
+    "published_sha256": "74997499de4aa80142975d7b4bc2100d7d8a78a231133162b061377837959a11",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "74997499de4aa80142975d7b4bc2100d7d8a78a231133162b061377837959a11",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9828
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56650
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 210322
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N022",
+    "frozen_sha256": "ffaaeda4670407d1c86c6e74a1df8296b5db79c2b3ffd5197fbfb2175e860cbf",
+    "published_sha256": "eddbce6ed1c6aade2c671a426ad64e34fce5e3286d060773362a4b731f834949",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "eddbce6ed1c6aade2c671a426ad64e34fce5e3286d060773362a4b731f834949",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12226
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57222
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 227936
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N023",
+    "frozen_sha256": "cc2012f0dfe8ecb65754dde7e18135492f19facc60477d4834286add92aa39ee",
+    "published_sha256": "55973b1c89e57ea16f5acd62890b78a0281ef6b3cb1462f65f7c6dba97e56f53",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "55973b1c89e57ea16f5acd62890b78a0281ef6b3cb1462f65f7c6dba97e56f53",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11914
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57451
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3735101
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N024",
+    "frozen_sha256": "e4c2991e33240179b85a6a0fe1464aed94a2b1778a2673809746c4fe95acc06a",
+    "published_sha256": "354aa732714b7e8dcaeb044d153adaa526f4d1430e4c97efa8da6dbed226dc48",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "354aa732714b7e8dcaeb044d153adaa526f4d1430e4c97efa8da6dbed226dc48",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12904
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57604
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N025",
+    "frozen_sha256": "f742398704fc411d95fe9f8386c217dda27912f87679071c041e811d47289ba1",
+    "published_sha256": "b3446858c52b0100c28ec9632fe76da5b2a52045883f4b55d2e740484acab2d2",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b3446858c52b0100c28ec9632fe76da5b2a52045883f4b55d2e740484acab2d2",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9619
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N026",
+    "frozen_sha256": "cab7bffc427cd623b7e75b1268fac25ad24320f6f9b8e0096ec3a08d91d47f5f",
+    "published_sha256": "b6235c46f7ab7082d0ea159da8597058bde33972b43fd23632e06386c7317bcb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b6235c46f7ab7082d0ea159da8597058bde33972b43fd23632e06386c7317bcb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13634
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58255
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 4043349
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N027",
+    "frozen_sha256": "45499662556858e41dce5ad0490fad7f17eda0119bc0b19aed6ecd9721b26d22",
+    "published_sha256": "70c6bac731a16b0db6bff310425381d35c3805ea56b673dbd2ceaee31e9c2125",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "70c6bac731a16b0db6bff310425381d35c3805ea56b673dbd2ceaee31e9c2125",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13420
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N028",
+    "frozen_sha256": "eed05fa2cc9e1c378be14215cee2bbab3432d5f48903891789a9b8b6857fd7ab",
+    "published_sha256": "c7c8cb2d3680f281ff5bc53bb5003b1b891cb124a17988c3e3b1adc729f9fe5d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c7c8cb2d3680f281ff5bc53bb5003b1b891cb124a17988c3e3b1adc729f9fe5d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10383
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57523
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 227894
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N029",
+    "frozen_sha256": "d3bba5841e5b889a24fed233c343f432c2f1d27822963b35a5f2605ed670b4be",
+    "published_sha256": "5e38ac9b27a6514b1c421ae271d44ad3a323ea8dcbd0e4ddbddd1ece16844b81",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "5e38ac9b27a6514b1c421ae271d44ad3a323ea8dcbd0e4ddbddd1ece16844b81",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12824
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57281
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N030",
+    "frozen_sha256": "1c06762ea7052f4c7296fd9400bc7c88947f8e7d36f2d61ac33372e3cef974dd",
+    "published_sha256": "0bdca3573fdbe8107e9085df179aee16f436dca8b0b8050a112a8bece0a3337f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0bdca3573fdbe8107e9085df179aee16f436dca8b0b8050a112a8bece0a3337f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12376
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58891
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 256405
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N031",
+    "frozen_sha256": "7611a13500674bd4c3ae10a056069097ef0fa2a0cb164c1fabf5e6c84936eb4b",
+    "published_sha256": "09a94cd37875aba48e5fde5d0b68fa3f13883589c404ff53f4a0e3e5a295fd34",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "09a94cd37875aba48e5fde5d0b68fa3f13883589c404ff53f4a0e3e5a295fd34",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14199
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 59602
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 295771
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N032",
+    "frozen_sha256": "eac4dd67223e4719763459943133e9dc5b7ab0bcec3ff7bd49fe396d430c8fee",
+    "published_sha256": "b46b677608a0d464cc2f94c47fcc1900038ca6ad8ee3f7b0b461abe892e6b78f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b46b677608a0d464cc2f94c47fcc1900038ca6ad8ee3f7b0b461abe892e6b78f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12916
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57969
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 551467
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N033",
+    "frozen_sha256": "b795543f3407fd0c8be5a1906c7ad2f22f6fd3c6197989e94cdc5f090b7efcf8",
+    "published_sha256": "d4804deb0b75f95d8dd95ff7491c8f0515d619f343db87212312223c99cf0cab",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "d4804deb0b75f95d8dd95ff7491c8f0515d619f343db87212312223c99cf0cab",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12994
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57861
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N034",
+    "frozen_sha256": "a568733ac7b1ea7bfbf5ece99f6592939a88aabf58e588554b014b88ff43be01",
+    "published_sha256": "1b19bbca3fcad680f6ffb7ae9e39558ea7de3cc883f25aff6c31ac4bfd7ea063",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1b19bbca3fcad680f6ffb7ae9e39558ea7de3cc883f25aff6c31ac4bfd7ea063",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10159
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56663
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N035",
+    "frozen_sha256": "00b6bae6febf302f8c386b585c8065ca4b88b824dfe5c638b3fd4a3253077f2f",
+    "published_sha256": "773f3d9a2b1c0d48834d14d9448776e3d2bcd5831c806a4824679393c47fcd68",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "773f3d9a2b1c0d48834d14d9448776e3d2bcd5831c806a4824679393c47fcd68",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12367
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58571
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N036",
+    "frozen_sha256": "080df094b7a959cd99280e1afc556b6d7d00f323ffd5a1e192407c8bf204d50a",
+    "published_sha256": "ba2890ca9a804841863ec2cfd0b144a864d07c2d17b60583280503b2d8e0f20c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ba2890ca9a804841863ec2cfd0b144a864d07c2d17b60583280503b2d8e0f20c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9989
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56261
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3591214
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N037",
+    "frozen_sha256": "114a92a29dcd1cf9e54db73c4284122a370d8b5c6c369ec33f957ae9ce03a095",
+    "published_sha256": "32b50ffe8f07068923085baabb10cf880e27901c64087067d11b3037d94d32c4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "32b50ffe8f07068923085baabb10cf880e27901c64087067d11b3037d94d32c4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13145
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58034
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N038",
+    "frozen_sha256": "8c351473643af31d757f49280f37c5f6fb11536b88478385d463a4c4c385100a",
+    "published_sha256": "ee47f76ccca6c15dfabe1d1891721ca06b3dfacfdd387dcd5bbf61668b3789e7",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ee47f76ccca6c15dfabe1d1891721ca06b3dfacfdd387dcd5bbf61668b3789e7",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12220
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57730
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N039",
+    "frozen_sha256": "1c889553a5ffb0abfd37ee8afd023e3344af33955516437fcf79f83e3d00b01d",
+    "published_sha256": "06c92038a10745e6b727a96b29b7efed9c76dc93967050d44c522227eedb1c0b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "06c92038a10745e6b727a96b29b7efed9c76dc93967050d44c522227eedb1c0b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12105
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58054
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 252139
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N040",
+    "frozen_sha256": "a1370a29e49f2e057fc5547d5e453b5ecf2b57a83e71196782d0fae76cc399b9",
+    "published_sha256": "42b8beff6d89f31c47e8e413bb283c1a120a8d3035e337018d8fbec3330c492c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "42b8beff6d89f31c47e8e413bb283c1a120a8d3035e337018d8fbec3330c492c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14032
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 59218
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 298239
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N041",
+    "frozen_sha256": "52d959fcc546f1ba884a948687e291ad9118ac145357f3fec3ee255f279072bc",
+    "published_sha256": "4be3d3d81a37c4142fd762bd7896d33a6a3210fe2bc5f3af0cabec71027f1b64",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "4be3d3d81a37c4142fd762bd7896d33a6a3210fe2bc5f3af0cabec71027f1b64",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13435
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58289
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N042",
+    "frozen_sha256": "e3a53f8fdc75757851698a51da7ffb3429dd2be8cd1364ead237ee81abf3627f",
+    "published_sha256": "127d58c2c64a794098c8d2074769041b6be98ec868a61075782d3934619ba28e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "127d58c2c64a794098c8d2074769041b6be98ec868a61075782d3934619ba28e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12752
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57813
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 506109
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N043",
+    "frozen_sha256": "031bcec17436d6baf3e00cf8852fce826209f70dbbbd63994842ac9790914b9b",
+    "published_sha256": "61d6c48f2fc54926a32ae2f90a1441dcbc8db3376cd3f57c8d0c8cc71c3d47ac",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "61d6c48f2fc54926a32ae2f90a1441dcbc8db3376cd3f57c8d0c8cc71c3d47ac",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14325
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58998
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 290868
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N044",
+    "frozen_sha256": "cff26b90505b94b44cee8267b7bd147d06f5124d4ffa696717438def04088807",
+    "published_sha256": "adae7ea47b85dfa84bb38d4e190a17bd830a142672edfbcb8ee1390c1bd05d2f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "adae7ea47b85dfa84bb38d4e190a17bd830a142672edfbcb8ee1390c1bd05d2f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13601
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58138
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N045",
+    "frozen_sha256": "026488bae9cdfe6b9422cae8c7ebb720564cb4ef5712613ac76eecdbd6f46cbc",
+    "published_sha256": "7853e0e518bdae1b7d6bd57c4aa58567d6714d73d564beb222e4460b4e08fda2",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7853e0e518bdae1b7d6bd57c4aa58567d6714d73d564beb222e4460b4e08fda2",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12218
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57337
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 466497
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N046",
+    "frozen_sha256": "f198bfa5ce433b50d4231d0c7f80e1a8390e1c62531e052a706a933cdb59a693",
+    "published_sha256": "7d2d46f0458e59eec06900d1b9a8643d5cea89378f2c294c200133dd49794312",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7d2d46f0458e59eec06900d1b9a8643d5cea89378f2c294c200133dd49794312",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13515
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N047",
+    "frozen_sha256": "9196cf6a8781076ae82df6a20512879c6055168d6c1bad3e85d014b051e01a85",
+    "published_sha256": "ae2076904b38ca8dfc8493654a5f8e63c8c8332834223be938be1260691dd062",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ae2076904b38ca8dfc8493654a5f8e63c8c8332834223be938be1260691dd062",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13849
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57868
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 262248
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N048",
+    "frozen_sha256": "67f1cd8282a49dd2aa340247b672665dc692597d854bdca27abf8bae3f70c5d8",
+    "published_sha256": "813e86461b0f663f5dc66b8b9edef143e2978d2b1814d7ba9f6544a57cefb064",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "813e86461b0f663f5dc66b8b9edef143e2978d2b1814d7ba9f6544a57cefb064",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13209
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57964
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N049",
+    "frozen_sha256": "78414c5f4f4142e276a19456d33a627d440b138a78ca24c1b6167e5522c0481f",
+    "published_sha256": "56f2e321ccf0f24237b7ba6ddb760691ccaae0015f6c132eb6b059db151bf384",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "56f2e321ccf0f24237b7ba6ddb760691ccaae0015f6c132eb6b059db151bf384",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13333
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58446
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N050",
+    "frozen_sha256": "e98c701f651f8b029818064a7e95cf75926e7a8a6588dda9353b130c788843fb",
+    "published_sha256": "240d3df99dde04a33d010aa004c3931546322ffbf27ec2d4fcfb00f0da4df7fb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "240d3df99dde04a33d010aa004c3931546322ffbf27ec2d4fcfb00f0da4df7fb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13317
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57951
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N051",
+    "frozen_sha256": "dd62fdd78c5f19ded756600b07bd50d0f3e4c477c1c5cc8e18390f77947c1c38",
+    "published_sha256": "f724b45a1be070dc78ca9a0f16445f67db4d291f7f2fe5ad3e1e8f598535252d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f724b45a1be070dc78ca9a0f16445f67db4d291f7f2fe5ad3e1e8f598535252d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9578
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57003
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N052",
+    "frozen_sha256": "864ca8654b62e77ede8b0c502a14df38a439f5872d50fb4cf8c481a653886345",
+    "published_sha256": "7ad112b3f7491cb07ad8d9cfc069c401d70577d7cb6af4265329cd811d604805",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7ad112b3f7491cb07ad8d9cfc069c401d70577d7cb6af4265329cd811d604805",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13613
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N053",
+    "frozen_sha256": "2af1318cd9043d76f2d235d91803c8c0ba57a4171b95d370c91407abecb0de76",
+    "published_sha256": "8c1b1142f0f89f601e64a5f04bae76c801fb78e5386b11ca0455a13f81c2c11f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "8c1b1142f0f89f601e64a5f04bae76c801fb78e5386b11ca0455a13f81c2c11f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12733
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57579
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 502296
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N054",
+    "frozen_sha256": "d2158839220412edf52824e82470eb16ec67c6e6bc41ba39dce92b5a6ca04b19",
+    "published_sha256": "1a865d0e5e72c5eba3b6958e63d34db0687026aeb93433f81dd9ef750075688b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1a865d0e5e72c5eba3b6958e63d34db0687026aeb93433f81dd9ef750075688b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12675
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58326
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 531170
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N055",
+    "frozen_sha256": "f9183d120a6fb148fe606f560b476c77c9975d062b12f0a7df222b04837ab6d6",
+    "published_sha256": "279509c80d7c232040beeebba13682bb75dda12227c6217e326679127e58cc6e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "279509c80d7c232040beeebba13682bb75dda12227c6217e326679127e58cc6e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12276
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58165
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3750109
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N056",
+    "frozen_sha256": "5bf14162f1e9eed20b987c90dd47e51a338fc151aef4ae4d6ad371539eabac9a",
+    "published_sha256": "0645278aa8fd9da70f86e8cdb57852455652c88be77c2e6e951b475995f8c665",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0645278aa8fd9da70f86e8cdb57852455652c88be77c2e6e951b475995f8c665",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10586
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N057",
+    "frozen_sha256": "4ef592df97cd90692ef6dbff8eb94603b3558366a233715e4913d89fe6bd9411",
+    "published_sha256": "d4379d6b0f2c1e047ed7622ce2a0c823b89b89fa5bf2c1a58c394afac9d28fc7",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "d4379d6b0f2c1e047ed7622ce2a0c823b89b89fa5bf2c1a58c394afac9d28fc7",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12797
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57563
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 4024878
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N058",
+    "frozen_sha256": "260a62c59297ffa13c8020ba849fb826d628b7fc16906d55eafee913f7d9ff2a",
+    "published_sha256": "3a41be2c0f9ef957a5085019fac14e6273a82bff1695f381a47163703fb8c1ac",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3a41be2c0f9ef957a5085019fac14e6273a82bff1695f381a47163703fb8c1ac",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13244
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58188
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N059",
+    "frozen_sha256": "295914791106542c8af69c316c0d76bdb86e91f5168fdc988003de3df23bfb5a",
+    "published_sha256": "38823b2f923cfac97a11c9ac89ffabd99bb34a66c28c3989a8e3d32fcf315d43",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "38823b2f923cfac97a11c9ac89ffabd99bb34a66c28c3989a8e3d32fcf315d43",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12799
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57399
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N060",
+    "frozen_sha256": "364238a7017ce8654c30d9bbeb5e9c0a3b4291a640dd10f8221450c2515d9621",
+    "published_sha256": "78efb4c518ff5c972d76a85af536eb892d3184d378b76d340a6b1e3707e63023",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "78efb4c518ff5c972d76a85af536eb892d3184d378b76d340a6b1e3707e63023",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13170
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57553
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N061",
+    "frozen_sha256": "e7ac37670a49f1c725a9ca3e44f07fd16090516b2166f85b984f22800f411f65",
+    "published_sha256": "9181ca8cafe590ad65c2e94fbbcfc787d7fe6b14d870981246034ccec593d334",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9181ca8cafe590ad65c2e94fbbcfc787d7fe6b14d870981246034ccec593d334",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13342
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57218
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 251941
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N062",
+    "frozen_sha256": "c39408b1ffe1fc658e133706d3a95c5798b5616017454b70ebb826966b730413",
+    "published_sha256": "67540ced0e2d52de4780fe3ae1fc18a3e0d65636dc3370196c2b45aca401330a",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "67540ced0e2d52de4780fe3ae1fc18a3e0d65636dc3370196c2b45aca401330a",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12789
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57861
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 267070
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N063",
+    "frozen_sha256": "5154587055ae91b81cb6986289f0b3906b9064cb05fa05ed465e5fb9af7246ba",
+    "published_sha256": "e1763d23d85a8d72a56686e5c6bd1f71d6c8079cebdbd93500d3c93f77d62c21",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e1763d23d85a8d72a56686e5c6bd1f71d6c8079cebdbd93500d3c93f77d62c21",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9669
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56587
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3499634
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N064",
+    "frozen_sha256": "000763ac537b61cc916fd8493164e2719dbd09ffd09cbaf45d87e9a3d8634fca",
+    "published_sha256": "600eb64923d466fcb91dd0517acfaae2927cc3a31bb5b9af35227941da68ab60",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "600eb64923d466fcb91dd0517acfaae2927cc3a31bb5b9af35227941da68ab60",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13001
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N065",
+    "frozen_sha256": "912a4f3de03245a51e2b819980d6ba8ade3dd2924adf6cf380564d920e9e9716",
+    "published_sha256": "50deb59eaf5bcc53f2fbb65de0f7aac5915df0c695c8e1a378d8fc01b18762d6",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "50deb59eaf5bcc53f2fbb65de0f7aac5915df0c695c8e1a378d8fc01b18762d6",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12786
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56971
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 500082
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N066",
+    "frozen_sha256": "237c24fd8a0a84b8ce17d58731b1c507240b8e6614ce848e01c8dd1dbb7451a4",
+    "published_sha256": "55afd0d3cfa14ce46f0f3d3e8acf306ec29c193f16363d69d9523779a6fb4a84",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "55afd0d3cfa14ce46f0f3d3e8acf306ec29c193f16363d69d9523779a6fb4a84",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10370
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56542
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3653153
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N067",
+    "frozen_sha256": "dd9df77efe301a9b3e1e9f77e4aeba44175887173693e0f9c46ce58c0205092a",
+    "published_sha256": "7c697fe748990f88df1cdb42b1906d98e23410cafcf3002d5cf94cab682fd0ef",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7c697fe748990f88df1cdb42b1906d98e23410cafcf3002d5cf94cab682fd0ef",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14534
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N068",
+    "frozen_sha256": "940674d699807c979da309f3048bd4ca26e95d4e0e8b5156192f4f83f5139dcd",
+    "published_sha256": "ba494739744ee76e55f97d9c4c8eae7a78f853cb2f328b3a5d2108dd00c3b680",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ba494739744ee76e55f97d9c4c8eae7a78f853cb2f328b3a5d2108dd00c3b680",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12672
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57906
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3841734
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N069",
+    "frozen_sha256": "4e0000e6676d6c10063f471b3cbdff3b68ff2cef40f53c498350bc94f66a450f",
+    "published_sha256": "8cae26b4102a193174a609a67fdfc42fbd971b27df11483978b30f264bb9e21c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "8cae26b4102a193174a609a67fdfc42fbd971b27df11483978b30f264bb9e21c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12431
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57357
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3982497
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N070",
+    "frozen_sha256": "1becd36b48c4fc80849aecb3266816b3f8ea08cd52303d8892ac5eb213655893",
+    "published_sha256": "fe5f77626177d0b4d43dd7bd12adbaf6720a7a8e0e2d93254e7a36b34907220c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "fe5f77626177d0b4d43dd7bd12adbaf6720a7a8e0e2d93254e7a36b34907220c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9779
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N071",
+    "frozen_sha256": "a2c8d803b075b3ce37e429cc5352bfd2cf3da66ea9eec8b190cef07cc14fffa8",
+    "published_sha256": "d082bf5f940de7efbdf64b76fd1bbb3f652e7db9e1a5e4af68c8ddff2fbe6bbd",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "d082bf5f940de7efbdf64b76fd1bbb3f652e7db9e1a5e4af68c8ddff2fbe6bbd",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13039
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58216
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N072",
+    "frozen_sha256": "fa3df64f00ff25e585bbf04ddc7b6b381bfe5ad2c8a274333ab0a7468d160e90",
+    "published_sha256": "b991d33fa31e87265e73dd06176495d2b01f2d892978df18a00e0cac44685698",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b991d33fa31e87265e73dd06176495d2b01f2d892978df18a00e0cac44685698",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12643
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57631
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N073",
+    "frozen_sha256": "74da62630c32683fcc1f9648bd03b8ff057e9bb363ddc212d4f21b599fe237e5",
+    "published_sha256": "51b7fa124c9eb8c6e89554cc13ed8dc3424c36b7cc285991ea997997f493c551",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "51b7fa124c9eb8c6e89554cc13ed8dc3424c36b7cc285991ea997997f493c551",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13356
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57827
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N074",
+    "frozen_sha256": "9b72c8b739e5e080500d0572ea2f52c71e883180530151965aed54fa4380b442",
+    "published_sha256": "522f80000c0cf8c476b68ae45f17385af50763705c50e179651802b82d6e8c21",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "522f80000c0cf8c476b68ae45f17385af50763705c50e179651802b82d6e8c21",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9890
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57116
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 212941
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N075",
+    "frozen_sha256": "72c4b917fa9632c5a78da4c35f1ba5b213fb3cce72ab9aedfea54ad1d4d1d4be",
+    "published_sha256": "0759040702b77cfdbe9c994e730ecdb1452236e14cac0f9ee4ae69c2249d4228",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0759040702b77cfdbe9c994e730ecdb1452236e14cac0f9ee4ae69c2249d4228",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13054
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57408
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N076",
+    "frozen_sha256": "cb7fdd2fd9f0b0eb22a4214528d76c6040fd37406d02826a163870401661d49d",
+    "published_sha256": "db198ea9679cae8a2c869dc7259c8de625ed61469158d5712b06a353132e40b9",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "db198ea9679cae8a2c869dc7259c8de625ed61469158d5712b06a353132e40b9",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12291
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57796
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 238275
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N077",
+    "frozen_sha256": "e202417c7166e2727ac9fdaa0d62f03d15fb314858f0b51a6833f7dfdc95a754",
+    "published_sha256": "b23bb05ed774c687ad44eea72e146970e64f93143598354871f54037c3018b28",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b23bb05ed774c687ad44eea72e146970e64f93143598354871f54037c3018b28",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11786
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56918
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 474834
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N078",
+    "frozen_sha256": "8e7286ca88a5b25844e3a00347ec5a167948f6bf1264783ae21155c2e878bc45",
+    "published_sha256": "b84940ecb815d1b2842efce09bcdc9d6a6423e2074028677757f9ba05d72ad53",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b84940ecb815d1b2842efce09bcdc9d6a6423e2074028677757f9ba05d72ad53",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13046
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57927
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N079",
+    "frozen_sha256": "317f96fc1344dec9cbcf20779bff1bd686cf6b60e3bb9af18d2bf906aaf4517a",
+    "published_sha256": "f0fc9770544ac130155c49df30169347981ab9d53a23ae272e1d3be7b5ac54cd",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f0fc9770544ac130155c49df30169347981ab9d53a23ae272e1d3be7b5ac54cd",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12658
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57459
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3950281
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N080",
+    "frozen_sha256": "d03a9402d340196352cf748928075b8675ef8d94822df8972a458fda7d8c14d9",
+    "published_sha256": "7000132ba55bdd363c53a14951c2642ee9a7a9a7e41c5dafa46edcb2564c32d7",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7000132ba55bdd363c53a14951c2642ee9a7a9a7e41c5dafa46edcb2564c32d7",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9998
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56494
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3669639
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N081",
+    "frozen_sha256": "993b94ee914780bd54397a72d24b59cba464efc8a103a16988c24eee60942743",
+    "published_sha256": "449d3c6bcf444a67b27b84ba91ca115039e96c158fbc66f367be307d118200ff",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "449d3c6bcf444a67b27b84ba91ca115039e96c158fbc66f367be307d118200ff",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12964
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 59105
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 250376
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N082",
+    "frozen_sha256": "142cef356e89782fbb2551bfb3297612a77be175bd82499fc3c9236c0824d1f5",
+    "published_sha256": "92b439a1eb24638be4ceb00f389755255204cdb2c442128881c82288c7207bb9",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "92b439a1eb24638be4ceb00f389755255204cdb2c442128881c82288c7207bb9",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13163
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N083",
+    "frozen_sha256": "146acd49036ffdaf1f53f8eb15d3b8b620702d4d2ccd059409510604108b97f4",
+    "published_sha256": "b3daf029ed1ecad105b7bac291c9e5716368f499dfceed5977493550dcf1c822",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b3daf029ed1ecad105b7bac291c9e5716368f499dfceed5977493550dcf1c822",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12167
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57152
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3798822
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N084",
+    "frozen_sha256": "0b9427bd99dd238213a67d13b4e892d93d1622e1ecea5f651d1e01ca8c4bd829",
+    "published_sha256": "1bc0bc1b0e5fd7de38ab98ec5102de5845636abb3e19ead901bc8966c0b379a1",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1bc0bc1b0e5fd7de38ab98ec5102de5845636abb3e19ead901bc8966c0b379a1",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13232
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57628
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 256562
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N085",
+    "frozen_sha256": "5163c300ce17be74fb740c230236be1375d419079692b3a1b8e24290a177a978",
+    "published_sha256": "7cccabd26813b05c25d35ebc732284e7736e6f2b977c441434b13c7089577463",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7cccabd26813b05c25d35ebc732284e7736e6f2b977c441434b13c7089577463",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13045
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57291
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N086",
+    "frozen_sha256": "d71267378eb497e21360e9e0d55f68780298300c4528c4dfc9aa9b93ea8bdf17",
+    "published_sha256": "f2dc5a450e106973ad5cf62c53020eb1b09838d0e28cf36f33169897eaa95ece",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f2dc5a450e106973ad5cf62c53020eb1b09838d0e28cf36f33169897eaa95ece",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9614
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56717
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N087",
+    "frozen_sha256": "de57e1a88a59445a2a3ed9efd5c7e52c91eca68f07d9b4e3135eebcff2cbee3c",
+    "published_sha256": "050f162afff74ca510c4614262b0f0e2247be5ea2d81a43f6424d9401a6dde5e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "050f162afff74ca510c4614262b0f0e2247be5ea2d81a43f6424d9401a6dde5e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12880
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57762
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 532559
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N088",
+    "frozen_sha256": "295c01627bc66afed1ec905752d3214316dc3c782ba51977af5ea603b4cf213c",
+    "published_sha256": "e830883d1f966462e0ef202dad29f3203039438171999b76d576a1e6529cc765",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e830883d1f966462e0ef202dad29f3203039438171999b76d576a1e6529cc765",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12690
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57601
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 517877
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N089",
+    "frozen_sha256": "25a82267264b29769eb0de6020b61e7b2c7a8915112acc053e8c859abbfc6c30",
+    "published_sha256": "ec71e159cbf393edf9652a5e636b663c83271d24cbd073a775af6a0437fe56ed",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ec71e159cbf393edf9652a5e636b663c83271d24cbd073a775af6a0437fe56ed",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13302
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58441
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 279967
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N090",
+    "frozen_sha256": "97b6c12a13732a7264f4348b67a29e73e3fa54f9126af29f30feb0df65b01d66",
+    "published_sha256": "62d15a337f730187eca3a41053de5397e44593089f5c19bf8222378dfac28178",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "62d15a337f730187eca3a41053de5397e44593089f5c19bf8222378dfac28178",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11016
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57461
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 257615
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N091",
+    "frozen_sha256": "5013085efa499892c5148c8ebef4b12a56b85199d17f9474670fd0627ac8c2cf",
+    "published_sha256": "1bc052d9483990f6590b344419f0fca48e31702ac57b3e926452c1451c7f8b89",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1bc052d9483990f6590b344419f0fca48e31702ac57b3e926452c1451c7f8b89",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12679
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57642
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3963308
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N092",
+    "frozen_sha256": "4a6c6a5703a9fdd6b9e285b8d1df1462952ef4033926afa65c78c10f3f001d9c",
+    "published_sha256": "eac9d9326cb566055be43bd4c8dbf1cfa0344ded7cb3ecd76440fa77441dd69a",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "eac9d9326cb566055be43bd4c8dbf1cfa0344ded7cb3ecd76440fa77441dd69a",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13140
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57863
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 261587
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N093",
+    "frozen_sha256": "041f2b099fe6c04a25dd2d1c1d4b0dff5a0856ccab072688804b440613bb801f",
+    "published_sha256": "e3686977e46c49702d9717139c343dd9526f4e87b81264279256d00ae34058ac",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e3686977e46c49702d9717139c343dd9526f4e87b81264279256d00ae34058ac",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12584
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57918
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 259190
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N094",
+    "frozen_sha256": "be2cf7bdbeed32dbfddcdcbb4bff46f2217f394d1e580057cb6c3b9af4b8447a",
+    "published_sha256": "7a7afdbf5f72d96f0b93ce53c081a82bc7767267059399c2b2873f3b1d00ae59",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7a7afdbf5f72d96f0b93ce53c081a82bc7767267059399c2b2873f3b1d00ae59",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12784
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58797
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 276350
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N095",
+    "frozen_sha256": "8e38bc4e512232d68d3cb002af7a5e43b4b1e1f5d5ae6b3356203d20a75e0500",
+    "published_sha256": "6fa948fadef8188f03a1d0b86eecde44054cb939b66f2ec0ef5743aca1de382a",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "6fa948fadef8188f03a1d0b86eecde44054cb939b66f2ec0ef5743aca1de382a",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12739
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57916
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 273402
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N096",
+    "frozen_sha256": "205382c072ffbf9a66b83f72edafa9ec0572ab050bf755e72fb1ece8f492b934",
+    "published_sha256": "c172095e54e54b0b21fe81c5fba46bf239ff33198566edb4deed8c0c20d647c7",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c172095e54e54b0b21fe81c5fba46bf239ff33198566edb4deed8c0c20d647c7",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12611
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58163
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N097",
+    "frozen_sha256": "9bc63df37f9dc3633304f2bf9f4e7811bb043a3fb2ebec5aa79ba992c84504b7",
+    "published_sha256": "d46b5fe1137a2b8b55d78eca53893fcd03be6262adb374d9ff5f2e0f60070c3a",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "d46b5fe1137a2b8b55d78eca53893fcd03be6262adb374d9ff5f2e0f60070c3a",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10002
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56969
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 229269
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N098",
+    "frozen_sha256": "59fa092df0d79c0bad1e388cb1aef9b2148a941e29f2caab2418ac36f544a90c",
+    "published_sha256": "f0d283b38419051515f9f6c68650a616bfc2a7c70dd77df5370ab577b3e701b4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f0d283b38419051515f9f6c68650a616bfc2a7c70dd77df5370ab577b3e701b4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13104
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58336
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 503737
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N099",
+    "frozen_sha256": "34bc9e67d404d102bcedd30aa90af0cb8f05bb5de6634f0c55aadff6dcdf1105",
+    "published_sha256": "c90738f61e60a4348a87d39b36e1a8aebc44ff77302e8cd6015442631578432d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c90738f61e60a4348a87d39b36e1a8aebc44ff77302e8cd6015442631578432d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13898
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N100",
+    "frozen_sha256": "7f718e58cf62a20cc8cfd6a2d0236a8fb807e188dd1d1887f8ed334a17bbfed3",
+    "published_sha256": "331ac895f583223d31d9fabcf3e99df7ac94b2a70616ebbe650517215f2889dd",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "331ac895f583223d31d9fabcf3e99df7ac94b2a70616ebbe650517215f2889dd",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14020
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 59349
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 297162
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N101",
+    "frozen_sha256": "ea13f6fd57ec5a5038d18a0275168f5a4e1a529c93a00f934183d48ecbc36139",
+    "published_sha256": "c8dac4cc9d779bd911e27da7230ad29a36d5d429698958dafeea734d2ad6e390",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c8dac4cc9d779bd911e27da7230ad29a36d5d429698958dafeea734d2ad6e390",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12854
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57598
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N102",
+    "frozen_sha256": "4aa78fe9b680c0d1ecc72315b62262f3e73c36be2d427ad1dbb2f2ba95999bc5",
+    "published_sha256": "4d72e88fa6ae523d2933cfe7ac0406757038fbbb77ce3159a654003cdcd7a932",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "4d72e88fa6ae523d2933cfe7ac0406757038fbbb77ce3159a654003cdcd7a932",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13814
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57635
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 551857
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N103",
+    "frozen_sha256": "6e0bfc614559a5ea119708244d466f44e3ec62f46a1cdaacf22e3ec243cda1fd",
+    "published_sha256": "9011567bfb1b78d68ddf4c09930c27f679ae118d0d0b9d28e8e7ccd5a14f12a4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9011567bfb1b78d68ddf4c09930c27f679ae118d0d0b9d28e8e7ccd5a14f12a4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13703
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58364
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N104",
+    "frozen_sha256": "e51f32795891e9dc3e9042a6b7a108b9ccc5146d179b130e37cba2e21129e17c",
+    "published_sha256": "26ab6c80daf7253aad3325d74fd235d410a3137a8bffa160fa39cb45fd1be5f0",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "26ab6c80daf7253aad3325d74fd235d410a3137a8bffa160fa39cb45fd1be5f0",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13747
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57840
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 559544
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N105",
+    "frozen_sha256": "a094eba0a66da6d27d34e597928279ef69418c25c2088e82215c23ef8b7a1fea",
+    "published_sha256": "70e6ec7548733ebcb2c95b07e77906aa4ceb7d0cf4efbed183d0181401ec08f1",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "70e6ec7548733ebcb2c95b07e77906aa4ceb7d0cf4efbed183d0181401ec08f1",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10705
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57011
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 235529
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N106",
+    "frozen_sha256": "1ebd9dacab09ef3e6dece705fddd2d1137b72137a175b4099ecf4e687f7230c9",
+    "published_sha256": "c843195220228cae6b9ca2548e012456cd133562ae0073c8db012b7647e64d82",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c843195220228cae6b9ca2548e012456cd133562ae0073c8db012b7647e64d82",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11839
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57520
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 445259
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N107",
+    "frozen_sha256": "6c21980e366b03fe6e70b039fa2d9987caaa6f03f69ea0baee5b0aff3174baf3",
+    "published_sha256": "b0dd935e320ebbce42d7837dcb322c29bce6d81795fc3cbfd0aea5c23132aa22",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b0dd935e320ebbce42d7837dcb322c29bce6d81795fc3cbfd0aea5c23132aa22",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11263
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56966
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3861772
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N108",
+    "frozen_sha256": "e96173196da02ec58bcaae81747ddb1e2cc8d71eb797367b24e561f5f5a8b736",
+    "published_sha256": "341ef1546475f9ca4cb6f9f3901c0ce52e89dda0ce539e6877be1f74bea89e8f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "341ef1546475f9ca4cb6f9f3901c0ce52e89dda0ce539e6877be1f74bea89e8f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13924
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58576
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 289723
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N109",
+    "frozen_sha256": "5c0c50ea81c05260e375df0241c1f11b1aa74dcdb4be7e87caf26bec768e9208",
+    "published_sha256": "da9cd23c4acd2c5f8e02541b9ac0bb5001a62d7cd6c2e53dfc074ec636b953f3",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "da9cd23c4acd2c5f8e02541b9ac0bb5001a62d7cd6c2e53dfc074ec636b953f3",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12548
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58358
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 4006047
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N110",
+    "frozen_sha256": "86957f75657a4a663f202911d29843944bde7178a8bbb20eb61836774fa51efe",
+    "published_sha256": "9d62d72e1ad7fb4844099587ebe3b03b8de398f5f684770bf242cf6a2bf74700",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9d62d72e1ad7fb4844099587ebe3b03b8de398f5f684770bf242cf6a2bf74700",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13467
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57915
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 266427
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N111",
+    "frozen_sha256": "d439734ddfde949a3aab51960d76eea5db95d085b9f5351c5d89c4432d7a2c7f",
+    "published_sha256": "2b45ccd53be6ec847339194f6f8278895e720d9e45bc351f85b513f1547386d7",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "2b45ccd53be6ec847339194f6f8278895e720d9e45bc351f85b513f1547386d7",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13443
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57799
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 293949
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N112",
+    "frozen_sha256": "38460ad3c6df196609fd5f2b137d7019ba94effb071be9fbe7410051f70d1d26",
+    "published_sha256": "c1dd7cc697f328b5ee7b0227fe26f878215e6c49924a1d7a76993640fbff2b4b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c1dd7cc697f328b5ee7b0227fe26f878215e6c49924a1d7a76993640fbff2b4b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13891
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57770
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N113",
+    "frozen_sha256": "8c17635e6052658dbf29613dd0be53093597e99eec4d3c600ddfcb48affd0f2a",
+    "published_sha256": "5bdd499aabbfe290bd1bfc4f75ea92a70de884688bd54e092e7bb7b8a19071b4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "5bdd499aabbfe290bd1bfc4f75ea92a70de884688bd54e092e7bb7b8a19071b4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12266
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57793
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 465922
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N114",
+    "frozen_sha256": "6e9a88165db3168ba484a24a3db5877e55c7442dbc7789d6682cfd59dee1f998",
+    "published_sha256": "c1da3d4eef160ac35325d16ede49d195417fc450f262cad0bc6496d37a187a2d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c1da3d4eef160ac35325d16ede49d195417fc450f262cad0bc6496d37a187a2d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13295
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N115",
+    "frozen_sha256": "1f4e3750f849c0065a01b1e87201b0d29aae93b5810e03bb3516ebdeb627e196",
+    "published_sha256": "53b0be5c1d4d607b2ac98c206bedd6c30f7d4b2f679c59140710355d28a6245b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "53b0be5c1d4d607b2ac98c206bedd6c30f7d4b2f679c59140710355d28a6245b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11575
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57404
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 449153
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N116",
+    "frozen_sha256": "2a760a986c1cc13d8da5502b9dbf16eb975b74831c3ac9832b219e619f391f20",
+    "published_sha256": "78c34e6c25be94fc4acd5686b13962cd63fb3ccae89091c6dc7050041b22d393",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "78c34e6c25be94fc4acd5686b13962cd63fb3ccae89091c6dc7050041b22d393",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13891
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58811
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N117",
+    "frozen_sha256": "5aaf636786071e20dcf1c83bdb346ead6c27d766b80a205697ac6d634b45f086",
+    "published_sha256": "bb85bf8c22e0d8ef9e6811d0c3805cb36615e824c13905522b5411b2835771a2",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "bb85bf8c22e0d8ef9e6811d0c3805cb36615e824c13905522b5411b2835771a2",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13189
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58431
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N118",
+    "frozen_sha256": "82ba134d320c5c66b4020c35c78c36988400bad3c38b4557c5500c0f96883750",
+    "published_sha256": "64fb9ab11bccb5f581462173c01ac6f8131e92d75667a4cf57ec53ae5fadfd56",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "64fb9ab11bccb5f581462173c01ac6f8131e92d75667a4cf57ec53ae5fadfd56",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12042
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57947
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3859655
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N119",
+    "frozen_sha256": "85c8c0b1d2995bcfc4b1a41911da6ff99dfe25e9d8946905f9a79f85fb9260cf",
+    "published_sha256": "879488139c1e03e84b750773a3958d8364f74324adbaffbd36a48de103d4e0cc",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "879488139c1e03e84b750773a3958d8364f74324adbaffbd36a48de103d4e0cc",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14197
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N120",
+    "frozen_sha256": "8721976e7e844d014644e4a67e185b9d07054997411ff6b3e5e3fd1cac111aa3",
+    "published_sha256": "ea832bb124f751810e055e0639a017dfad6278d7437441ee588cf63dcd1b9418",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ea832bb124f751810e055e0639a017dfad6278d7437441ee588cf63dcd1b9418",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13910
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58379
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 298597
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N121",
+    "frozen_sha256": "bb3bff2539f4d5728aa8a15a9e52750b0420dd629f94f0606a44ded547947cea",
+    "published_sha256": "95177f789be559b1e1eace354c86ed58cfd9a4472513cce65d605b4110313c23",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "95177f789be559b1e1eace354c86ed58cfd9a4472513cce65d605b4110313c23",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10354
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57027
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N122",
+    "frozen_sha256": "8bed82d4f86c3cac964adc99b34bc6d11d5928afe17ba38fe439bfb178f62893",
+    "published_sha256": "a632908ab3dd30624ffd988bedf2779f6db3f6b7b26bbf0d306080cc12779454",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "a632908ab3dd30624ffd988bedf2779f6db3f6b7b26bbf0d306080cc12779454",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12588
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57731
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N123",
+    "frozen_sha256": "1f26ec5874e0c4b93e6d34c912614a1af2ffce663975bc2b433de97e9d5f2b9d",
+    "published_sha256": "dc16401af9acf2957d5fcc46c53f80a92b6f3def9ec3460b2f93216b9180810f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "dc16401af9acf2957d5fcc46c53f80a92b6f3def9ec3460b2f93216b9180810f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13167
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N124",
+    "frozen_sha256": "8cf762527316cc8464fe322d20b9a837816ff10f70454cbf378a7108d10868e6",
+    "published_sha256": "bc450e38781a88263879070b48150e0fd2db8b0a1d5c1876ed405a4d5c8cc68d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "bc450e38781a88263879070b48150e0fd2db8b0a1d5c1876ed405a4d5c8cc68d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10065
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56820
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N125",
+    "frozen_sha256": "c656c3d3da5914a9786cd3bd72f2d28aec35e30218681e6ccb2488c2ad5922da",
+    "published_sha256": "8bf28ba52674eca300e9782a64ed16b6d1353d49e65df3888fe67903ed406978",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "8bf28ba52674eca300e9782a64ed16b6d1353d49e65df3888fe67903ed406978",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14782
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 59132
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 305298
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N126",
+    "frozen_sha256": "912b3321232c307124547748188284518fa0d7912752525591d4afcd7ea6cdc5",
+    "published_sha256": "5caa752042fbdbf55c45f62ad76093dd97a2915632ed366088c5e06ac776fc11",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "5caa752042fbdbf55c45f62ad76093dd97a2915632ed366088c5e06ac776fc11",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10345
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56599
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3678989
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N127",
+    "frozen_sha256": "d2cba18bdedc701e1b97e3525f56f22212922aec70cae6149629eb3ae229bfbc",
+    "published_sha256": "97bcb1ef032ad5cc68cc20650da563c33bb20dc986a468fe137af8c592dc201b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "97bcb1ef032ad5cc68cc20650da563c33bb20dc986a468fe137af8c592dc201b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12593
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57514
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 241735
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N128",
+    "frozen_sha256": "d79b788ba7f56f41387c59d53de051ff96f43335a851120ba8d8d4201832ca90",
+    "published_sha256": "c971c00fd98e36c6ea80af3560fcec27467779283de5589f7adb275ecba211c5",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c971c00fd98e36c6ea80af3560fcec27467779283de5589f7adb275ecba211c5",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 14124
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58637
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 276272
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N129",
+    "frozen_sha256": "77f3bd1b768395ad6db666041b149055b5b6a4603ba57a0bcb9080c04d6ee975",
+    "published_sha256": "066917599d867e707db7b2305cc1c4719d5bbe2fa6d0f8ddcae6533428ced8a6",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "066917599d867e707db7b2305cc1c4719d5bbe2fa6d0f8ddcae6533428ced8a6",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13232
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N130",
+    "frozen_sha256": "df0f24ec80a0965e7f8b6ce63901654273b4f95cadeb01ff04f5754c26a13713",
+    "published_sha256": "f9559add1b44b859e7464f228fdfbac744e9343b8a303d4c12b778a9f69315c8",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f9559add1b44b859e7464f228fdfbac744e9343b8a303d4c12b778a9f69315c8",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13261
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57449
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N131",
+    "frozen_sha256": "5286cd0996623651fcf29529a87e581f0bcd455f817586806030ab74fd52a3d6",
+    "published_sha256": "834a7bd149eeaf1034d4ba9254ed10251d14866d6fbeff0ea3ac8ac56d9a80f1",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "834a7bd149eeaf1034d4ba9254ed10251d14866d6fbeff0ea3ac8ac56d9a80f1",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9876
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56562
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N132",
+    "frozen_sha256": "fd7163c75cac21b35a56311815cc897c8cfdd2260e85358929ecd371af99b7e3",
+    "published_sha256": "c9c9535d4a8b3c57a8f5356970a68653865213a9961509e0fad795cdfa53a478",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c9c9535d4a8b3c57a8f5356970a68653865213a9961509e0fad795cdfa53a478",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10636
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56510
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 230181
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N133",
+    "frozen_sha256": "d97b74715c2417a2ce8cd2102b175b954e8d12daa1e4bfe26f4bcff6f8ef8612",
+    "published_sha256": "3bbc880807bc8143001dce35a83eb9afb65918b45f448fa9f1920cb448f7f512",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3bbc880807bc8143001dce35a83eb9afb65918b45f448fa9f1920cb448f7f512",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10369
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56854
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N134",
+    "frozen_sha256": "24d875356dc78f962b4ec35f1b4212a8ae97a026a12a72514df8c11541ae2805",
+    "published_sha256": "3745ded240f51505a62431b5e3c6d40fbd6f73b6d5c2ed004f94afc763065230",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3745ded240f51505a62431b5e3c6d40fbd6f73b6d5c2ed004f94afc763065230",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12421
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58082
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 261391
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N135",
+    "frozen_sha256": "d5596ea07a4ff0fe0950f79b8ebcdb6d2a6deda8acb01037e8e7cb411cfdb9b1",
+    "published_sha256": "77d4500a677d3accb5486059340d54bd2297f125ea4e968927d3cb0d6a094f2b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "77d4500a677d3accb5486059340d54bd2297f125ea4e968927d3cb0d6a094f2b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12614
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58485
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N136",
+    "frozen_sha256": "3cddf3f066ddcb165fadbe64df5e37864e8179bf1a6277dca8fd66ae5e03626f",
+    "published_sha256": "4c9d6cfdcc96c2134fe6d09ad1cf3dd31a36637d66528ac3338aea9cb8b46b7f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "4c9d6cfdcc96c2134fe6d09ad1cf3dd31a36637d66528ac3338aea9cb8b46b7f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13062
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58042
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N137",
+    "frozen_sha256": "e0371aab46015d33ffebe155db94f703bab79159922ddeee8da81697434b250b",
+    "published_sha256": "3a572e93a8227c432b791167d7a6ae0022458f7281c2607c04eca904a969ec13",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3a572e93a8227c432b791167d7a6ae0022458f7281c2607c04eca904a969ec13",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13389
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57683
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 264754
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N138",
+    "frozen_sha256": "832451af0fd38259a2458ba44861433fe0140b8d1f6d8b8781147d44798c7753",
+    "published_sha256": "19d5dd2552796999678559b883476f77d34015b5bb302d9c5b814e3810f5cb32",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "19d5dd2552796999678559b883476f77d34015b5bb302d9c5b814e3810f5cb32",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12163
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57932
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 244502
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N139",
+    "frozen_sha256": "a878957c795beb1762e95deddc9380cd72209b4ed90d1c9f96015bb996a7acfa",
+    "published_sha256": "3c44042e92eb50b87cfb09153ccde1f8b7184e029f0457792a016a067ddc8846",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3c44042e92eb50b87cfb09153ccde1f8b7184e029f0457792a016a067ddc8846",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9779
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56359
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 219099
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N140",
+    "frozen_sha256": "0ad2a5429b5a01960f82bfa3d85f4b29fbd84526c925de2a704ef52701429235",
+    "published_sha256": "6edd8521686264fe736b9a62c249f117cc9ee7d1ccc10688a19b4647ff3f417d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "6edd8521686264fe736b9a62c249f117cc9ee7d1ccc10688a19b4647ff3f417d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12488
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57300
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 232829
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N141",
+    "frozen_sha256": "ee106eaf3390462b8cc2afc3202c7c5783563f6483d39679e2a7eafd8a61cf56",
+    "published_sha256": "9d324680333196b9333065fab4b30c00fe406c05f70ec1607a1dfd39c18f117b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9d324680333196b9333065fab4b30c00fe406c05f70ec1607a1dfd39c18f117b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12889
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57545
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N142",
+    "frozen_sha256": "42224cc9ccb323ca56be0aebff5ccdf8797875c934b1ddf36e5d45050a3ce8c3",
+    "published_sha256": "9eda827920884fdb75d669680316279a9d7414ba200b2399df08fac56685346d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "9eda827920884fdb75d669680316279a9d7414ba200b2399df08fac56685346d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13810
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58225
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 290953
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N143",
+    "frozen_sha256": "9e7935051cbf8db8b2e01de96c49decec25a6ee44909b0fbe46c57327b60c3d8",
+    "published_sha256": "85db2c07f4ed534b447eb911e489e9421fdf14ba96e8aceccb9ecb25add0c7a3",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "85db2c07f4ed534b447eb911e489e9421fdf14ba96e8aceccb9ecb25add0c7a3",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13199
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57675
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 544926
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N144",
+    "frozen_sha256": "80f656e486c113688ef1a7bb72386cc59fa560c369c04f38c4797408c3c81894",
+    "published_sha256": "581226baf3c89a93cc7ab97416638ea00275b5dc90dfc0f8885c8db7f55190db",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "581226baf3c89a93cc7ab97416638ea00275b5dc90dfc0f8885c8db7f55190db",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12775
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57771
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 263476
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N145",
+    "frozen_sha256": "43434d2dd593d933659d3b7ea2105c16125acecdd9b9e1e3f58ca39064e6c1b3",
+    "published_sha256": "e3d502ccb6cfb2b7aac260477742c70312b4e68800d5e414a8d47fa7bb3cd187",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e3d502ccb6cfb2b7aac260477742c70312b4e68800d5e414a8d47fa7bb3cd187",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13777
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N146",
+    "frozen_sha256": "f469fa0258864305b1fa111b325600ec18ac88f9ffb84d688aba92eceee60799",
+    "published_sha256": "73cdc6410927202cbf2c83db662aaa221d393730ed63b1ccf5bdee1e24b42e62",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "73cdc6410927202cbf2c83db662aaa221d393730ed63b1ccf5bdee1e24b42e62",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13036
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58168
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N147",
+    "frozen_sha256": "c611e86197acb37e2285b75d0aa2e8c6b6d59464bc69add156068205dfb2c45f",
+    "published_sha256": "ae3d6a57a97a7b4f59539f3034871b4409f61d3cbf0f9255ded18c0554a423bb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "ae3d6a57a97a7b4f59539f3034871b4409f61d3cbf0f9255ded18c0554a423bb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13147
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58184
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 262406
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N148",
+    "frozen_sha256": "29276b35af75b1153467aac842c5f007e265d75e60130b25c5a5be96624ef046",
+    "published_sha256": "3c8b3abe337a3eedcd6f2b6a35d75b91d0846067f5587ed620e4e1e668640bdb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "3c8b3abe337a3eedcd6f2b6a35d75b91d0846067f5587ed620e4e1e668640bdb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12085
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57154
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 228158
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N149",
+    "frozen_sha256": "c2f97c00279f5a96b44e63550c6f626ea834d4db45caf5f13a517c7ee1faf58a",
+    "published_sha256": "dd6354758f9ec8b0f7b7ccfc0bcf9914e600398e571b50e829e63a7d95cfc642",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "dd6354758f9ec8b0f7b7ccfc0bcf9914e600398e571b50e829e63a7d95cfc642",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13022
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58088
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 258109
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N150",
+    "frozen_sha256": "4cc0b4f5eee52a13570eab57539cf2dd9d1a2154102be09ff2aac3e73466f754",
+    "published_sha256": "342155deae69d21b1d772df207b0573b96f2d3096bda2e792e0d2b6eb19f2959",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "342155deae69d21b1d772df207b0573b96f2d3096bda2e792e0d2b6eb19f2959",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13094
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57730
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 245871
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N151",
+    "frozen_sha256": "ea24c2662d2798fcb0e1acb13ee2ddac1ec92d0c5a39a2c037e4661709cd8d99",
+    "published_sha256": "e0ef881cb1a734c5d08d8fc94ea9d5aafb1b5536e263bd7990ac5a961f1c3471",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e0ef881cb1a734c5d08d8fc94ea9d5aafb1b5536e263bd7990ac5a961f1c3471",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12319
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57732
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 254654
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N152",
+    "frozen_sha256": "da14e5f2fb6da24ced60b06ad56fc04206cfc7ba276572e79a45676193d7a952",
+    "published_sha256": "a3b6231be02929bf72e9b7adda43f150db9b4a11b535e9f570a3daddd0623feb",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "a3b6231be02929bf72e9b7adda43f150db9b4a11b535e9f570a3daddd0623feb",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13794
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58451
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N153",
+    "frozen_sha256": "5a407fd72d0e2bea61b770d5651bbf03d9b71044f0dc3da9c27dcb65653cd893",
+    "published_sha256": "082ca393f189cdcfc056eb1f548e4264297b755b6707a189ba2d07e3f7ca059d",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "082ca393f189cdcfc056eb1f548e4264297b755b6707a189ba2d07e3f7ca059d",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10043
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56638
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 219995
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N154",
+    "frozen_sha256": "ab63b929281fa2be0b8a0c616c316dd53a31e2251eb6b7fe4ccbb02b8596cb91",
+    "published_sha256": "65a9ae07070b3bf10148701378c617d23bcf51362e89de9d63e016a9a959c1d3",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "65a9ae07070b3bf10148701378c617d23bcf51362e89de9d63e016a9a959c1d3",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10021
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56836
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N155",
+    "frozen_sha256": "f4cafa2ce697c724f3caf177166998f6b72f1c5e00fe6f2f3e8a969053eabe81",
+    "published_sha256": "e102d980119460233eb06fbac020708e8a2e83a94674b6b8be4b3c39af19c8bc",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e102d980119460233eb06fbac020708e8a2e83a94674b6b8be4b3c39af19c8bc",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12807
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57913
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 248958
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N156",
+    "frozen_sha256": "9e67ca0caf0130b19f4cd00bb047e81196957fa8e4492f1f855e363d9c4cf3a4",
+    "published_sha256": "2623f7c68a164a3b77da7de9fc95bb2256f57bcdf6b17d4a70c45dc0ae14e090",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "2623f7c68a164a3b77da7de9fc95bb2256f57bcdf6b17d4a70c45dc0ae14e090",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12218
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58144
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3897900
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N157",
+    "frozen_sha256": "1c3f3748d4c1d89712d2632085313a93b0b1763db98bbd22d78d3c1b86800362",
+    "published_sha256": "8c4cff48e6ebb38f666c73f3515bc2e6bd21f23148f713e862c686611345591c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "8c4cff48e6ebb38f666c73f3515bc2e6bd21f23148f713e862c686611345591c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12855
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57697
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 511446
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N158",
+    "frozen_sha256": "c663a1f296a47dbdf06a58864a3b3695891d8e947293528abbc4f475bb1602b0",
+    "published_sha256": "e92138074005c262acc001b86c895c2eef4502d2556f4ff39744ec4761e6f2d2",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e92138074005c262acc001b86c895c2eef4502d2556f4ff39744ec4761e6f2d2",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12702
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58321
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 256891
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N159",
+    "frozen_sha256": "21199c3df22b272eff2122c5601932757ea86e5f63050bbdf89cd87f4352efa5",
+    "published_sha256": "68e897e95e58fd279fdc4fafce5843b261b411eadc224c4a1bcf3c1090a27f1f",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "68e897e95e58fd279fdc4fafce5843b261b411eadc224c4a1bcf3c1090a27f1f",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9339
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56203
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3395874
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N160",
+    "frozen_sha256": "cc4f3fc11f02be4e48554aa0079cce47282d9c20dba6a0afed678784a8ec9dcf",
+    "published_sha256": "583c60bc4ec7c79feac79d665592dd7b27fa970076516446776b8391b6c873b0",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "583c60bc4ec7c79feac79d665592dd7b27fa970076516446776b8391b6c873b0",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12900
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N161",
+    "frozen_sha256": "1daa3a89da84b4d6484a4d40465c86ce05d39499c53db785ba7b26d82988045f",
+    "published_sha256": "dd13069f5e2881698847ef219fff6786a8f1a4299e19a443c5b90d0beb78612c",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "dd13069f5e2881698847ef219fff6786a8f1a4299e19a443c5b90d0beb78612c",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12111
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57528
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N162",
+    "frozen_sha256": "7fc686e23038078655adbec3e6f4750a88283bc1adc1a3a871acd838cb93e6c6",
+    "published_sha256": "c1aad01960b8ded7df7d388da07693a60059c3d3921e67165a5b47b46528791e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "c1aad01960b8ded7df7d388da07693a60059c3d3921e67165a5b47b46528791e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12324
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57835
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N163",
+    "frozen_sha256": "8215e9d7c42a4e51d6f17a1e37973593e33af07ea92fd5d4b82775dcb00ff773",
+    "published_sha256": "bab6f36338b30361dfe1e6f22c16099a8fbca16d1472efa506712c04a03526f1",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "bab6f36338b30361dfe1e6f22c16099a8fbca16d1472efa506712c04a03526f1",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12596
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57818
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3948337
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N164",
+    "frozen_sha256": "3238305743ba557a34cf71e6f4abe3d2f1110017bf10d972b32bdc35bee06b4c",
+    "published_sha256": "cfe2fa4924cf0f82408c3492a4b7e5b4ca4adaf9ace842da0322419a49fb1025",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "cfe2fa4924cf0f82408c3492a4b7e5b4ca4adaf9ace842da0322419a49fb1025",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12875
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58343
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 277039
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N165",
+    "frozen_sha256": "1e8c886f460831606f3b634bf66ad86c73e6097761f9be5cf47c5ad3d9720f99",
+    "published_sha256": "1961d53064e60f067719e7923de6cdf9c0d53ccde8a3cf56b75197dcf32a49ce",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "1961d53064e60f067719e7923de6cdf9c0d53ccde8a3cf56b75197dcf32a49ce",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13912
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58981
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 287063
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N166",
+    "frozen_sha256": "621003f717d88a338c26730bb02874f5de3fc17aff3b94a6aa1d58bf7f79ab42",
+    "published_sha256": "5029b67fd150a45351dc6023e5f5368b56f9c3bca7c97ccb8d1425ded3f6858e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "5029b67fd150a45351dc6023e5f5368b56f9c3bca7c97ccb8d1425ded3f6858e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13718
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N167",
+    "frozen_sha256": "ddaea5223128cdeabfab4d3298fbdc7eb16beedc838485be5da8ae38d2353ac5",
+    "published_sha256": "f1f25084bc640665547979f3fc7bd88a672b2be8baeca0456b4c6f07a813cf30",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f1f25084bc640665547979f3fc7bd88a672b2be8baeca0456b4c6f07a813cf30",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12954
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57873
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 559103
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N168",
+    "frozen_sha256": "63960692cf7d7adcd594325b4811b6b5f83739bad917d0374053bd872ed04af9",
+    "published_sha256": "27c50d9cf8195cc9c63f0fc02b09046503995a7ac807ffed672eab9cc9c1abc6",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "27c50d9cf8195cc9c63f0fc02b09046503995a7ac807ffed672eab9cc9c1abc6",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13482
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N169",
+    "frozen_sha256": "47290910efbf15075df70b4d6f3e7eaf4e79c5e7ba4c7fe59e789138e6336109",
+    "published_sha256": "dd431da954b0c0616818586b7717fe9e10fb1d37da5ee753d1497cbc946c28e4",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "dd431da954b0c0616818586b7717fe9e10fb1d37da5ee753d1497cbc946c28e4",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 10211
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56589
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3645963
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N170",
+    "frozen_sha256": "27f3110ba41df6415121fd596f2cc94f34c00745b419b9ce874d0bb242fabd8f",
+    "published_sha256": "212d0164c9005475861b3b2a3e2c64c8a137fa77dbc82b422f13de29e7dabd55",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "212d0164c9005475861b3b2a3e2c64c8a137fa77dbc82b422f13de29e7dabd55",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12094
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58171
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3886238
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N171",
+    "frozen_sha256": "d269173d50cff3fc887851a7b108d95f1b068bb59567f48e6505b21521db09b8",
+    "published_sha256": "e6fc3c8e623c3c216391fdd830a9662a41f35cf4af9474a22061c3b0066f2a9b",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e6fc3c8e623c3c216391fdd830a9662a41f35cf4af9474a22061c3b0066f2a9b",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13613
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58386
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 291482
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N172",
+    "frozen_sha256": "e2d45a78835667f323abe9a2fd999647116edb0e9f4fff16faf74872624ef237",
+    "published_sha256": "7110e7a6ba973ff83717b768fb1d57f30b2b761f0a7cdf2c35491c361d35bed6",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "7110e7a6ba973ff83717b768fb1d57f30b2b761f0a7cdf2c35491c361d35bed6",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 11354
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57197
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3767055
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N173",
+    "frozen_sha256": "2e7858b4db4cadd8a269e923d51dddca303cf3939535e616433edf8beda24142",
+    "published_sha256": "576479cc2beb2a93eca5cfe76adc9b79b8d359f588ee08e6040b27b2b803860e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "576479cc2beb2a93eca5cfe76adc9b79b8d359f588ee08e6040b27b2b803860e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13786
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57786
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 267532
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N174",
+    "frozen_sha256": "8b0583ff3cd76a8341ed29fb70af4bd7e2a36be48afeaf330d1ed3f734c5d84a",
+    "published_sha256": "b1d6a5ef65b4f3c49568a2ac4927d6a85dccefbf6a79642e0e7b0af1f57406ec",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "b1d6a5ef65b4f3c49568a2ac4927d6a85dccefbf6a79642e0e7b0af1f57406ec",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12823
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57796
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 531192
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N175",
+    "frozen_sha256": "064bedd043a2c5d1767dd0a5381116ff9a4cf670e0dea8d54201914a8cdeb0f1",
+    "published_sha256": "0074f673239304ab73c35439a29c670073fe5548fa779018e65d8565ef86422e",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "0074f673239304ab73c35439a29c670073fe5548fa779018e65d8565ef86422e",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12158
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57813
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 3952711
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N176",
+    "frozen_sha256": "05e8c4d942602d2408a7ffbd830328ec3cbdf26aa48960d01b1d5c71aff90e92",
+    "published_sha256": "f8dfd22088f79193802acc33e056936ea289ce9fe6075088234035a77526ba69",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "f8dfd22088f79193802acc33e056936ea289ce9fe6075088234035a77526ba69",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13552
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 223
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N177",
+    "frozen_sha256": "586c85bcddcfb8a9cd8ceec305edcdc90e9d22871fd9951ba5f03fa5623de9ad",
+    "published_sha256": "6d3681696ed18693eae1dee7796e62384755a0455d39d7275826f91ca885b0ff",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "6d3681696ed18693eae1dee7796e62384755a0455d39d7275826f91ca885b0ff",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13305
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57936
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 268652
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N178",
+    "frozen_sha256": "cb4de9b0527d3f30dd56754c160140a0daf2e3cc6969038e3e9d073723a4d5fc",
+    "published_sha256": "cbdcc2d71405cf224661b4bb65dc08488f5f2b2e6122a770d6e96e7cb2686466",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "cbdcc2d71405cf224661b4bb65dc08488f5f2b2e6122a770d6e96e7cb2686466",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 9656
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 56808
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N179",
+    "frozen_sha256": "3c4e50ca2ae41a6fa467e3c7a132ef65e97321b5d0c6f5b30a0a06060a2bb200",
+    "published_sha256": "e81c41ededda18839cfb27b7c0d5cfe04e7e385dfcb214c6bad52989ebb19602",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "e81c41ededda18839cfb27b7c0d5cfe04e7e385dfcb214c6bad52989ebb19602",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 12065
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 57640
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 435
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "N180",
+    "frozen_sha256": "104dbaf08d6775ef817341e0d830cca4ba84b12a42468171e7c9e2c470cc9842",
+    "published_sha256": "22fcf7692bfb19de1152321283477ec1d9fb4d899bfa45bf745271d0b67f2fca",
+    "pixel_identical": true,
+    "opencv_pixel_identical": true,
+    "pillow_pixel_identical": true,
+    "opencv_rgb_equals_pillow": true,
+    "exif_empty": true,
+    "gps_empty": true,
+    "jpeg_coding_segments_sha256": "22fcf7692bfb19de1152321283477ec1d9fb4d899bfa45bf745271d0b67f2fca",
+    "jpeg_coding_segments_identical": true,
+    "removed_segments": [
+      {
+        "marker": "0xE1",
+        "bytes": 13517
+      },
+      {
+        "marker": "0xE1",
+        "bytes": 957
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 90
+      },
+      {
+        "marker": "0xE2",
+        "bytes": 566
+      },
+      {
+        "marker": "0xE4",
+        "bytes": 58414
+      },
+      {
+        "marker": "trailing_after_EOI",
+        "bytes": 263697
+      }
+    ],
+    "width": 3072,
+    "height": 4096
+  }
+]

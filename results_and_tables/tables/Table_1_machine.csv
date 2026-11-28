@@ -1,0 +1,6 @@
+﻿Split,Split-referenced images,Split-referenced instances,Archive directory files
+train,3806,5211,3816
+val,1083,1469,1085
+test,539,685,539
+debug,2,3,2
+Total split-referenced entries,5430,7368,5442

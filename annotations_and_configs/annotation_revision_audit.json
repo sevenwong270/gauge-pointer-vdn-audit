@@ -1,0 +1,3925 @@
+{
+  "initial_sha256": "179cb3f24a7e4ed09ff3c0aae6d63cdb99b98a4a3b0d356db29ff01583b53dcd",
+  "final_sha256": "2e5430d6cb97d695b81b53dd712d4215bb632afd1d7e0aba3931e1743eced031",
+  "counts": {
+    "bbox": 1,
+    "BC": 90,
+    "attributes": 91
+  },
+  "changes": [
+    {
+      "id": "N002",
+      "fields": {
+        "bbox": {
+          "before": [
+            [
+              654.4074418604652,
+              1971.1464435146443
+            ],
+            [
+              1748.8967441860466,
+              3065.126917712692
+            ]
+          ],
+          "after": [
+            [
+              630,
+              1974.1875
+            ],
+            [
+              1694,
+              3020.1875
+            ]
+          ]
+        },
+        "BC": {
+          "before": [
+            [
+              1191.6502325581396,
+              2451.0125523012553
+            ],
+            [
+              1220.226976744186,
+              2131.1018131101814
+            ]
+          ],
+          "after": [
+            [
+              1191.6502325581396,
+              2451.0125523012553
+            ],
+            [
+              1198,
+              2370.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N004",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1359.7786818551667,
+              2290.7936507936506
+            ],
+            [
+              1362.2782750203417,
+              1880.6935286935286
+            ]
+          ],
+          "after": [
+            [
+              1359.7786818551667,
+              2290.7936507936506
+            ],
+            [
+              1358,
+              2198.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N006",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1297.2888527257933,
+              2778.4126984126983
+            ],
+            [
+              1064.826688364524,
+              2595.868131868132
+            ]
+          ],
+          "after": [
+            [
+              1297.2888527257933,
+              2778.4126984126983
+            ],
+            [
+              1184,
+              2690.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N009",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1314.786004882018,
+              2170.7643467643466
+            ],
+            [
+              1057.3279088689992,
+              1933.2063492063492
+            ]
+          ],
+          "after": [
+            [
+              1314.786004882018,
+              2170.7643467643466
+            ],
+            [
+              1184,
+              2054.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N010",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1276.1127982646422,
+              2559.8958502847845
+            ],
+            [
+              1266.117136659436,
+              1959.993490642799
+            ]
+          ],
+          "after": [
+            [
+              1276.1127982646422,
+              2559.8958502847845
+            ],
+            [
+              1274,
+              2434.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N011",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1309.4316702819956,
+              2353.2628152969896
+            ],
+            [
+              959.5835140997831,
+              2099.970707892596
+            ]
+          ],
+          "after": [
+            [
+              1309.4316702819956,
+              2353.2628152969896
+            ],
+            [
+              1142,
+              2232.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N014",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1396.060737527115,
+              2193.2888527257933
+            ],
+            [
+              1059.5401301518439,
+              1953.3279088689992
+            ]
+          ],
+          "after": [
+            [
+              1396.060737527115,
+              2193.2888527257933
+            ],
+            [
+              1238,
+              2078.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N016",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1329.4229934924078,
+              2819.853539462978
+            ],
+            [
+              1839.2017353579176,
+              2509.9039869812855
+            ]
+          ],
+          "after": [
+            [
+              1329.4229934924078,
+              2819.853539462978
+            ],
+            [
+              1550,
+              2692.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N017",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1352.7462039045554,
+              2133.298616761595
+            ],
+            [
+              1715.9219088937093,
+              1866.6753458096014
+            ]
+          ],
+          "after": [
+            [
+              1352.7462039045554,
+              2133.298616761595
+            ],
+            [
+              1530,
+              2002.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N024",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1457.413953488372,
+              2553.8410041841003
+            ],
+            [
+              1974.6530232558139,
+              2231.0739191073917
+            ]
+          ],
+          "after": [
+            [
+              1457.413953488372,
+              2553.8410041841003
+            ],
+            [
+              1656,
+              2430.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N025",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1203.080930232558,
+              2682.3765690376567
+            ],
+            [
+              943.0325581395349,
+              2496.714086471409
+            ]
+          ],
+          "after": [
+            [
+              1203.080930232558,
+              2682.3765690376567
+            ],
+            [
+              1070,
+              2584.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N026",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1257.3767441860466,
+              2093.9693165969315
+            ],
+            [
+              1265.9497674418606,
+              1645.5230125523012
+            ]
+          ],
+          "after": [
+            [
+              1257.3767441860466,
+              2093.9693165969315
+            ],
+            [
+              1256,
+              1986.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N027",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1297.3841860465116,
+              2416.73640167364
+            ],
+            [
+              1268.8074418604651,
+              1794.0529986052998
+            ]
+          ],
+          "after": [
+            [
+              1297.3841860465116,
+              2416.73640167364
+            ],
+            [
+              1292,
+              2310.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N032",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1266,
+              2194.1875
+            ],
+            [
+              1278,
+              1728.1875
+            ]
+          ],
+          "after": [
+            [
+              1266,
+              2194.1875
+            ],
+            [
+              1268,
+              2076.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N033",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1364,
+              2076.1875
+            ],
+            [
+              1374,
+              1640.1875
+            ]
+          ],
+          "after": [
+            [
+              1364,
+              2076.1875
+            ],
+            [
+              1366,
+              1968.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N035",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1562,
+              2334.1875
+            ],
+            [
+              1846,
+              2116.1875
+            ]
+          ],
+          "after": [
+            [
+              1562,
+              2334.1875
+            ],
+            [
+              1706,
+              2226.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N036",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1250,
+              2610.1875
+            ],
+            [
+              1534,
+              2424.1875
+            ]
+          ],
+          "after": [
+            [
+              1250,
+              2610.1875
+            ],
+            [
+              1406,
+              2508.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N037",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1290,
+              2110.1875
+            ],
+            [
+              940,
+              1842.1875
+            ]
+          ],
+          "after": [
+            [
+              1290,
+              2110.1875
+            ],
+            [
+              1132,
+              1990.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N042",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1178,
+              2338.1875
+            ],
+            [
+              1492,
+              2098.1875
+            ]
+          ],
+          "after": [
+            [
+              1178,
+              2338.1875
+            ],
+            [
+              1326,
+              2222.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N043",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1546,
+              2010.1875
+            ],
+            [
+              1546,
+              1558.1875
+            ]
+          ],
+          "after": [
+            [
+              1546,
+              2010.1875
+            ],
+            [
+              1544,
+              1900.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N044",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1464,
+              2114.1875
+            ],
+            [
+              1130,
+              1866.1875
+            ]
+          ],
+          "after": [
+            [
+              1464,
+              2114.1875
+            ],
+            [
+              1318,
+              2004.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N046",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1184,
+              2190.1875
+            ],
+            [
+              898,
+              1938.1875
+            ]
+          ],
+          "after": [
+            [
+              1184,
+              2190.1875
+            ],
+            [
+              1066,
+              2088.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N047",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1370,
+              2410.1875
+            ],
+            [
+              1916,
+              2062.1875
+            ]
+          ],
+          "after": [
+            [
+              1370,
+              2410.1875
+            ],
+            [
+              1602,
+              2272.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N048",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1346,
+              2054.1875
+            ],
+            [
+              1676,
+              1812.1875
+            ]
+          ],
+          "after": [
+            [
+              1346,
+              2054.1875
+            ],
+            [
+              1492,
+              1948.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N050",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1320,
+              2050.1875
+            ],
+            [
+              1340,
+              1600.1875
+            ]
+          ],
+          "after": [
+            [
+              1320,
+              2050.1875
+            ],
+            [
+              1324,
+              1950.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N051",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1212,
+              2772.1875
+            ],
+            [
+              1236,
+              2496.1875
+            ]
+          ],
+          "after": [
+            [
+              1212,
+              2772.1875
+            ],
+            [
+              1216,
+              2702.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N052",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1384,
+              2058.1875
+            ],
+            [
+              1746,
+              1790.1875
+            ]
+          ],
+          "after": [
+            [
+              1384,
+              2058.1875
+            ],
+            [
+              1544,
+              1936.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N056",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1360,
+              2446.1875
+            ],
+            [
+              1644,
+              2234.1875
+            ]
+          ],
+          "after": [
+            [
+              1360,
+              2446.1875
+            ],
+            [
+              1502,
+              2336.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N057",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1510,
+              2174.1875
+            ],
+            [
+              1822,
+              1932.1875
+            ]
+          ],
+          "after": [
+            [
+              1510,
+              2174.1875
+            ],
+            [
+              1658,
+              2062.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N058",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1446,
+              2128.1875
+            ],
+            [
+              1116,
+              1878.1875
+            ]
+          ],
+          "after": [
+            [
+              1446,
+              2128.1875
+            ],
+            [
+              1302,
+              2012.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N059",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1248,
+              2474.1875
+            ],
+            [
+              746,
+              2146.1875
+            ]
+          ],
+          "after": [
+            [
+              1248,
+              2474.1875
+            ],
+            [
+              1048,
+              2346.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N060",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1368,
+              2082.1875
+            ],
+            [
+              1722,
+              1828.1875
+            ]
+          ],
+          "after": [
+            [
+              1368,
+              2082.1875
+            ],
+            [
+              1520,
+              1974.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N061",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1292,
+              2460.1875
+            ],
+            [
+              1254,
+              1876.1875
+            ]
+          ],
+          "after": [
+            [
+              1284,
+              2452.1875
+            ],
+            [
+              1282,
+              2348.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N064",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1274,
+              2112.1875
+            ],
+            [
+              1602,
+              1856.1875
+            ]
+          ],
+          "after": [
+            [
+              1274,
+              2112.1875
+            ],
+            [
+              1424,
+              1988.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N066",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1170,
+              2490.1875
+            ],
+            [
+              1196,
+              2174.1875
+            ]
+          ],
+          "after": [
+            [
+              1170,
+              2490.1875
+            ],
+            [
+              1176,
+              2406.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N069",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1380,
+              2324.1875
+            ],
+            [
+              1058,
+              2080.1875
+            ]
+          ],
+          "after": [
+            [
+              1380,
+              2324.1875
+            ],
+            [
+              1242,
+              2216.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N070",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1166,
+              2598.1875
+            ],
+            [
+              1190,
+              2306.1875
+            ]
+          ],
+          "after": [
+            [
+              1166,
+              2598.1875
+            ],
+            [
+              1172,
+              2520.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N072",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1304,
+              2210.1875
+            ],
+            [
+              1644,
+              1968.1875
+            ]
+          ],
+          "after": [
+            [
+              1304,
+              2210.1875
+            ],
+            [
+              1468,
+              2094.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N073",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1174,
+              1962.1875
+            ],
+            [
+              880,
+              1706.1875
+            ]
+          ],
+          "after": [
+            [
+              1174,
+              1962.1875
+            ],
+            [
+              1038,
+              1844.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N074",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1310,
+              2818.1875
+            ],
+            [
+              1326,
+              2528.1875
+            ]
+          ],
+          "after": [
+            [
+              1310,
+              2818.1875
+            ],
+            [
+              1314,
+              2746.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N075",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1438.1939218523878,
+              2473.8100922409117
+            ],
+            [
+              1438.1939218523878,
+              1924.8616386326642
+            ]
+          ],
+          "after": [
+            [
+              1438.1939218523878,
+              2473.8100922409117
+            ],
+            [
+              1438,
+              2368.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N077",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1009.1808972503618,
+              2869.408572978839
+            ],
+            [
+              497.9218523878437,
+              2542.706456863809
+            ]
+          ],
+          "after": [
+            [
+              1009.1808972503618,
+              2869.408572978839
+            ],
+            [
+              818,
+              2758.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N078",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1231.4674384949349,
+              2089.323928377645
+            ],
+            [
+              882.4775687409551,
+              1822.6283233857841
+            ]
+          ],
+          "after": [
+            [
+              1231.4674384949349,
+              2089.323928377645
+            ],
+            [
+              1074,
+              1972.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N079",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1135.8842257597685,
+              2329.34997287032
+            ],
+            [
+              1495.9884225759768,
+              2064.876831253391
+            ]
+          ],
+          "after": [
+            [
+              1135.8842257597685,
+              2329.34997287032
+            ],
+            [
+              1306,
+              2202.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N080",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1273.7018813314037,
+              2556.041237113402
+            ],
+            [
+              1558.2286541244573,
+              2376.0217037438956
+            ]
+          ],
+          "after": [
+            [
+              1273.7018813314037,
+              2556.041237113402
+            ],
+            [
+              1410,
+              2468.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N082",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1249.2503617945008,
+              2198.2246337493216
+            ],
+            [
+              1264.810419681621,
+              1729.2848616386327
+            ]
+          ],
+          "after": [
+            [
+              1249.2503617945008,
+              2198.2246337493216
+            ],
+            [
+              1252,
+              2092.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N083",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1287.0390738060782,
+              2391.5789473684213
+            ],
+            [
+              951.3863965267728,
+              2129.3282691264244
+            ]
+          ],
+          "after": [
+            [
+              1287.0390738060782,
+              2391.5789473684213
+            ],
+            [
+              1130,
+              2266.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N084",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1180.341534008683,
+              2480.477482365708
+            ],
+            [
+              529.0419681620839,
+              2080.4340748779164
+            ]
+          ],
+          "after": [
+            [
+              1180.341534008683,
+              2480.477482365708
+            ],
+            [
+              926,
+              2334.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N085",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1411.5195369030391,
+              2471.5876288659792
+            ],
+            [
+              1418.1881331403763,
+              1902.6370048833423
+            ]
+          ],
+          "after": [
+            [
+              1411.5195369030391,
+              2471.5876288659792
+            ],
+            [
+              1412,
+              2386.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N086",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1233.6903039073807,
+              2756.0629408572977
+            ],
+            [
+              1004.7351664254703,
+              2580.488334237656
+            ]
+          ],
+          "after": [
+            [
+              1233.6903039073807,
+              2756.0629408572977
+            ],
+            [
+              1120,
+              2666.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N088",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1195.9015918958032,
+              2358.2419967444384
+            ],
+            [
+              938.0492040520984,
+              2113.771025501899
+            ]
+          ],
+          "after": [
+            [
+              1195.9015918958032,
+              2358.2419967444384
+            ],
+            [
+              1070,
+              2240.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N090",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1189.232995658466,
+              2416.026044492675
+            ],
+            [
+              922.4891461649783,
+              2218.226804123711
+            ]
+          ],
+          "after": [
+            [
+              1189.232995658466,
+              2416.026044492675
+            ],
+            [
+              1058,
+              2314.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N091",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1218.1302460202605,
+              2291.5680954964732
+            ],
+            [
+              1224.7988422575977,
+              1847.075420510038
+            ]
+          ],
+          "after": [
+            [
+              1218.1302460202605,
+              2291.5680954964732
+            ],
+            [
+              1220,
+              2188.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N094",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1278.1476121562953,
+              2371.5767769940317
+            ],
+            [
+              946.9406657018814,
+              2122.6608790016276
+            ]
+          ],
+          "after": [
+            [
+              1278.1476121562953,
+              2371.5767769940317
+            ],
+            [
+              1144,
+              2264.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N096",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1353.7250361794502,
+              2264.8985349972872
+            ],
+            [
+              1364.8393632416787,
+              1873.7449810092241
+            ]
+          ],
+          "after": [
+            [
+              1353.7250361794502,
+              2264.8985349972872
+            ],
+            [
+              1356,
+              2172.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "no",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "no",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N100",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1084.7583212735167,
+              2133.773195876289
+            ],
+            [
+              700.2026049204052,
+              1842.6304937601735
+            ]
+          ],
+          "after": [
+            [
+              1084.7583212735167,
+              2133.773195876289
+            ],
+            [
+              910,
+              2002.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N102",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1387.068017366136,
+              2402.691264243082
+            ],
+            [
+              1953.8986975397975,
+              2047.0971242539338
+            ]
+          ],
+          "after": [
+            [
+              1387.068017366136,
+              2402.691264243082
+            ],
+            [
+              1630,
+              2260.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N103",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1495.9884225759768,
+              2011.537710255019
+            ],
+            [
+              1502.657018813314,
+              1598.1595225176343
+            ]
+          ],
+          "after": [
+            [
+              1495.9884225759768,
+              2011.537710255019
+            ],
+            [
+              1498,
+              1910.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N109",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1454.7632221318145,
+              2370.813186813187
+            ],
+            [
+              1757.213995117982,
+              2140.7570207570207
+            ]
+          ],
+          "after": [
+            [
+              1454.7632221318145,
+              2370.813186813187
+            ],
+            [
+              1604,
+              2260.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N110",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1162.3108218063467,
+              2055.736263736264
+            ],
+            [
+              879.8567941415786,
+              1775.6678876678877
+            ]
+          ],
+          "after": [
+            [
+              1162.3108218063467,
+              2055.736263736264
+            ],
+            [
+              1026,
+              1926.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N111",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1307.287225386493,
+              2065.738705738706
+            ],
+            [
+              947.3458096013019,
+              1783.1697191697192
+            ]
+          ],
+          "after": [
+            [
+              1307.287225386493,
+              2065.738705738706
+            ],
+            [
+              1148,
+              1940.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N114",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1387.2742066720912,
+              2213.2747252747254
+            ],
+            [
+              1382.2750203417413,
+              1810.6764346764346
+            ]
+          ],
+          "after": [
+            [
+              1387.2742066720912,
+              2213.2747252747254
+            ],
+            [
+              1386,
+              2120.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N116",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1549.7477624084622,
+              2088.2442002442003
+            ],
+            [
+              1849.6989422294548,
+              1865.6898656898657
+            ]
+          ],
+          "after": [
+            [
+              1549.7477624084622,
+              2088.2442002442003
+            ],
+            [
+              1696,
+              1978.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N119",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1149.812855980472,
+              2358.3101343101343
+            ],
+            [
+              532.413344182262,
+              1973.2161172161173
+            ]
+          ],
+          "after": [
+            [
+              1149.812855980472,
+              2358.3101343101343
+            ],
+            [
+              918,
+              2218.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N123",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1199.8047192839706,
+              2173.264957264957
+            ],
+            [
+              1214.8022782750204,
+              1725.6556776556777
+            ]
+          ],
+          "after": [
+            [
+              1199.8047192839706,
+              2173.264957264957
+            ],
+            [
+              1202,
+              2074.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N124",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1469.760781122864,
+              2590.866910866911
+            ],
+            [
+              1724.719283970708,
+              2420.8253968253966
+            ]
+          ],
+          "after": [
+            [
+              1469.760781122864,
+              2590.866910866911
+            ],
+            [
+              1590,
+              2504.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N126",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1242.2978030919446,
+              2505.846153846154
+            ],
+            [
+              987.3393002441009,
+              2305.797313797314
+            ]
+          ],
+          "after": [
+            [
+              1242.2978030919446,
+              2505.846153846154
+            ],
+            [
+              1134,
+              2418.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N129",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1342.2815296989422,
+              2240.781440781441
+            ],
+            [
+              994.8380797396258,
+              1995.7216117216117
+            ]
+          ],
+          "after": [
+            [
+              1342.2815296989422,
+              2240.781440781441
+            ],
+            [
+              1186,
+              2128.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N130",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1272.292921074044,
+              2445.831501831502
+            ],
+            [
+              1792.2082994304312,
+              2120.7521367521367
+            ]
+          ],
+          "after": [
+            [
+              1272.292921074044,
+              2445.831501831502
+            ],
+            [
+              1500,
+              2310.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N131",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1359.7786818551667,
+              2608.3711843711844
+            ],
+            [
+              1615.4178475679817,
+              2438.653647329121
+            ]
+          ],
+          "after": [
+            [
+              1359.7786818551667,
+              2608.3711843711844
+            ],
+            [
+              1492,
+              2516.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N132",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1324.7843775427177,
+              2543.355311355311
+            ],
+            [
+              1577.2432872253864,
+              2345.807081807082
+            ]
+          ],
+          "after": [
+            [
+              1324.7843775427177,
+              2543.355311355311
+            ],
+            [
+              1434,
+              2456.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N135",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1462,
+              2292.1875
+            ],
+            [
+              1462,
+              1918.1875
+            ]
+          ],
+          "after": [
+            [
+              1462,
+              2292.1875
+            ],
+            [
+              1462,
+              2204.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N136",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1252,
+              2014.1875
+            ],
+            [
+              1270,
+              1596.1875
+            ]
+          ],
+          "after": [
+            [
+              1252,
+              2014.1875
+            ],
+            [
+              1256,
+              1920.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N137",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1316,
+              2374.1875
+            ],
+            [
+              1294,
+              1768.1875
+            ]
+          ],
+          "after": [
+            [
+              1316,
+              2374.1875
+            ],
+            [
+              1312,
+              2270.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N139",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1282,
+              2674.1875
+            ],
+            [
+              1034,
+              2488.1875
+            ]
+          ],
+          "after": [
+            [
+              1282,
+              2674.1875
+            ],
+            [
+              1160,
+              2576.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N141",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1218,
+              2500.1875
+            ],
+            [
+              722,
+              2182.1875
+            ]
+          ],
+          "after": [
+            [
+              1218,
+              2500.1875
+            ],
+            [
+              1026,
+              2380.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N142",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1360,
+              2016.1875
+            ],
+            [
+              1368,
+              1544.1875
+            ]
+          ],
+          "after": [
+            [
+              1360,
+              2016.1875
+            ],
+            [
+              1364,
+              1902.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N143",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1384,
+              2246.1875
+            ],
+            [
+              1718,
+              2010.1875
+            ]
+          ],
+          "after": [
+            [
+              1384,
+              2246.1875
+            ],
+            [
+              1540,
+              2132.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N145",
+      "fields": {
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "no",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "no_interface"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "no",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N157",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              930,
+              2138.1875
+            ],
+            [
+              934,
+              1682.1875
+            ]
+          ],
+          "after": [
+            [
+              930,
+              2138.1875
+            ],
+            [
+              930,
+              2040.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N160",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1454,
+              2528.1875
+            ],
+            [
+              1994,
+              2184.1875
+            ]
+          ],
+          "after": [
+            [
+              1454,
+              2528.1875
+            ],
+            [
+              1664,
+              2402.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N162",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1266,
+              2312.1875
+            ],
+            [
+              1566,
+              2086.1875
+            ]
+          ],
+          "after": [
+            [
+              1266,
+              2312.1875
+            ],
+            [
+              1408,
+              2200.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N166",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1466,
+              2138.1875
+            ],
+            [
+              1762,
+              1888.1875
+            ]
+          ],
+          "after": [
+            [
+              1466,
+              2138.1875
+            ],
+            [
+              1610,
+              2018.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N167",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1354,
+              2246.1875
+            ],
+            [
+              1720,
+              1988.1875
+            ]
+          ],
+          "after": [
+            [
+              1354,
+              2246.1875
+            ],
+            [
+              1544,
+              2112.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N168",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1552,
+              2090.1875
+            ],
+            [
+              1864,
+              1836.1875
+            ]
+          ],
+          "after": [
+            [
+              1552,
+              2090.1875
+            ],
+            [
+              1692,
+              1976.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N171",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1266,
+              2060.1875
+            ],
+            [
+              976,
+              1808.1875
+            ]
+          ],
+          "after": [
+            [
+              1262,
+              2066.1875
+            ],
+            [
+              1134,
+              1950.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N173",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1240,
+              2386.1875
+            ],
+            [
+              652,
+              2024.1875
+            ]
+          ],
+          "after": [
+            [
+              1240,
+              2386.1875
+            ],
+            [
+              1008,
+              2254.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N175",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1576,
+              2328.1875
+            ],
+            [
+              1582,
+              1926.1875
+            ]
+          ],
+          "after": [
+            [
+              1576,
+              2328.1875
+            ],
+            [
+              1580,
+              2224.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N176",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1362,
+              2022.1875
+            ],
+            [
+              1766,
+              1730.1875
+            ]
+          ],
+          "after": [
+            [
+              1362,
+              2022.1875
+            ],
+            [
+              1552,
+              1886.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N178",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1240,
+              2650.1875
+            ],
+            [
+              1266,
+              2362.1875
+            ]
+          ],
+          "after": [
+            [
+              1240,
+              2650.1875
+            ],
+            [
+              1246,
+              2578.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    },
+    {
+      "id": "N180",
+      "fields": {
+        "BC": {
+          "before": [
+            [
+              1278,
+              2062.1875
+            ],
+            [
+              1292,
+              1628.1875
+            ]
+          ],
+          "after": [
+            [
+              1278,
+              2062.1875
+            ],
+            [
+              1282,
+              1956.1875
+            ]
+          ]
+        },
+        "attributes": {
+          "before": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "yes",
+            "counterweight_prominent": "yes",
+            "segment_side": "cross"
+          },
+          "after": {
+            "liquid_interface_visible": "yes",
+            "needle_crosses_interface": "yes",
+            "bc_cross_interface": "no",
+            "counterweight_prominent": "yes",
+            "segment_side": "below"
+          }
+        }
+      }
+    }
+  ],
+  "reason": "BC same-side liquid rule harmonization; bbox/attribute revisions retained; no new-image model output used. Revisions viewed original labels and are not repeatability trials."
+}
